@@ -5,7 +5,7 @@
 """
 import json, os, sys
 from datetime import date, timedelta
-from picks import cards, data, instagram, logos, model, players
+from picks import cards, colors, data, instagram, logos, model, players
 from picks.data import D, ROOT, read_csv, write_csv
 
 CFG = json.loads((ROOT / "config.json").read_text())
@@ -87,7 +87,8 @@ def make():
         upcoming = today.year + (today.month >= 11)
         for step in (lambda: players.update_boxes(results, today),
                      lambda: players.update_rosters(upcoming, today),
-                     lambda: logos.update(data.fetch_day(today))):
+                     lambda: logos.update(data.fetch_day(today)),
+                     lambda: colors.update(results)):
             try:
                 step()
             except Exception as e:                      # picks still go out without player data
