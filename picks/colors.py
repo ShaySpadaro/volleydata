@@ -55,12 +55,12 @@ def pair(away, home, table, known):
     a, h = options(away) or [FALLBACK], options(home) or [FALLBACK]
     for x in h[:1]:
         for y in a:
-            if distance(x, y) > 170:
+            if distance(x, y) > 100:
                 return y, x
     for x in h[1:]:
-        if distance(a[0], x) > 170:
+        if distance(a[0], x) > 100:
             return a[0], x
-    return (FALLBACK if distance(FALLBACK, h[0]) > 170 else "#94A3B8"), h[0]
+    return (FALLBACK if distance(FALLBACK, h[0]) > 100 else "#94A3B8"), h[0]
 
 
 def table():

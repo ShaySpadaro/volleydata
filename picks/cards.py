@@ -87,15 +87,21 @@ def _bar(im, p_away, left, right, y, h):
     ImageDraw.Draw(mask).rounded_rectangle((0, 0, w * s - 1, h * s - 1), radius=h * s // 2, fill=255)
     im.paste(bar.resize((w, h), Image.LANCZOS), (M, round(y)), mask.resize((w, h), Image.LANCZOS))
     d = ImageDraw.Draw(im)
-    f, cy = font(54, "ExtraBold"), y + h / 2
+    cy = y + h / 2
     on = lambda c: "#FFFFFF" if colors.light(c) < .36 else INK
     for p, side, own, other in ((p_away, "l", left, right), (1 - p_away, "r", right, left)):
         t = pct(p)
         width = split if side == "l" else w - split
-        if width > d.textlength(t, font=f) + 50:
-            d.text((M + 28 if side == "l" else W - M - 28, cy), t, font=f, fill=on(own), anchor=side + "m")
+        size = 54
+        while size > 40 and d.textlength(t, font=font(size, "ExtraBold")) + (56 if size == 54 else 30) > width:
+            size -= 2
+        f = font(size, "ExtraBold")
+        if d.textlength(t, font=f) + 30 <= width:
+            pad = 28 if size == 54 else 18
+            d.text((M + pad if side == "l" else W - M - pad, cy), t, font=f, fill=on(own), anchor=side + "m")
         else:                                           # too thin for the number: put it just past the split
-            d.text((M + split + (20 if side == "l" else -20), cy), t, font=f, fill=on(other), anchor=side + "m")
+            d.text((M + split + (20 if side == "l" else -20), cy), t, font=font(54, "ExtraBold"),
+                   fill=on(other), anchor=side + "m")
 
 
 def _match(im, d, g, known, palette, y, h, result):

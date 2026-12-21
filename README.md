@@ -56,6 +56,10 @@ Pulled from the NCAA site into `data/logos` the first time a team shows up. Scho
 initials. To add one by hand, save a PNG as `data/logos/<slug>.png` using the slug in `data/logo_names.csv`.
 Logos belong to the schools. They are only used here to show who is playing.
 
+## Colors
+`data/team_colors.csv` holds each school's color from the NCAA. Edit a row to change one. When two teams look alike,
+one of them switches to the next color in its logo.
+
 ## Data
 2021-2025 results: ncaavolleyballr by Jeffrey R. Stevens (MIT). 2026 on: NCAA scoreboard feed.
 Font: Barlow Condensed (OFL).
