@@ -28,18 +28,6 @@ def save_picks(rows):
                       for r in rows], COLS)
 
 
-def conf(g):
-    return max(g["p_home"], 1 - g["p_home"])
-
-
-def fav(g):
-    return cards.name(g["home"] if g["p_home"] >= 0.5 else g["away"])
-
-
-def dog(g):
-    return cards.name(g["away"] if g["p_home"] >= 0.5 else g["home"])
-
-
 def record(rows):
     done = [r for r in rows if r["hit"] is not None]
     w = sum(r["hit"] for r in done)
@@ -73,46 +61,17 @@ def make_picks(day, games, m, stamp, now_epoch=None):
     return sorted(out, key=lambda g: g["epoch"])
 
 
-def picks_post(day, games, season, folder):
-    close, sure = min(games, key=conf), max(games, key=conf)
-    w, l = record(season)
-    n = len(games)
-    notes = [("Closest call", f"{fav(close)} {cards.pct(conf(close))} over {dog(close)}")]
-    if n > 1:
-        notes.append(("Surest pick", f"{fav(sure)} {cards.pct(conf(sure))} over {dog(sure)}"))
-    if w + l:
-        notes.append(("Season record", f"{w}-{l} ({cards.pct(w / (w + l))} right)"))
-    ims = [cards.cover(CFG, day, "Win chances for", str(n),
-                       "D1 and D2 men's match" + ("es today" if n > 1 else " today"), notes)]
-    ims += cards.pages(CFG, "Today's picks", day, games)
-    cap = (f"{cards.nice_date(day)}: win chances for {'all ' if n > 1 else ''}{n} D1 and D2 men's "
-           f"match{'es' if n > 1 else ''}.\n\nClosest call: {notes[0][1]}.\n\n"
-           + (f"Season record: {w}-{l}.\n" if w + l else "")
-           + f"Percentages come from my rating model. Results tomorrow.\n\n{CFG['hashtags']}")
-    cards.save(ims, folder, "picks")
-    (folder / "picks_caption.txt").write_text(cap, encoding="utf-8")
+def picks_post(day, games, folder):
+    cards.save(cards.pages(CFG, "Win chances", day, games), folder, "picks")
+    (folder / "picks_caption.txt").write_text(
+        f"Win chances for {cards.nice_date(day)}.\n\n{CFG['hashtags']}", encoding="utf-8")
 
 
-def results_post(day, games, season, folder):
+def results_post(day, games, folder):
     w, l = record(games)
-    sw, sl = record(season)
-    miss = [g for g in games if not g["hit"]]
-    good = [g for g in games if g["hit"]]
-    notes = [("Season record", f"{sw}-{sl} ({cards.pct(sw / (sw + sl))} right)")]
-    if miss:
-        b = max(miss, key=conf)
-        notes.append(("Worst miss", f"Had {fav(b)} at {cards.pct(conf(b))}, {dog(b)} won"))
-    if good:
-        b = min(good, key=conf)
-        notes.append(("Best call", f"{fav(b)} over {dog(b)} at {cards.pct(conf(b))}"))
-    order = sorted(games, key=lambda g: (g["hit"], -conf(g)))
-    ims = [cards.cover(CFG, day, "How the picks did", f"{w}-{l}", f"{cards.pct(w / (w + l))} right", notes)]
-    ims += cards.pages(CFG, "Results", day, order, result=True)
-    cap = (f"{cards.nice_date(day)}: the picks went {w}-{l}. Season: {sw}-{sl}.\n\n"
-           + (f"{notes[1][0]}: {notes[1][1]}.\n\n" if len(notes) > 1 else "")
-           + f"Every pick was locked before first serve.\n\n{CFG['hashtags']}")
-    cards.save(ims, folder, "results")
-    (folder / "results_caption.txt").write_text(cap, encoding="utf-8")
+    cards.save(cards.pages(CFG, "Results", day, games, result=True), folder, "results")
+    (folder / "results_caption.txt").write_text(
+        f"Results for {cards.nice_date(day)}: {w}-{l}.\n\n{CFG['hashtags']}", encoding="utf-8")
 
 
 def make():
@@ -131,10 +90,9 @@ def make():
                 step()
             except Exception as e:                      # picks still go out without player data
                 print(f"player data problem, carrying on: {e!r}")
-    season = [p for p in picks if p["date"][:4] == str(today.year)]
     y = [p for p in picks if p["date"] == yday.isoformat() and p["hit"] is not None]
     if y and not (ROOT / "posts" / yday.isoformat() / "results_caption.txt").exists():
-        results_post(yday.isoformat(), y, season, ROOT / "posts" / yday.isoformat())
+        results_post(yday.isoformat(), y, ROOT / "posts" / yday.isoformat())
         print(f"results for {yday}: {record(y)}")
     if any(p["date"] == today.isoformat() for p in picks):
         print("today's picks are already locked")
@@ -146,7 +104,7 @@ def make():
         m = model.build(results, today.isoformat(), shares, players.rosters(), lineups)
         new = make_picks(today, data.games_on(today), m, now.isoformat(timespec="minutes"), now.timestamp())
         if new:
-            picks_post(today.isoformat(), new, season, ROOT / "posts" / today.isoformat())
+            picks_post(today.isoformat(), new, ROOT / "posts" / today.isoformat())
             picks += new
         print(f"{len(new)} picks for {today}")
     save_picks(picks)

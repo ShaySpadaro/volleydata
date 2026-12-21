@@ -34,30 +34,6 @@ def pct(p):
     return f"{round(p * 100)}%"
 
 
-def cover(cfg, day, kicker, big, sub, notes):
-    """Top-down court: free zone around an orange floor, with real court lines."""
-    im = Image.new("RGB", (W, H), FREE)
-    d = ImageDraw.Draw(im)
-    x0, y0, x1, y1 = M, 150, W - M, H - 110
-    d.rectangle((x0, y0, x1, y1), fill=COURT, outline=LINE, width=8)
-    net = y0 + 640
-    d.text((M, 58), cfg["page_name"], font=font(54, "ExtraBold"), fill=LINE)
-    d.text((W - M, 66), nice_date(day), font=font(44, "SemiBold"), fill=LINE, anchor="ra")
-    ix = x0 + 48
-    d.text((ix, y0 + 44), kicker, font=font(64, "SemiBold"), fill=LINE)
-    d.text((ix - 6, y0 + 330), big, font=fit(d, big, 400, x1 - ix - 48, "ExtraBold"), fill=LINE, anchor="lm")
-    d.text((ix, y0 + 536), sub, font=fit(d, sub, 58, x1 - ix - 48, "SemiBold"), fill=LINE)
-    d.rectangle((x0 - 30, net - 5, x1 + 30, net + 5), fill=LINE)
-    y = net + 36
-    for label, text in notes[:3]:
-        d.text((ix, y), label, font=font(38, "Medium"), fill=LINE)
-        d.text((ix, y + 40), text, font=fit(d, text, 58, x1 - ix - 48), fill=LINE)
-        y += 122
-    d.text((M, H - 82), cfg["handle"], font=font(42, "SemiBold"), fill=LINE)
-    d.text((W - M, H - 82), "Swipe for every match", font=font(42, "SemiBold"), fill=LINE, anchor="ra")
-    return im
-
-
 def _frame(cfg, title, day, page, pages):
     im = Image.new("RGB", (W, H), PAPER)
     d = ImageDraw.Draw(im)
@@ -104,12 +80,14 @@ def _row(d, g, y, h, result):
     d.rectangle((split, by, W - M, by + bh) if pick_home else (M, by, split, by + bh), fill=pc)
     f = font(int(34 * s))
     for p, x, a, on in ((pa, M + 12, "lm", not pick_home), (ph, W - M - 12, "rm", pick_home)):
-        if on or p >= 0.09:
+        if on or p >= 0.07:
             d.text((x, by + bh / 2), pct(p), font=f, fill=LINE if on else INK, anchor=a)
+        else:                                       # too thin to hold the number, so put it beside the split
+            d.text((split + (12 if a == "lm" else -12), by + bh / 2), pct(p), font=f, fill=LINE, anchor=a)
 
 
 def pages(cfg, title, day, games, result=False):
-    per = max(7, math.ceil(len(games) / 9))          # 10 slides at most, cover included
+    per = max(7, math.ceil(len(games) / 9))          # 9 slides at most
     n = math.ceil(len(games) / per)
     out = []
     for i in range(n):
