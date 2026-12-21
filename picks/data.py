@@ -54,6 +54,7 @@ def _from_ncaa(day):
         a = next((t for t in c["teams"] if not t.get("isHome")), None)
         if h and a:
             out.append(dict(gid=str(c.get("contestId") or ""), home=h["nameShort"], away=a["nameShort"],
+                            home_slug=h.get("seoname") or "", away_slug=a.get("seoname") or "",
                             home_sets=_sets(h.get("score")), away_sets=_sets(a.get("score")),
                             final=c.get("gameState") == "F", pre=c.get("gameState") == "P",
                             time=c.get("startTime") or "", epoch=_sets(c.get("startTimeEpoch"))))
@@ -66,6 +67,7 @@ def _from_mirror(day):
     for g in js["games"]:
         g = g["game"]
         out.append(dict(gid=str(g.get("gameID") or ""), home=g["home"]["names"]["short"], away=g["away"]["names"]["short"],
+                        home_slug=g["home"]["names"].get("seo") or "", away_slug=g["away"]["names"].get("seo") or "",
                         home_sets=_sets(g["home"]["score"]), away_sets=_sets(g["away"]["score"]),
                         final=g["gameState"] == "final", pre=g["gameState"] == "pre",
                         time=g.get("startTime") or "", epoch=_sets(g.get("startTimeEpoch"))))
