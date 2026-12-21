@@ -1,0 +1,3791 @@
+date,home,away,home_sets,away_sets,neutral
+2021-01-13,Quincy,Indiana Tech,3,0,0
+2021-01-14,North Greenville,Tusculum,3,1,0
+2021-01-15,Limestone,Saint Francis,3,1,1
+2021-01-15,Queens (NC),Saint Francis,3,2,0
+2021-01-16,Campbellsville,Tusculum,3,0,0
+2021-01-16,Lincoln Memorial,Lees-McRae,3,0,0
+2021-01-16,Queens (NC),Saint Francis,1,3,0
+2021-01-19,Alderson Broaddus,Mount Union,0,3,0
+2021-01-20,Lewis,Campbellsville,3,1,0
+2021-01-21,Lourdes,Queens (NC),3,2,0
+2021-01-21,Quincy,Georgetown (KY),3,0,0
+2021-01-22,Erskine,Maranatha Baptist,3,0,1
+2021-01-22,George Mason,Ball St.,3,2,0
+2021-01-22,Lewis,Queens (NC),3,0,0
+2021-01-22,Lindenwood,Georgetown (KY),3,2,0
+2021-01-22,Loyola Chicago,Lincoln Memorial,3,1,0
+2021-01-22,Ohio St.,Penn St.,0,3,0
+2021-01-22,Saint Francis,King (TN),1,3,0
+2021-01-23,Belmont Abbey,Limestone,3,1,0
+2021-01-23,Erskine,Lancaster Bible,3,0,1
+2021-01-23,Erskine,Ottawa (AZ),2,3,1
+2021-01-23,George Mason,Ball St.,1,3,0
+2021-01-23,Lewis,Lincoln Memorial,3,0,0
+2021-01-23,Loyola Chicago,Queens (NC),3,0,0
+2021-01-23,Ohio St.,Penn St.,3,0,0
+2021-01-23,Quincy,Culver-Stockton,3,0,0
+2021-01-23,Saint Francis,King (TN),2,3,0
+2021-01-23,St. Andrews,Alderson Broaddus,1,3,0
+2021-01-24,McKendree,Lincoln Memorial,3,0,0
+2021-01-25,Pepperdine,CUI,3,2,0
+2021-01-27,CUI,Pepperdine,0,3,0
+2021-01-27,Reinhardt,Erskine,2,3,0
+2021-01-28,Alderson Broaddus,Geneva,1,3,0
+2021-01-28,Ball St.,Lincoln Memorial,3,0,0
+2021-01-28,Queens (NC),Belmont Abbey,2,3,0
+2021-01-29,Ball St.,Lincoln Memorial,3,1,0
+2021-01-29,George Mason,Southern Va.,3,0,0
+2021-01-29,King (TN),Lindenwood,0,3,0
+2021-01-29,Mount Olive,Queens (NC),3,2,0
+2021-01-29,Penn St.,Ohio St.,3,0,0
+2021-01-29,Saint Francis,Lewis,0,3,0
+2021-01-29,UCLA,Grand Canyon,3,0,0
+2021-01-30,CUI,Grand Canyon,0,3,0
+2021-01-30,George Mason,Barton,3,0,0
+2021-01-30,Lewis,NJIT,3,2,1
+2021-01-30,Limestone,North Greenville,1,3,0
+2021-01-30,Lincoln Memorial,Lindenwood,1,3,0
+2021-01-30,Loyola Chicago,NJIT,3,0,1
+2021-01-30,Penn St.,Ohio St.,3,0,0
+2021-01-30,Saint Francis,Loyola Chicago,2,3,0
+2021-01-30,Tusculum,Belmont Abbey,0,3,0
+2021-02-02,Alderson Broaddus,Bluefield Univ.,3,2,0
+2021-02-02,Limestone,Emmanuel (GA),3,1,0
+2021-02-03,North Greenville,Belmont Abbey,2,3,0
+2021-02-04,BYU,UCLA,1,3,0
+2021-02-04,Lindenwood,McKendree,0,3,0
+2021-02-04,NJIT,Sacred Heart,3,0,0
+2021-02-04,Penn St.,Saint Francis,3,0,0
+2021-02-04,Queens (NC),Limestone,3,2,0
+2021-02-05,Ball St.,Purdue Fort Wayne,3,1,0
+2021-02-05,George Mason,Charleston (WV),3,2,0
+2021-02-05,Mount Olive,Emmanuel (GA),3,0,0
+2021-02-05,NJIT,Sacred Heart,3,0,0
+2021-02-05,Ohio St.,Lewis,3,1,0
+2021-02-05,Quincy,Loyola Chicago,0,3,0
+2021-02-05,Tusculum,Lincoln Memorial,2,3,0
+2021-02-06,BYU,UCLA,3,0,0
+2021-02-06,Ball St.,Purdue Fort Wayne,3,0,0
+2021-02-06,Barton,Emmanuel (GA),3,1,0
+2021-02-06,George Mason,Charleston (WV),3,0,0
+2021-02-06,Lindenwood,McKendree,0,3,0
+2021-02-06,Ohio St.,Lewis,0,3,0
+2021-02-06,Penn St.,Saint Francis,3,2,0
+2021-02-06,Queens (NC),King (TN),0,3,0
+2021-02-06,Quincy,Loyola Chicago,0,3,0
+2021-02-09,King (TN),Lincoln Memorial,0,3,0
+2021-02-09,Queens (NC),Emmanuel (GA),3,2,0
+2021-02-10,Barton,Limestone,3,1,0
+2021-02-12,BYU,Pepperdine,3,0,0
+2021-02-12,Belmont Abbey,Emmanuel (GA),3,1,0
+2021-02-12,Erskine,North Greenville,0,3,0
+2021-02-12,King (TN),Mount Olive,0,3,0
+2021-02-12,Lees-McRae,Barton,0,3,0
+2021-02-12,Loyola Chicago,Lindenwood,3,0,0
+2021-02-12,McKendree,Ohio St.,3,1,0
+2021-02-12,Purdue Fort Wayne,Quincy,3,1,0
+2021-02-12,Queens (NC),Alderson Broaddus,3,0,0
+2021-02-12,Saint Francis,Charleston (WV),2,3,0
+2021-02-13,BYU,Pepperdine,3,1,0
+2021-02-13,Emmanuel (GA),Lincoln Memorial,3,1,0
+2021-02-13,Erskine,Limestone,0,3,0
+2021-02-13,King (TN),Barton,3,0,0
+2021-02-13,Lees-McRae,Mount Olive,1,3,0
+2021-02-13,Loyola Chicago,Lindenwood,3,1,0
+2021-02-13,McKendree,Ohio St.,3,1,0
+2021-02-13,Penn St.,NJIT,3,1,0
+2021-02-13,Purdue Fort Wayne,Quincy,3,0,0
+2021-02-13,Saint Francis,Charleston (WV),0,3,0
+2021-02-13,UCLA,Southern California,1,3,0
+2021-02-14,Penn St.,NJIT,0,3,0
+2021-02-17,Barton,Queens (NC),3,2,0
+2021-02-17,Erskine,Lees-McRae,3,1,0
+2021-02-18,BYU,Grand Canyon,3,1,0
+2021-02-18,McKendree,Quincy,3,1,0
+2021-02-18,Southern California,UCLA,1,3,0
+2021-02-18,Stanford,Pepperdine,0,3,0
+2021-02-19,Ball St.,Lindenwood,3,0,0
+2021-02-19,Belmont Abbey,Mount Olive,0,3,0
+2021-02-19,Charleston (WV),NJIT,1,3,0
+2021-02-19,Emmanuel (GA),Lees-McRae,3,1,0
+2021-02-19,Erskine,King (TN),3,2,0
+2021-02-19,George Mason,Saint Francis,3,0,0
+2021-02-19,Lewis,Purdue Fort Wayne,3,1,0
+2021-02-19,McKendree,Quincy,3,0,0
+2021-02-19,North Greenville,Barton,3,0,0
+2021-02-19,Sacred Heart,Penn St.,0,3,0
+2021-02-20,BYU,Grand Canyon,3,2,0
+2021-02-20,Ball St.,Lindenwood,3,0,0
+2021-02-20,Belmont Abbey,Barton,0,3,0
+2021-02-20,Charleston (WV),NJIT,1,3,0
+2021-02-20,D'Youville,Daemen,0,3,0
+2021-02-20,Emmanuel (GA),King (TN),0,3,0
+2021-02-20,George Mason,Saint Francis,3,0,0
+2021-02-20,Juniata,Alderson Broaddus,3,0,0
+2021-02-20,Lees-McRae,Queens (NC),0,3,0
+2021-02-20,Lewis,Purdue Fort Wayne,3,2,0
+2021-02-20,Limestone,Erskine,3,0,0
+2021-02-20,North Greenville,Mount Olive,3,1,0
+2021-02-20,Ohio St.,Loyola Chicago,3,2,0
+2021-02-20,Sacred Heart,Penn St.,1,3,0
+2021-02-20,Southern California,UCLA,1,3,0
+2021-02-20,Stanford,Pepperdine,1,3,0
+2021-02-21,Ohio St.,Loyola Chicago,3,0,0
+2021-02-21,UC Irvine,Hawaii,1,3,0
+2021-02-22,UC Irvine,Hawaii,0,3,0
+2021-02-23,Belmont Abbey,Erskine,3,0,0
+2021-02-24,D'Youville,Medaille,0,3,0
+2021-02-24,King (TN),North Greenville,3,2,0
+2021-02-24,Mount Olive,Barton,3,2,0
+2021-02-24,Southern California,Pepperdine,0,3,0
+2021-02-24,UC San Diego,Hawaii,0,3,0
+2021-02-25,Grand Canyon,BYU,3,0,0
+2021-02-25,Loyola Chicago,Purdue Fort Wayne,1,3,0
+2021-02-25,NJIT,Saint Francis,3,0,0
+2021-02-25,UC San Diego,Hawaii,0,3,0
+2021-02-25,UCLA,CUI,3,0,0
+2021-02-26,Charleston (WV),Sacred Heart,3,0,0
+2021-02-26,Daemen,Elmira,3,0,0
+2021-02-26,Lewis,McKendree,1,3,0
+2021-02-26,Limestone,Tusculum,3,1,0
+2021-02-26,NJIT,Saint Francis,3,0,0
+2021-02-26,Penn St.,George Mason,3,1,0
+2021-02-26,Pepperdine,Southern California,3,0,0
+2021-02-26,Quincy,Lindenwood,3,1,0
+2021-02-27,Ball St.,Ohio St.,2,3,0
+2021-02-27,CUI,UCLA,3,2,0
+2021-02-27,Charleston (WV),Sacred Heart,3,1,0
+2021-02-27,Grand Canyon,BYU,0,3,0
+2021-02-27,Lees-McRae,North Greenville,0,3,0
+2021-02-27,Penn St.,George Mason,3,0,0
+2021-02-27,Queens (NC),Tusculum,3,2,0
+2021-02-28,Emmanuel (GA),Mount Olive,2,3,0
+2021-02-28,Erskine,Barton,3,0,0
+2021-03-01,Emmanuel (GA),Barton,3,2,0
+2021-03-01,Erskine,Mount Olive,0,3,0
+2021-03-02,Limestone,Lees-McRae,3,0,0
+2021-03-02,UCLA,CUI,3,0,0
+2021-03-03,Belmont Abbey,Queens (NC),0,3,0
+2021-03-03,North Greenville,King (TN),3,0,0
+2021-03-03,Pepperdine,Stanford,3,0,0
+2021-03-03,UC Santa Barbara,UC San Diego,3,1,0
+2021-03-04,CUI,BYU,0,3,0
+2021-03-04,Lincoln Memorial,Erskine,3,0,0
+2021-03-04,North Greenville,Emmanuel (GA),3,0,0
+2021-03-04,UC Santa Barbara,UC San Diego,3,0,0
+2021-03-05,Barton,King (TN),3,1,0
+2021-03-05,Bluefield Univ.,Erskine,1,3,1
+2021-03-05,George Mason,NJIT,1,3,0
+2021-03-05,Lewis,Ball St.,3,0,0
+2021-03-05,Limestone,Belmont Abbey,3,2,0
+2021-03-05,Medaille,Daemen,1,3,0
+2021-03-05,Mount Olive,Lees-McRae,3,2,0
+2021-03-05,Penn St.,Charleston (WV),3,0,0
+2021-03-05,Saint Francis,Sacred Heart,3,1,0
+2021-03-05,Southern California,BYU,0,3,0
+2021-03-05,Tusculum,Erskine,0,3,0
+2021-03-05,Tusculum,Bluefield Univ.,3,0,0
+2021-03-05,UCLA,Stanford,3,1,0
+2021-03-06,Barton,Lees-McRae,3,0,0
+2021-03-06,George Mason,NJIT,0,3,0
+2021-03-06,Lewis,Ball St.,3,0,0
+2021-03-06,Mount Olive,King (TN),2,3,0
+2021-03-06,North Greenville,Queens (NC),3,1,0
+2021-03-06,Penn St.,Charleston (WV),3,0,0
+2021-03-06,Saint Francis,Sacred Heart,3,0,0
+2021-03-06,Southern California,CUI,2,3,0
+2021-03-06,St. John Fisher,Daemen,2,3,0
+2021-03-06,UCLA,Stanford,3,1,0
+2021-03-07,UC Santa Barbara,UC Irvine,3,0,0
+2021-03-07,UC Santa Barbara,UC Irvine,3,1,0
+2021-03-09,Erskine,Jamestown,1,3,0
+2021-03-09,Lincoln Memorial,Emmanuel (GA),3,0,0
+2021-03-09,Medaille,D'Youville,0,3,0
+2021-03-09,Queens (NC),Lees-McRae,3,0,0
+2021-03-10,King (TN),Queens (NC),0,3,0
+2021-03-10,Lees-McRae,Jamestown,1,3,0
+2021-03-10,Limestone,Barton,3,1,0
+2021-03-10,Tusculum,Emmanuel (GA),1,3,0
+2021-03-11,CUI,Southern California,3,0,0
+2021-03-11,Ohio St.,Ball St.,2,3,0
+2021-03-11,UC Irvine,UC San Diego,3,2,0
+2021-03-11,UC Santa Barbara,Hawaii,1,3,0
+2021-03-11,UCLA,Pepperdine,3,2,0
+2021-03-12,BYU,Stanford,3,0,0
+2021-03-12,Belmont Abbey,King (TN),3,1,0
+2021-03-12,Charleston (WV),George Mason,1,3,0
+2021-03-12,Emmanuel (GA),Jamestown,0,3,0
+2021-03-12,Lindenwood,Quincy,3,1,0
+2021-03-12,McKendree,Lewis,0,3,0
+2021-03-12,North Greenville,Lees-McRae,3,0,0
+2021-03-12,Purdue Fort Wayne,Loyola Chicago,1,3,0
+2021-03-12,Sacred Heart,NJIT,0,3,0
+2021-03-12,UC San Diego,UC Irvine,3,2,0
+2021-03-12,UC Santa Barbara,Hawaii,0,3,0
+2021-03-13,BYU,Stanford,3,0,0
+2021-03-13,Charleston (WV),George Mason,0,3,0
+2021-03-13,Lees-McRae,Belmont Abbey,3,2,0
+2021-03-13,Limestone,Jamestown,2,3,0
+2021-03-13,Pepperdine,UCLA,3,1,0
+2021-03-13,Queens (NC),Lincoln Memorial,3,2,0
+2021-03-13,Sacred Heart,NJIT,0,3,0
+2021-03-13,Southern California,CUI,3,1,0
+2021-03-13,UC Santa Barbara,Hawaii,0,3,0
+2021-03-14,Elmira,Daemen,0,3,0
+2021-03-14,Limestone,Lincoln Memorial,0,3,0
+2021-03-16,Emmanuel (GA),Erskine,3,1,0
+2021-03-16,Lincoln Memorial,King (TN),3,0,0
+2021-03-17,Belmont Abbey,Tusculum,3,0,0
+2021-03-17,Grand Canyon,Southern California,3,0,0
+2021-03-17,North Greenville,Limestone,3,0,0
+2021-03-18,Loyola Chicago,McKendree,3,0,0
+2021-03-18,Queens (NC),Mount Olive,3,0,0
+2021-03-19,Charleston (WV),Saint Francis,2,3,0
+2021-03-19,Emmanuel (GA),North Greenville,3,2,0
+2021-03-19,Erskine,Belmont Abbey,0,3,0
+2021-03-19,King (TN),Limestone,0,3,0
+2021-03-19,Lincoln Memorial,Tusculum,3,0,0
+2021-03-19,Lindenwood,Lewis,0,3,0
+2021-03-19,Loyola Chicago,McKendree,3,1,0
+2021-03-19,NJIT,Penn St.,0,3,0
+2021-03-19,Pepperdine,BYU,1,3,0
+2021-03-19,Purdue Fort Wayne,Ohio St.,1,3,0
+2021-03-19,Quincy,Ball St.,1,3,0
+2021-03-19,Stanford,Grand Canyon,3,0,0
+2021-03-20,Charleston (WV),Saint Francis,0,3,0
+2021-03-20,Emmanuel (GA),Belmont Abbey,1,3,0
+2021-03-20,NJIT,Penn St.,0,3,0
+2021-03-20,Pepperdine,BYU,0,3,0
+2021-03-20,Purdue Fort Wayne,Ohio St.,3,1,0
+2021-03-20,Queens (NC),Barton,3,1,0
+2021-03-20,Quincy,Ball St.,0,3,0
+2021-03-20,Stanford,Grand Canyon,1,3,0
+2021-03-20,UC Irvine,CSUN,3,1,0
+2021-03-20,UC Santa Barbara,Long Beach St.,3,1,0
+2021-03-21,Alderson Broaddus,Tusculum,1,3,0
+2021-03-21,CSUN,UC Irvine,3,1,0
+2021-03-21,George Mason,Sacred Heart,3,0,0
+2021-03-21,Lindenwood,Lewis,0,3,0
+2021-03-21,Long Beach St.,UC Santa Barbara,3,1,0
+2021-03-22,Daemen,D'Youville,3,0,0
+2021-03-23,Geneva,Alderson Broaddus,3,0,0
+2021-03-23,King (TN),Belmont Abbey,2,3,0
+2021-03-23,Lees-McRae,Limestone,1,3,0
+2021-03-23,North Greenville,Life (GA),3,0,0
+2021-03-23,Stanford,UCLA,1,3,0
+2021-03-24,Daemen,St. John Fisher,3,1,0
+2021-03-24,Stanford,UCLA,0,3,0
+2021-03-25,Alderson Broaddus,Carlow,3,0,0
+2021-03-26,Ball St.,Loyola Chicago,0,3,0
+2021-03-26,CSUN,UC Santa Barbara,0,3,0
+2021-03-26,CUI,BYU,0,3,0
+2021-03-26,Hawaii,UC San Diego,3,1,0
+2021-03-26,King (TN),Emmanuel (GA),3,0,0
+2021-03-26,Lees-McRae,Erskine,3,1,0
+2021-03-26,Lewis,Quincy,3,0,0
+2021-03-26,Lincoln Memorial,Limestone,3,2,0
+2021-03-26,Long Beach St.,UC Irvine,3,1,0
+2021-03-26,Mount Olive,Belmont Abbey,3,1,0
+2021-03-26,Ohio St.,Lindenwood,3,0,0
+2021-03-26,Penn St.,Sacred Heart,3,0,0
+2021-03-26,Pepperdine,Grand Canyon,3,0,0
+2021-03-26,Saint Francis,George Mason,2,3,0
+2021-03-26,Southern California,Stanford,3,1,0
+2021-03-27,Ball St.,Loyola Chicago,1,3,0
+2021-03-27,Barton,Belmont Abbey,3,1,0
+2021-03-27,CUI,BYU,0,3,0
+2021-03-27,Carlow,D'Youville,0,3,0
+2021-03-27,Hawaii,UC San Diego,3,0,0
+2021-03-27,King (TN),Erskine,2,3,0
+2021-03-27,Lees-McRae,Emmanuel (GA),2,3,0
+2021-03-27,Lewis,Quincy,3,0,0
+2021-03-27,Lincoln Memorial,Queens (NC),3,0,0
+2021-03-27,Ohio St.,Lindenwood,3,0,0
+2021-03-27,Penn St.,Sacred Heart,3,0,0
+2021-03-27,Pepperdine,Grand Canyon,3,2,0
+2021-03-27,Purdue Fort Wayne,McKendree,3,0,0
+2021-03-27,Saint Francis,George Mason,0,3,0
+2021-03-27,Southern California,Stanford,3,0,0
+2021-03-27,UC Irvine,Long Beach St.,2,3,0
+2021-03-27,UC Santa Barbara,CSUN,3,0,0
+2021-03-28,Pepperdine,Grand Canyon,3,0,0
+2021-03-28,Purdue Fort Wayne,McKendree,0,3,0
+2021-03-28,Southern California,Stanford,3,0,0
+2021-03-30,Belmont Abbey,Lees-McRae,3,0,0
+2021-03-30,Emmanuel (GA),Limestone,3,0,0
+2021-03-30,St. Francis Brooklyn,Sacred Heart,1,3,0
+2021-03-30,St. Francis Brooklyn,Sacred Heart,3,2,0
+2021-03-31,UC Santa Barbara,UC Irvine,3,1,0
+2021-04-01,BYU,Southern California,3,0,0
+2021-04-01,Carlow,Alderson Broaddus,1,3,0
+2021-04-01,Lees-McRae,King (TN),0,3,0
+2021-04-01,Loyola Chicago,Lewis,0,3,0
+2021-04-02,BYU,Southern California,3,1,0
+2021-04-02,CSUN,UC San Diego,0,3,0
+2021-04-02,George Mason,Penn St.,0,3,0
+2021-04-02,Grand Canyon,UCLA,2,3,0
+2021-04-02,Hawaii,Long Beach St.,3,1,0
+2021-04-02,Lindenwood,Purdue Fort Wayne,2,3,0
+2021-04-02,Loyola Chicago,Lewis,2,3,0
+2021-04-02,McKendree,Ball St.,3,1,0
+2021-04-02,Mount Olive,Erskine,3,1,0
+2021-04-02,Quincy,Ohio St.,0,3,0
+2021-04-02,Saint Francis,NJIT,2,3,0
+2021-04-02,St. Francis Brooklyn,Daemen,1,3,0
+2021-04-02,Stanford,CUI,3,1,0
+2021-04-02,UC Irvine,UC Santa Barbara,0,3,0
+2021-04-03,Barton,Erskine,3,2,0
+2021-04-03,D'Youville,Elmira,1,3,0
+2021-04-03,George Mason,Penn St.,3,2,0
+2021-04-03,Grand Canyon,UCLA,1,3,0
+2021-04-03,Hawaii,Long Beach St.,3,2,0
+2021-04-03,Lindenwood,Purdue Fort Wayne,3,2,0
+2021-04-03,McKendree,Ball St.,2,3,0
+2021-04-03,Quincy,Ohio St.,3,2,0
+2021-04-03,Saint Francis,NJIT,0,3,0
+2021-04-03,St. Francis Brooklyn,Daemen,1,3,0
+2021-04-03,Stanford,CUI,3,2,0
+2021-04-03,UC Irvine,UC Santa Barbara,0,3,0
+2021-04-03,UC San Diego,CSUN,3,2,0
+2021-04-06,Barton,Mount Olive,2,3,0
+2021-04-06,Belmont Abbey,North Greenville,3,1,0
+2021-04-06,Erskine,Emmanuel (GA),0,3,0
+2021-04-06,King (TN),Lees-McRae,3,0,0
+2021-04-06,Sacred Heart,St. Francis Brooklyn,0,3,0
+2021-04-06,Sacred Heart,St. Francis Brooklyn,1,3,0
+2021-04-06,Tusculum,Queens (NC),1,3,0
+2021-04-08,Emmanuel (GA),Erskine,3,0,0
+2021-04-08,King (TN),Lees-McRae,3,0,0
+2021-04-09,CSUN,Hawaii,1,3,0
+2021-04-09,Charleston (WV),Penn St.,0,3,0
+2021-04-09,Limestone,Queens (NC),3,2,0
+2021-04-09,Sacred Heart,Saint Francis,1,3,0
+2021-04-09,Southern California,Grand Canyon,0,3,0
+2021-04-09,Tusculum,Alderson Broaddus,3,1,0
+2021-04-09,UC San Diego,Long Beach St.,0,3,0
+2021-04-09,UCLA,BYU,0,3,0
+2021-04-10,Ball St.,Ohio St.,3,1,0
+2021-04-10,CSUN,Hawaii,0,3,0
+2021-04-10,Charleston (WV),Penn St.,0,3,0
+2021-04-10,Lewis,Quincy,3,0,0
+2021-04-10,Long Beach St.,UC San Diego,3,0,0
+2021-04-10,Loyola Chicago,Lindenwood,3,1,0
+2021-04-10,McKendree,Purdue Fort Wayne,3,2,0
+2021-04-10,Sacred Heart,Saint Francis,0,3,0
+2021-04-10,Southern California,Grand Canyon,2,3,0
+2021-04-10,UCLA,BYU,3,1,0
+2021-04-13,Barton,King (TN),0,3,0
+2021-04-13,North Greenville,Emmanuel (GA),3,0,0
+2021-04-13,Tusculum,Limestone,1,3,0
+2021-04-14,UC San Diego,UC Santa Barbara,2,3,0
+2021-04-15,UC San Diego,UC Santa Barbara,0,3,0
+2021-04-16,Alderson Broaddus,Tusculum,0,3,1
+2021-04-16,CSUN,Long Beach St.,3,2,0
+2021-04-16,Grand Canyon,CUI,3,0,0
+2021-04-16,Hawaii,UC Irvine,3,2,0
+2021-04-16,Lincoln Memorial,Tusculum,3,0,1
+2021-04-16,Queens (NC),Limestone,3,0,0
+2021-04-17,Belmont Abbey,North Greenville,3,1,1
+2021-04-17,Grand Canyon,CUI,3,0,0
+2021-04-17,Hawaii,UC Irvine,3,0,0
+2021-04-17,King (TN),Mount Olive,1,3,0
+2021-04-17,Lewis,Ball St.,3,0,0
+2021-04-17,Limestone,Tusculum,0,3,1
+2021-04-17,Long Beach St.,CSUN,3,0,0
+2021-04-17,Loyola Chicago,McKendree,3,2,0
+2021-04-17,Queens (NC),Lincoln Memorial,0,3,0
+2021-04-17,Saint Francis,Charleston (WV),3,1,0
+2021-04-17,UC Santa Barbara,UC San Diego,3,0,0
+2021-04-18,Belmont Abbey,Mount Olive,3,1,1
+2021-04-22,CSUN,UC San Diego,1,3,1
+2021-04-22,CUI,UCLA,1,3,1
+2021-04-22,George Mason,NJIT,3,0,1
+2021-04-22,Grand Canyon,Southern California,3,1,1
+2021-04-22,Long Beach St.,UC Irvine,3,0,1
+2021-04-22,Penn St.,Saint Francis,3,0,0
+2021-04-22,Pepperdine,Stanford,3,1,1
+2021-04-23,BYU,Grand Canyon,3,0,0
+2021-04-23,Hawaii,UC San Diego,2,3,0
+2021-04-23,Long Beach St.,UC Santa Barbara,1,3,1
+2021-04-23,Pepperdine,UCLA,3,0,1
+2021-04-24,BYU,Pepperdine,3,0,0
+2021-04-24,Lewis,Loyola Chicago,3,0,0
+2021-04-24,Penn St.,George Mason,3,1,0
+2021-04-24,UC San Diego,UC Santa Barbara,1,3,1
+2021-05-03,Belmont Abbey,Penn St.,0,3,1
+2021-05-04,Lewis,Penn St.,3,0,1
+2021-05-04,Pepperdine,UC Santa Barbara,1,3,1
+2021-05-06,BYU,Lewis,3,1,1
+2021-05-06,Hawaii,UC Santa Barbara,3,0,1
+2021-05-08,BYU,Hawaii,0,3,1
+2022-01-05,Hawaii,Loyola Chicago,3,0,0
+2022-01-05,Stanford,Lindenwood,3,0,0
+2022-01-06,Central St. (OH),Indiana Tech,2,3,0
+2022-01-06,Penn St.,BYU,3,0,0
+2022-01-06,Stanford,Lindenwood,3,0,0
+2022-01-06,UC Santa Barbara,Southern California,2,3,0
+2022-01-07,Grand Canyon,McKendree,3,1,0
+2022-01-07,Hawaii,Loyola Chicago,3,1,0
+2022-01-07,King (TN),Purdue Fort Wayne,0,3,0
+2022-01-07,Lindenwood,UC Irvine,0,3,1
+2022-01-07,Ohio St.,Central St. (OH),3,0,0
+2022-01-07,UC Santa Barbara,Southern California,1,3,0
+2022-01-08,Erskine,Lancaster Bible,2,3,0
+2022-01-08,Grand Canyon,McKendree,3,1,0
+2022-01-08,Lincoln Memorial,Purdue Fort Wayne,3,0,0
+2022-01-08,Ohio St.,Central St. (OH),3,0,0
+2022-01-08,Penn St.,BYU,3,0,0
+2022-01-08,Stanford,UC Irvine,3,2,0
+2022-01-10,Belmont Abbey,LIU,3,0,0
+2022-01-10,CUI,St. Xavier,3,1,0
+2022-01-11,Belmont Abbey,LIU,3,0,0
+2022-01-11,Edward Waters,Lancaster Bible,2,3,0
+2022-01-11,Lewis,Maryville (MO),3,0,0
+2022-01-11,Tusculum,North Greenville,1,3,0
+2022-01-11,UC Santa Barbara,St. Xavier,3,0,0
+2022-01-12,Ohio St.,Saint Francis,3,0,0
+2022-01-12,Southern California,Princeton,3,0,0
+2022-01-12,UC Irvine,Harvard,3,0,0
+2022-01-13,Ball St.,Maryville (MO),3,0,0
+2022-01-13,Belmont Abbey,CarolinaU,3,0,0
+2022-01-13,CUI,St. Katherine,3,0,0
+2022-01-13,Emmanuel (GA),Queens (NC),3,2,0
+2022-01-13,Penn St.,Grand Canyon,3,0,0
+2022-01-13,Pepperdine,Erskine,3,0,0
+2022-01-14,Barton,George Mason,0,3,0
+2022-01-14,Campbellsville,Limestone,2,3,0
+2022-01-14,Hawaii,Edward Waters,3,0,0
+2022-01-14,LIU,Springfield,0,3,0
+2022-01-14,Lewis,NJIT,3,1,0
+2022-01-14,Loyola Chicago,Saint Francis,3,0,0
+2022-01-14,Pepperdine,Erskine,3,0,0
+2022-01-14,Purdue Fort Wayne,Maryville (MO),3,0,0
+2022-01-14,Southern California,Erskine,3,0,0
+2022-01-14,UC Irvine,Stanford,3,1,0
+2022-01-14,UC San Diego,Harvard,3,1,0
+2022-01-15,Ball St.,Tusculum,3,0,0
+2022-01-15,King (TN),Fort Valley St.,3,0,0
+2022-01-15,Lewis,Saint Francis,3,0,0
+2022-01-15,Limestone,Mt. Vernon Naz.,3,1,1
+2022-01-15,Long Beach St.,Harvard,3,0,0
+2022-01-15,Loyola Chicago,NJIT,3,1,0
+2022-01-15,Mount Olive,George Mason,3,2,0
+2022-01-15,Penn St.,Grand Canyon,3,0,0
+2022-01-15,Queens (NC),Lees-McRae,3,0,0
+2022-01-15,UC San Diego,Stanford,3,0,0
+2022-01-15,UCLA,Princeton,3,0,0
+2022-01-16,Hawaii,Edward Waters,3,0,0
+2022-01-17,Long Beach St.,Erskine,3,0,0
+2022-01-17,Pepperdine,Princeton,3,0,0
+2022-01-18,Endicott,American Int'l,3,0,0
+2022-01-18,Queens (NC),Mount Olive,1,3,0
+2022-01-19,Georgetown (KY),Kentucky St.,3,0,0
+2022-01-19,Mo. Baptist,Quincy,3,1,0
+2022-01-19,UC Santa Barbara,Princeton,1,3,0
+2022-01-20,Limestone,Erskine,3,0,0
+2022-01-20,Purdue Fort Wayne,George Mason,2,3,0
+2022-01-21,American Int'l,Daemen,0,3,0
+2022-01-21,BYU,UC Irvine,3,2,0
+2022-01-21,Ball St.,George Mason,3,0,0
+2022-01-21,Fort Valley St.,Benedict,3,0,0
+2022-01-21,Harvard,Queens (NC),3,0,0
+2022-01-21,Lewis,Long Beach St.,1,3,0
+2022-01-21,Life (GA),Edward Waters,3,1,0
+2022-01-21,Loyola Chicago,Belmont Abbey,3,0,0
+2022-01-21,Maryville (MO),Culver-Stockton,3,1,0
+2022-01-21,McKendree,Central St. (OH),3,0,0
+2022-01-21,Penn St.,Southern California,1,3,1
+2022-01-21,Pepperdine,UC Santa Barbara,2,3,0
+2022-01-21,Quincy,William Penn,3,0,0
+2022-01-21,Randolph-Macon,Alderson Broaddus,3,0,0
+2022-01-21,Stanford,Vanguard,3,0,0
+2022-01-21,UC San Diego,Grand Canyon,1,3,0
+2022-01-21,UCLA,Ohio St.,3,2,0
+2022-01-22,Alderson Broaddus,East. Mennonite,3,1,1
+2022-01-22,American Int'l,Endicott,0,3,0
+2022-01-22,BYU,UC Irvine,3,0,0
+2022-01-22,CUI,Master's,3,0,0
+2022-01-22,CarolinaU,Kentucky St.,3,2,1
+2022-01-22,Cumberland (TN),Kentucky St.,3,0,0
+2022-01-22,D'Youville,SUNY Potsdam,3,0,0
+2022-01-22,Edward Waters,Erskine,3,2,0
+2022-01-22,Harvard,King (TN),3,0,0
+2022-01-22,Kentucky St.,Milligan,3,0,1
+2022-01-22,King (TN),Queens (NC),2,3,1
+2022-01-22,Lewis,Belmont Abbey,3,0,0
+2022-01-22,Lindenwood,Central St. (OH),3,0,0
+2022-01-22,Loyola Chicago,Long Beach St.,0,3,0
+2022-01-22,Maryville (MO),Olivet Nazarene,3,0,0
+2022-01-22,Ohio St.,Southern California,3,1,1
+2022-01-22,Quincy,St. Xavier,3,2,0
+2022-01-22,Randolph-Macon,Alderson Broaddus,3,1,0
+2022-01-22,Sacred Heart,Daemen,3,2,0
+2022-01-22,Saint Francis,LIU,3,0,0
+2022-01-22,St. Francis Brooklyn,Purdue Fort Wayne,1,3,0
+2022-01-22,Stanford,UC Santa Cruz,3,1,0
+2022-01-22,UCLA,Penn St.,3,1,0
+2022-01-23,NJIT,Purdue Fort Wayne,3,0,0
+2022-01-23,Princeton,Daemen,2,3,0
+2022-01-25,Elmira,D'Youville,3,0,0
+2022-01-25,FDU,LIU,1,3,0
+2022-01-25,Limestone,North Greenville,3,2,0
+2022-01-25,Lincoln Memorial,King (TN),3,2,0
+2022-01-25,Quincy,St. Ambrose,3,1,0
+2022-01-26,Southern California,UC Irvine,3,0,0
+2022-01-27,BYU,Mount Olive,3,2,0
+2022-01-27,Grand Canyon,Benedictine Mesa,3,0,0
+2022-01-27,UCLA,CSUN,3,0,0
+2022-01-27,Webber Int'l,Edward Waters,3,2,0
+2022-01-28,Alderson Broaddus,North Greenville,1,3,0
+2022-01-28,CSUN,Cal Lutheran,3,0,0
+2022-01-28,Central St. (OH),Georgetown (KY),0,3,0
+2022-01-28,Charleston (WV),Limestone,3,0,1
+2022-01-28,Cumberland (TN),Maryville (MO),1,3,0
+2022-01-28,Grand Canyon,Master's,3,0,0
+2022-01-28,Judson (IL),Maryville (MO),3,1,0
+2022-01-28,King (TN),McKendree,0,3,0
+2022-01-28,Lees-McRae,Benedict,3,0,0
+2022-01-28,Lincoln Memorial,Loyola Chicago,3,0,0
+2022-01-28,Long Beach St.,Ohio St.,3,1,0
+2022-01-28,NJIT,UC San Diego,3,2,0
+2022-01-28,Pepperdine,Lewis,3,0,0
+2022-01-28,Purdue Fort Wayne,Saint Francis,3,1,0
+2022-01-28,Queens (NC),Barton,3,0,0
+2022-01-28,Quincy,Missouri Valley,2,3,0
+2022-01-28,Sacred Heart,Lasell,3,0,0
+2022-01-28,St. Katherine,CUI,0,3,0
+2022-01-28,UC Irvine,Southern California,2,3,0
+2022-01-28,UC Santa Barbara,Penn St.,3,0,0
+2022-01-29,BYU,Mount Olive,3,1,0
+2022-01-29,Ball St.,Hawaii,3,0,0
+2022-01-29,Belmont Abbey,Fort Valley St.,3,0,1
+2022-01-29,Benedict,Bluefield Univ.,2,3,1
+2022-01-29,D'Youville,St. Francis Brooklyn,1,3,0
+2022-01-29,D'Youville,LIU,1,3,0
+2022-01-29,Daemen,St. Francis Brooklyn,2,3,0
+2022-01-29,Daemen,LIU,3,0,0
+2022-01-29,Edward Waters,Emmanuel (GA),2,3,0
+2022-01-29,Geneva,Alderson Broaddus,2,3,0
+2022-01-29,George Mason,North Greenville,3,1,0
+2022-01-29,King (TN),Loyola Chicago,2,3,0
+2022-01-29,Lees-McRae,Bluefield Univ.,3,0,0
+2022-01-29,Limestone,Barton,3,1,0
+2022-01-29,Lincoln Memorial,McKendree,3,1,0
+2022-01-29,Long Beach St.,Penn St.,2,3,0
+2022-01-29,Princeton,UC San Diego,2,3,0
+2022-01-29,Purdue Fort Wayne,Saint Francis,2,3,0
+2022-01-29,Queens (NC),Charleston (WV),3,1,0
+2022-01-29,Reinhardt,Belmont Abbey,0,3,0
+2022-01-29,Reinhardt,Fort Valley St.,3,0,0
+2022-01-29,UC Santa Barbara,Ohio St.,3,1,0
+2022-01-29,UCLA,Lewis,0,3,0
+2022-01-30,Reinhardt,Emmanuel (GA),3,1,0
+2022-01-31,Ball St.,Hawaii,3,2,0
+2022-01-31,Erskine,Tusculum,3,1,0
+2022-02-01,Daemen,Medaille,3,0,0
+2022-02-01,North Greenville,Tusculum,3,0,0
+2022-02-02,Belmont Abbey,Benedict,3,1,0
+2022-02-02,D'Youville,Hilbert,3,0,0
+2022-02-02,Sacred Heart,FDU,3,0,0
+2022-02-02,Southern California,UC San Diego,3,0,0
+2022-02-03,Alvernia,LIU,1,3,0
+2022-02-03,Lees-McRae,Edward Waters,3,1,0
+2022-02-04,BYU,Ball St.,3,2,0
+2022-02-04,Benedict,Belmont Abbey,0,3,0
+2022-02-04,CSUN,UC Merced,3,1,0
+2022-02-04,Charleston (WV),St. Francis Brooklyn,2,3,0
+2022-02-04,FDU,Hawaii,0,3,1
+2022-02-04,FDU,Stanford,0,3,1
+2022-02-04,Hawaii,Queens (NC),3,0,1
+2022-02-04,Limestone,King (TN),3,1,0
+2022-02-04,Lincoln Memorial,Erskine,3,0,0
+2022-02-04,Long Beach St.,Southern California,3,1,0
+2022-02-04,Loyola Chicago,Grand Canyon,0,3,0
+2022-02-04,McKendree,Maryville (MO),3,0,0
+2022-02-04,NJIT,LIU,3,0,0
+2022-02-04,Penn St.,Princeton,3,0,0
+2022-02-04,Quincy,Grand View,2,3,0
+2022-02-04,Saint Francis,George Mason,3,0,0
+2022-02-04,St. Andrews,Edward Waters,3,2,0
+2022-02-04,Tusculum,Alderson Broaddus,3,1,0
+2022-02-04,UC Irvine,UCLA,1,3,0
+2022-02-04,UC San Diego,CUI,1,3,0
+2022-02-04,UC Santa Barbara,Pepperdine,3,1,0
+2022-02-05,American Int'l,Nichols,0,3,0
+2022-02-05,American Int'l,Russell Sage,3,0,0
+2022-02-05,BYU,Ball St.,1,3,0
+2022-02-05,Charleston (WV),St. Francis Brooklyn,3,0,0
+2022-02-05,FDU,Queens (NC),1,3,1
+2022-02-05,Harvard,Purdue Fort Wayne,1,3,0
+2022-02-05,Hawaii,Stanford,3,1,1
+2022-02-05,LIU,NJIT,0,3,1
+2022-02-05,Lewis,Grand Canyon,3,2,0
+2022-02-05,Limestone,Alderson Broaddus,3,0,0
+2022-02-05,Lincoln Memorial,Emmanuel (GA),3,0,0
+2022-02-05,Lindenwood,Maryville (MO),3,0,0
+2022-02-05,Morehouse,Webber Int'l,0,3,0
+2022-02-05,North Greenville,Edward Waters,3,0,0
+2022-02-05,Penn St.,George Mason,3,0,0
+2022-02-05,Sacred Heart,Purdue Fort Wayne,1,3,0
+2022-02-05,Saint Francis,Princeton,3,1,0
+2022-02-05,Tusculum,Erskine,1,3,0
+2022-02-05,UCLA,UC Irvine,3,2,0
+2022-02-06,Daemen,St. John Fisher,3,2,0
+2022-02-08,Alderson Broaddus,Saint Vincent,3,0,0
+2022-02-08,Emmanuel (GA),Limestone,3,2,0
+2022-02-08,Erskine,North Greenville,3,1,0
+2022-02-08,Hawaii,LIU,3,0,0
+2022-02-08,King (TN),Lees-McRae,3,0,0
+2022-02-08,Maryville (MO),Mo. Baptist,2,3,0
+2022-02-09,CSUN,Vanguard,3,0,0
+2022-02-09,D'Youville,Wells,3,0,0
+2022-02-09,Edward Waters,Webber Int'l,1,3,0
+2022-02-09,Hawaii,LIU,3,0,0
+2022-02-09,Maryville (MO),UHSP,3,0,0
+2022-02-09,Pepperdine,UC Irvine,3,0,0
+2022-02-09,Southern California,UC Santa Barbara,3,0,0
+2022-02-09,UC San Diego,UCLA,1,3,0
+2022-02-10,Lewis,Ball St.,0,3,0
+2022-02-10,Loyola Chicago,Quincy,3,0,0
+2022-02-10,McKendree,Ohio St.,3,1,0
+2022-02-10,Southern California,CSUN,3,0,0
+2022-02-11,BYU,UC San Diego,2,3,0
+2022-02-11,Belmont Abbey,Barton,3,0,0
+2022-02-11,Central St. (OH),Maryville (MO),0,3,0
+2022-02-11,Grand Canyon,UC Santa Barbara,2,3,0
+2022-02-11,Harvard,Penn St.,0,3,0
+2022-02-11,Hawaii,LIU,3,1,0
+2022-02-11,King (TN),Erskine,3,0,0
+2022-02-11,Lees-McRae,Emmanuel (GA),0,3,0
+2022-02-11,Lincoln Memorial,Queens (NC),3,1,0
+2022-02-11,Long Beach St.,UCLA,3,0,0
+2022-02-11,NJIT,George Mason,3,0,0
+2022-02-11,North Greenville,Mount Olive,3,2,0
+2022-02-11,Purdue Fort Wayne,Lindenwood,3,1,0
+2022-02-11,Sacred Heart,Saint Francis,2,3,0
+2022-02-11,Stanford,Menlo,3,0,0
+2022-02-11,Tusculum,Limestone,0,3,0
+2022-02-11,UC Irvine,Pepperdine,3,1,0
+2022-02-12,BYU,UC San Diego,2,3,0
+2022-02-12,Belmont Abbey,Mount Olive,1,3,0
+2022-02-12,Central St. (OH),Maryville (MO),2,3,0
+2022-02-12,Charleston (WV),Fort Valley St.,3,0,0
+2022-02-12,D'Youville,American Int'l,3,0,0
+2022-02-12,Daemen,American Int'l,3,0,0
+2022-02-12,Grand Canyon,UC Santa Barbara,2,3,0
+2022-02-12,Harvard,Saint Francis,1,3,0
+2022-02-12,King (TN),Emmanuel (GA),3,2,0
+2022-02-12,Lees-McRae,Erskine,3,0,0
+2022-02-12,Lewis,Ohio St.,3,1,0
+2022-02-12,Lincoln Memorial,Limestone,3,0,0
+2022-02-12,Loyola Chicago,Lindenwood,3,1,0
+2022-02-12,McKendree,Ball St.,1,3,0
+2022-02-12,NJIT,Princeton,3,1,0
+2022-02-12,North Greenville,Barton,3,2,0
+2022-02-12,Purdue Fort Wayne,Quincy,3,0,0
+2022-02-12,Sacred Heart,Penn St.,0,3,0
+2022-02-12,St. Francis Brooklyn,George Mason,3,2,0
+2022-02-12,Tusculum,Queens (NC),0,3,0
+2022-02-12,Wittenberg,Maryville (MO),0,3,0
+2022-02-13,Charleston (WV),Fort Valley St.,3,0,0
+2022-02-13,St. Francis Brooklyn,Princeton,1,3,0
+2022-02-15,American Int'l,Sacred Heart,0,3,0
+2022-02-15,Daemen,Elmira,3,0,0
+2022-02-15,Erskine,Emmanuel (GA),3,1,0
+2022-02-15,FDU,St. Francis Brooklyn,0,3,0
+2022-02-15,King (TN),North Greenville,0,3,0
+2022-02-16,Life (GA),Morehouse,3,0,0
+2022-02-16,Limestone,Belmont Abbey,3,0,0
+2022-02-16,Mo. Baptist,Maryville (MO),3,1,0
+2022-02-16,Quincy,McKendree,0,3,0
+2022-02-17,Ball St.,Purdue Fort Wayne,3,2,0
+2022-02-17,Ohio St.,Loyola Chicago,2,3,0
+2022-02-18,Benedict,Morehouse,3,0,0
+2022-02-18,Campbellsville,Central St. (OH),3,1,0
+2022-02-18,Emmanuel (GA),Edward Waters,3,1,0
+2022-02-18,Grand Canyon,Pepperdine,1,3,0
+2022-02-18,Harvard,St. Francis Brooklyn,3,1,0
+2022-02-18,Hawaii,Lincoln Memorial,3,0,0
+2022-02-18,LIU,D'Youville,3,0,0
+2022-02-18,Lindenwood,Lewis,3,2,0
+2022-02-18,Princeton,Charleston (WV),3,1,0
+2022-02-18,Russell Sage,American Int'l,1,3,0
+2022-02-18,Sacred Heart,NJIT,0,3,0
+2022-02-18,Saint Francis,Queens (NC),3,0,0
+2022-02-18,Stanford,CSUN,3,0,0
+2022-02-18,Tusculum,Fort Valley St.,3,0,0
+2022-02-18,UC Irvine,CUI,3,0,0
+2022-02-18,UC San Diego,UC Santa Cruz,3,0,0
+2022-02-18,UC Santa Barbara,BYU,3,0,0
+2022-02-19,Alderson Broaddus,Cornerstone,0,3,1
+2022-02-19,Ball St.,Loyola Chicago,1,3,0
+2022-02-19,Belmont Abbey,Erskine,3,0,0
+2022-02-19,FDU,D'Youville,3,0,0
+2022-02-19,George Mason,Queens (NC),3,2,0
+2022-02-19,Harvard,NJIT,3,1,0
+2022-02-19,Hawaii,Lincoln Memorial,3,0,0
+2022-02-19,Lees-McRae,North Greenville,1,3,0
+2022-02-19,Limestone,Edward Waters,3,0,0
+2022-02-19,Lindenwood,McKendree,0,3,0
+2022-02-19,Mt. Vernon Naz.,Alderson Broaddus,3,1,0
+2022-02-19,Penn St.,Saint Francis,3,0,0
+2022-02-19,Princeton,Charleston (WV),3,0,0
+2022-02-19,Quincy,Lewis,0,3,0
+2022-02-19,Sacred Heart,St. Francis Brooklyn,2,3,0
+2022-02-19,UC San Diego,CUI,3,0,0
+2022-02-19,UC Santa Barbara,BYU,3,1,0
+2022-02-19,UCLA,Long Beach St.,3,2,0
+2022-02-19,UHSP,Maryville (MO),1,3,0
+2022-02-20,FDU,D'Youville,3,0,0
+2022-02-20,Grand Canyon,Pepperdine,3,1,0
+2022-02-20,Hawaii,Lincoln Memorial,3,1,0
+2022-02-20,Ohio St.,Purdue Fort Wayne,3,0,0
+2022-02-22,Emmanuel (GA),Tusculum,2,3,0
+2022-02-22,Erskine,Benedict,3,0,0
+2022-02-22,St. Francis Brooklyn,LIU,3,2,0
+2022-02-23,Barton,Mount Olive,0,3,0
+2022-02-23,Belmont Abbey,Lees-McRae,3,0,0
+2022-02-23,CSUN,St. Katherine,3,0,0
+2022-02-23,Daemen,Nazareth,3,1,0
+2022-02-23,Edward Waters,Truett-McConnell,3,0,0
+2022-02-23,Maryville (MO),Fontbonne,3,1,0
+2022-02-23,North Greenville,Bluefield Univ.,3,0,0
+2022-02-23,Pepperdine,Southern California,3,2,0
+2022-02-23,UCLA,CUI,3,1,0
+2022-02-24,Ball St.,Lindenwood,3,1,0
+2022-02-24,Lewis,Purdue Fort Wayne,0,3,0
+2022-02-24,McKendree,Loyola Chicago,3,2,0
+2022-02-24,Ohio St.,Quincy,3,0,0
+2022-02-24,Queens (NC),Limestone,3,1,0
+2022-02-25,BYU,Grand Canyon,1,3,0
+2022-02-25,Ball St.,Quincy,3,0,0
+2022-02-25,Barton,Lees-McRae,2,3,0
+2022-02-25,CUI,UCLA,0,3,0
+2022-02-25,Charleston (WV),Sacred Heart,3,1,0
+2022-02-25,D'Youville,Central St. (OH),0,3,0
+2022-02-25,George Mason,FDU,3,1,0
+2022-02-25,Long Beach St.,Stanford,3,0,0
+2022-02-25,Mount Olive,King (TN),3,2,0
+2022-02-25,NJIT,Saint Francis,3,0,0
+2022-02-25,Ohio St.,Lindenwood,3,0,0
+2022-02-25,Queens (NC),Belmont Abbey,3,2,0
+2022-02-25,Southern California,Pepperdine,3,1,0
+2022-02-25,St. Francis Brooklyn,Penn St.,0,3,0
+2022-02-25,UC Santa Barbara,UC San Diego,3,1,0
+2022-02-26,Alderson Broaddus,FDU,1,3,0
+2022-02-26,BYU,Grand Canyon,2,3,0
+2022-02-26,Barton,King (TN),0,3,0
+2022-02-26,CSUN,Stanford,3,1,0
+2022-02-26,Charleston (WV),Sacred Heart,2,3,0
+2022-02-26,Daemen,Central St. (OH),3,0,0
+2022-02-26,Emmanuel (GA),Belmont Abbey,3,1,0
+2022-02-26,George Mason,Princeton,2,3,0
+2022-02-26,Kentucky St.,Maryville (MO),0,3,0
+2022-02-26,Loyola Chicago,Lewis,3,0,0
+2022-02-26,Mount Olive,Lees-McRae,3,1,0
+2022-02-26,NJIT,Penn St.,2,3,0
+2022-02-26,North Greenville,Erskine,3,0,0
+2022-02-26,Purdue Fort Wayne,McKendree,3,2,0
+2022-02-26,Randolph-Macon,Tusculum,3,1,0
+2022-02-26,Southern Va.,Tusculum,0,3,1
+2022-02-26,St. Francis Brooklyn,Saint Francis,0,3,0
+2022-02-27,Alderson Broaddus,FDU,1,3,0
+2022-02-27,LIU,Saint Francis,0,3,0
+2022-02-27,Nichols,American Int'l,3,0,0
+2022-02-27,Nichols,American Int'l,3,1,0
+2022-02-28,Reinhardt,Morehouse,3,0,0
+2022-03-01,Erskine,Limestone,0,3,0
+2022-03-01,Tusculum,Lincoln Memorial,0,3,0
+2022-03-01,Vanguard,CUI,1,3,0
+2022-03-02,Barton,Queens (NC),1,3,0
+2022-03-02,Bluefield Univ.,Lees-McRae,3,0,0
+2022-03-02,Daemen,D'Youville,3,1,0
+2022-03-02,Fontbonne,Maryville (MO),3,1,0
+2022-03-02,King (TN),Belmont Abbey,3,2,0
+2022-03-02,Lewis,Benedictine (IL),3,0,0
+2022-03-02,North Greenville,Emmanuel (GA),3,1,0
+2022-03-02,UC San Diego,Hawaii,3,2,0
+2022-03-03,CSUN,NJIT,0,3,0
+2022-03-03,CUI,Stanford,3,2,0
+2022-03-03,Lindenwood,Quincy,3,2,0
+2022-03-03,UC Santa Barbara,Cal Lutheran,3,0,0
+2022-03-03,UCLA,Grand Canyon,3,0,0
+2022-03-04,American Int'l,FDU,0,3,0
+2022-03-04,Barton,Tusculum,1,3,0
+2022-03-04,CUI,Stanford,3,1,0
+2022-03-04,Erskine,Edward Waters,3,1,0
+2022-03-04,Fort Valley St.,Central St. (OH),2,3,0
+2022-03-04,Harvard,Princeton,3,1,0
+2022-03-04,Lewis,Emmanuel (GA),3,0,0
+2022-03-04,Long Beach St.,NJIT,3,1,0
+2022-03-04,Loyola Chicago,Purdue Fort Wayne,3,0,0
+2022-03-04,McKendree,Pepperdine,0,3,0
+2022-03-04,Morehouse,Kentucky St.,0,3,0
+2022-03-04,North Greenville,Limestone,2,3,0
+2022-03-04,Penn St.,Charleston (WV),3,0,0
+2022-03-04,Sacred Heart,George Mason,1,3,0
+2022-03-04,Southern California,BYU,3,1,0
+2022-03-04,UC San Diego,Hawaii,0,3,0
+2022-03-04,UC Santa Barbara,LIU,3,0,0
+2022-03-04,UCLA,Grand Canyon,3,0,0
+2022-03-05,CUI,UC Irvine,2,3,0
+2022-03-05,Cumberland (TN),Maryville (MO),3,2,0
+2022-03-05,Edward Waters,Benedict,3,0,0
+2022-03-05,Fort Valley St.,Kentucky St.,3,0,0
+2022-03-05,Harvard,Princeton,3,1,0
+2022-03-05,Long Beach St.,LIU,3,0,0
+2022-03-05,Loyola Chicago,Emmanuel (GA),3,0,0
+2022-03-05,Maryville (MO),Cornerstone,3,1,0
+2022-03-05,Maryville (MO),Thomas More,3,1,0
+2022-03-05,McKendree,Pepperdine,3,2,0
+2022-03-05,Morehouse,Central St. (OH),0,3,0
+2022-03-05,Mount Olive,Tusculum,3,1,0
+2022-03-05,Ohio St.,Lincoln Memorial,3,0,0
+2022-03-05,Queens (NC),King (TN),0,3,0
+2022-03-05,Quincy,Lindenwood,0,3,0
+2022-03-05,Sacred Heart,George Mason,2,3,0
+2022-03-05,Saint Francis,Charleston (WV),3,1,0
+2022-03-05,Southern California,BYU,3,0,0
+2022-03-06,Ohio St.,Lincoln Memorial,3,0,0
+2022-03-06,St. Katherine,LIU,3,1,0
+2022-03-07,Erskine,Alderson Broaddus,3,0,0
+2022-03-07,Fort Valley St.,Maryville (MO),0,3,0
+2022-03-08,Benedict,Erskine,0,3,0
+2022-03-08,Morehouse,Maryville (MO),0,3,0
+2022-03-08,Ohio St.,Penn St.,0,3,0
+2022-03-08,Sacred Heart,American Int'l,3,0,0
+2022-03-08,St. Francis Brooklyn,Edward Waters,3,1,0
+2022-03-09,Benedict,Maryville (MO),3,1,0
+2022-03-09,Benedict,Maryville (MO),1,3,0
+2022-03-09,CUI,UC San Diego,1,3,0
+2022-03-09,LIU,Edward Waters,3,0,0
+2022-03-09,Lees-McRae,Alderson Broaddus,3,0,0
+2022-03-09,Southern California,George Mason,3,0,0
+2022-03-10,Hawaii,Lewis,3,0,0
+2022-03-10,Limestone,McKendree,0,3,1
+2022-03-10,Tusculum,King (TN),0,3,0
+2022-03-10,UC Irvine,Long Beach St.,3,2,0
+2022-03-10,UC Santa Barbara,CSUN,3,0,0
+2022-03-11,BYU,CUI,3,0,0
+2022-03-11,CSUN,UC Santa Barbara,0,3,0
+2022-03-11,Central St. (OH),Benedict,3,0,0
+2022-03-11,Charleston (WV),Purdue Fort Wayne,0,3,0
+2022-03-11,Emmanuel (GA),Alderson Broaddus,3,1,0
+2022-03-11,Kentucky St.,Edward Waters,0,3,0
+2022-03-11,Lindenwood,Lincoln Memorial,3,2,0
+2022-03-11,Long Beach St.,UC Irvine,3,0,0
+2022-03-11,NJIT,Ball St.,1,3,0
+2022-03-11,Pepperdine,George Mason,3,0,0
+2022-03-11,SUNY New Paltz,St. Francis Brooklyn,3,2,0
+2022-03-11,Sacred Heart,LIU,2,3,0
+2022-03-11,Saint Francis,FDU,3,0,0
+2022-03-11,Southern California,Vanguard,3,1,0
+2022-03-11,Stanford,UCLA,3,2,0
+2022-03-12,BYU,CUI,3,1,0
+2022-03-12,Central St. (OH),Purdue Fort Wayne,0,3,0
+2022-03-12,Central St. (OH),Edward Waters,3,1,0
+2022-03-12,Charleston (WV),King (TN),2,3,0
+2022-03-12,Emmanuel (GA),Fort Valley St.,3,1,0
+2022-03-12,Grand Canyon,Harvard,3,0,0
+2022-03-12,Hawaii,Lewis,3,1,0
+2022-03-12,Kentucky St.,Benedict,0,3,0
+2022-03-12,Limestone,Quincy,3,1,1
+2022-03-12,McKendree,Lincoln Memorial,0,3,0
+2022-03-12,Princeton,Ball St.,0,3,0
+2022-03-12,Saint Francis,Ohio St.,3,1,0
+2022-03-12,Stanford,UCLA,1,3,0
+2022-03-12,Tusculum,Indiana Tech,1,3,0
+2022-03-12,UC Irvine,George Mason,3,1,0
+2022-03-13,Grand Canyon,Harvard,3,0,0
+2022-03-13,Lincoln Memorial,Quincy,2,3,1
+2022-03-13,Lindenwood,Limestone,3,2,0
+2022-03-13,Loyola Chicago,Daemen,3,1,0
+2022-03-13,Penn St.,Ohio St.,3,1,0
+2022-03-14,Benedictine (IL),Daemen,0,3,0
+2022-03-15,Alderson Broaddus,St. Andrews,1,3,1
+2022-03-15,Bluefield Univ.,Alderson Broaddus,3,1,0
+2022-03-15,Maryville (MO),Lincoln (IL),3,2,0
+2022-03-16,Benedict,Fort Valley St.,1,3,0
+2022-03-16,Lees-McRae,Belmont Abbey,3,2,0
+2022-03-16,Morehouse,Reinhardt,0,3,0
+2022-03-16,North Greenville,King (TN),3,0,0
+2022-03-16,Ohio St.,Ball St.,2,3,0
+2022-03-16,Pepperdine,CSUN,3,0,0
+2022-03-17,Alderson Broaddus,Limestone,1,3,0
+2022-03-17,CUI,Ottawa (KS),3,0,0
+2022-03-17,Lewis,McKendree,3,1,0
+2022-03-17,Purdue Fort Wayne,Daemen,3,2,0
+2022-03-18,Alderson Broaddus,Limestone,0,3,0
+2022-03-18,CSUN,Pepperdine,0,3,0
+2022-03-18,Emmanuel (GA),Barton,3,1,0
+2022-03-18,Erskine,Mount Olive,0,3,0
+2022-03-18,Fort Valley St.,Morehouse,3,0,0
+2022-03-18,George Mason,Saint Francis,3,0,0
+2022-03-18,Grand Canyon,Tusculum,3,0,0
+2022-03-18,Long Beach St.,CUI,3,0,0
+2022-03-18,Mount Union,Daemen,1,3,0
+2022-03-18,NJIT,Charleston (WV),3,0,0
+2022-03-18,Princeton,Penn St.,1,3,0
+2022-03-18,Queens (NC),North Greenville,0,3,0
+2022-03-18,SUNY Potsdam,D'Youville,0,3,0
+2022-03-18,Sacred Heart,Harvard,1,3,0
+2022-03-18,Southern California,Menlo,3,0,0
+2022-03-19,Ball St.,Ohio St.,3,1,0
+2022-03-19,Belmont Abbey,Rutgers-Newark,3,0,1
+2022-03-19,Benedictine Mesa,Tusculum,3,1,1
+2022-03-19,D'Youville,VTSU-Johnson,3,0,1
+2022-03-19,D'Youville,Elmira,2,3,1
+2022-03-19,Emmanuel (GA),Mount Olive,0,3,0
+2022-03-19,Erskine,Barton,3,2,0
+2022-03-19,Grand Canyon,Tusculum,3,0,0
+2022-03-19,Harvard,Sacred Heart,3,1,0
+2022-03-19,King (TN),Queens (NC),3,2,0
+2022-03-19,McKendree,Lewis,3,2,0
+2022-03-19,Morehouse,Benedict,0,3,0
+2022-03-19,NJIT,Charleston (WV),3,2,0
+2022-03-19,Princeton,Saint Francis,3,0,0
+2022-03-19,Purdue Fort Wayne,Loyola Chicago,1,3,0
+2022-03-19,Randolph-Macon,Belmont Abbey,2,3,0
+2022-03-20,Fort Valley St.,Edward Waters,1,3,0
+2022-03-20,George Mason,Penn St.,0,3,0
+2022-03-22,Belmont Abbey,North Greenville,3,0,0
+2022-03-22,Benedict,Lees-McRae,3,0,0
+2022-03-22,Emmanuel (GA),Lincoln Memorial,0,3,0
+2022-03-22,Sacred Heart,Eastern Nazarene,3,1,0
+2022-03-23,Princeton,St. Francis Brooklyn,3,0,0
+2022-03-24,Loyola Chicago,McKendree,2,3,0
+2022-03-24,Morehouse,Edward Waters,0,3,0
+2022-03-24,Purdue Fort Wayne,Lewis,0,3,0
+2022-03-25,Barton,North Greenville,0,3,0
+2022-03-25,CUI,Grand Canyon,3,0,0
+2022-03-25,D'Youville,FDU,3,1,0
+2022-03-25,Emmanuel (GA),King (TN),1,3,0
+2022-03-25,Erskine,Lees-McRae,3,0,0
+2022-03-25,George Mason,NJIT,3,1,0
+2022-03-25,Hawaii,CSUN,3,1,0
+2022-03-25,Kentucky St.,Alderson Broaddus,1,3,0
+2022-03-25,LIU,American Int'l,3,0,0
+2022-03-25,Lindenwood,Ohio St.,3,2,0
+2022-03-25,Morehouse,UCLA,0,3,0
+2022-03-25,Mount Olive,Belmont Abbey,3,0,0
+2022-03-25,Penn St.,Harvard,3,0,0
+2022-03-25,Pepperdine,BYU,2,3,0
+2022-03-25,Queens (NC),Lincoln Memorial,0,3,0
+2022-03-25,Quincy,Ball St.,0,3,0
+2022-03-25,Saint Francis,Sacred Heart,2,3,0
+2022-03-25,Stanford,Southern California,3,1,0
+2022-03-25,Truett-McConnell,Edward Waters,0,3,0
+2022-03-25,UC San Diego,UC Irvine,3,1,0
+2022-03-25,UC Santa Barbara,Long Beach St.,0,3,0
+2022-03-26,Alderson Broaddus,Central St. (OH),0,3,1
+2022-03-26,American Int'l,King's (PA),0,3,1
+2022-03-26,Barton,Belmont Abbey,0,3,0
+2022-03-26,CUI,Grand Canyon,1,3,0
+2022-03-26,Daemen,FDU,3,0,0
+2022-03-26,Emmanuel (GA),Lees-McRae,3,0,0
+2022-03-26,Erskine,King (TN),0,3,0
+2022-03-26,Fort Valley St.,UCLA,0,3,0
+2022-03-26,George Mason,St. Francis Brooklyn,3,2,0
+2022-03-26,Hawaii,CSUN,3,0,0
+2022-03-26,Kentucky St.,Central St. (OH),0,3,0
+2022-03-26,Lewis,Loyola Chicago,0,3,0
+2022-03-26,Limestone,Lincoln Memorial,0,3,0
+2022-03-26,Lindenwood,Ball St.,0,3,0
+2022-03-26,Long Beach St.,UC Santa Barbara,3,1,0
+2022-03-26,McKendree,Purdue Fort Wayne,3,1,0
+2022-03-26,Mount Olive,North Greenville,2,3,0
+2022-03-26,Penn St.,Sacred Heart,3,0,0
+2022-03-26,Pepperdine,BYU,3,0,0
+2022-03-26,Princeton,NJIT,3,1,0
+2022-03-26,Queens (NC),Tusculum,3,1,0
+2022-03-26,Quincy,Ohio St.,0,3,0
+2022-03-26,Saint Francis,Harvard,1,3,0
+2022-03-26,Stanford,Southern California,1,3,0
+2022-03-26,UC Irvine,UC San Diego,2,3,0
+2022-03-26,Widener,American Int'l,3,0,0
+2022-03-27,Edward Waters,LIU,0,3,0
+2022-03-27,Limestone,Tusculum,3,2,0
+2022-03-28,Edward Waters,LIU,1,3,0
+2022-03-29,Alderson Broaddus,Geneva,3,2,0
+2022-03-29,Belmont Abbey,Emmanuel (GA),2,3,0
+2022-03-29,King (TN),Lincoln Memorial,1,3,0
+2022-03-29,Lees-McRae,Queens (NC),0,3,0
+2022-03-29,Mount Olive,Barton,3,0,0
+2022-03-29,St. Francis Brooklyn,FDU,3,0,0
+2022-03-30,UC Irvine,UC Santa Barbara,1,3,0
+2022-03-31,Ball St.,McKendree,3,0,0
+2022-03-31,Belmont Abbey,Limestone,0,3,0
+2022-03-31,CUI,Pepperdine,0,3,0
+2022-03-31,Grand Canyon,Stanford,3,0,0
+2022-03-31,King (TN),Tusculum,3,0,0
+2022-03-31,Lindenwood,Loyola Chicago,0,3,0
+2022-03-31,Ohio St.,Lewis,1,3,0
+2022-03-31,Quincy,Purdue Fort Wayne,0,3,0
+2022-03-31,Southern California,UCLA,0,3,0
+2022-03-31,UC San Diego,CSUN,0,3,0
+2022-04-01,Alderson Broaddus,Lincoln Memorial,0,3,0
+2022-04-01,Alderson Broaddus,Carlow,3,0,0
+2022-04-01,Barton,Erskine,0,3,0
+2022-04-01,Belmont Abbey,Queens (NC),2,3,0
+2022-04-01,Benedict,Kentucky St.,3,0,0
+2022-04-01,Carlow,Lincoln Memorial,0,3,1
+2022-04-01,Charleston (WV),George Mason,1,3,0
+2022-04-01,Edward Waters,Central St. (OH),3,1,0
+2022-04-01,FDU,American Int'l,3,0,0
+2022-04-01,Long Beach St.,Hawaii,3,1,0
+2022-04-01,Morehouse,Fort Valley St.,0,3,0
+2022-04-01,Mount Olive,Emmanuel (GA),3,0,0
+2022-04-01,NJIT,Sacred Heart,3,0,0
+2022-04-01,Saint Francis,Daemen,3,1,0
+2022-04-01,St. Francis Brooklyn,Harvard,0,3,0
+2022-04-01,UC Santa Barbara,UC Irvine,3,0,0
+2022-04-02,Ball St.,Lewis,3,0,0
+2022-04-02,Barton,Emmanuel (GA),1,3,0
+2022-04-02,Benedict,Central St. (OH),1,3,0
+2022-04-02,CSUN,UC San Diego,0,3,0
+2022-04-02,Charleston (WV),George Mason,2,3,0
+2022-04-02,Edward Waters,Kentucky St.,3,0,0
+2022-04-02,FDU,Princeton,1,3,0
+2022-04-02,Grand Canyon,Stanford,3,1,0
+2022-04-02,Lees-McRae,King (TN),0,3,0
+2022-04-02,Lindenwood,Purdue Fort Wayne,1,3,0
+2022-04-02,Long Beach St.,Hawaii,3,1,0
+2022-04-02,Mount Olive,Erskine,3,2,0
+2022-04-02,NJIT,Harvard,3,0,0
+2022-04-02,North Greenville,Belmont Abbey,3,0,0
+2022-04-02,Ohio St.,McKendree,3,2,0
+2022-04-02,Pepperdine,CUI,3,0,0
+2022-04-02,Quincy,Loyola Chicago,0,3,0
+2022-04-02,Saint Francis,Penn St.,0,3,0
+2022-04-02,St. Francis Brooklyn,Sacred Heart,3,2,0
+2022-04-02,UCLA,Southern California,3,2,0
+2022-04-03,American Int'l,LIU,0,3,0
+2022-04-05,Belmont Abbey,King (TN),1,3,0
+2022-04-05,Charleston (WV),Central St. (OH),3,0,0
+2022-04-05,Emmanuel (GA),Erskine,3,1,0
+2022-04-05,LIU,St. Francis Brooklyn,3,2,0
+2022-04-05,Mount Olive,Queens (NC),2,3,0
+2022-04-05,North Greenville,Lees-McRae,3,0,0
+2022-04-06,Springfield,Sacred Heart,3,0,0
+2022-04-07,Lewis,Quincy,3,1,0
+2022-04-07,Limestone,Emmanuel (GA),2,3,0
+2022-04-07,Loyola Chicago,Ball St.,3,0,0
+2022-04-07,McKendree,Lindenwood,3,0,0
+2022-04-07,Pepperdine,UCLA,0,3,0
+2022-04-07,Purdue Fort Wayne,Ohio St.,2,3,0
+2022-04-08,Alderson Broaddus,D'Youville,2,3,0
+2022-04-08,CSUN,UC Irvine,1,3,0
+2022-04-08,Central St. (OH),Morehouse,3,0,0
+2022-04-08,FDU,George Mason,0,3,0
+2022-04-08,Harvard,Charleston (WV),1,3,0
+2022-04-08,Hawaii,UC Santa Barbara,3,0,0
+2022-04-08,Kentucky St.,Fort Valley St.,0,3,0
+2022-04-08,King (TN),Barton,3,0,0
+2022-04-08,LIU,Sacred Heart,1,3,0
+2022-04-08,Lees-McRae,Mount Olive,1,3,0
+2022-04-08,Long Beach St.,UC San Diego,3,0,0
+2022-04-08,Penn St.,St. Francis Brooklyn,3,0,0
+2022-04-08,Saint Francis,NJIT,3,2,0
+2022-04-08,Southern California,CUI,3,0,0
+2022-04-08,Stanford,BYU,3,0,0
+2022-04-08,Tusculum,Edward Waters,3,2,0
+2022-04-09,Alderson Broaddus,Queens (NC),1,3,0
+2022-04-09,Benedict,Edward Waters,0,3,0
+2022-04-09,CUI,Southern California,0,3,0
+2022-04-09,Central St. (OH),Fort Valley St.,3,0,0
+2022-04-09,D'Youville,Queens (NC),0,3,1
+2022-04-09,Emmanuel (GA),North Greenville,1,3,0
+2022-04-09,Erskine,Belmont Abbey,3,2,0
+2022-04-09,Harvard,Charleston (WV),2,3,0
+2022-04-09,Hawaii,UC Santa Barbara,3,2,0
+2022-04-09,Kentucky St.,Morehouse,3,0,0
+2022-04-09,King (TN),Mount Olive,3,1,0
+2022-04-09,LIU,FDU,3,2,0
+2022-04-09,Lees-McRae,Barton,3,0,0
+2022-04-09,Lewis,Lindenwood,3,1,0
+2022-04-09,Lincoln Memorial,Tusculum,3,0,0
+2022-04-09,Loyola Chicago,Ohio St.,0,3,0
+2022-04-09,McKendree,Quincy,3,0,0
+2022-04-09,Penn St.,NJIT,3,0,0
+2022-04-09,Princeton,George Mason,3,0,0
+2022-04-09,Purdue Fort Wayne,Ball St.,1,3,0
+2022-04-09,Sacred Heart,Lancaster Bible,3,1,0
+2022-04-09,Saint Francis,St. Francis Brooklyn,3,0,0
+2022-04-09,Stanford,BYU,3,2,0
+2022-04-09,UC Irvine,CSUN,3,0,0
+2022-04-09,UC San Diego,Long Beach St.,3,2,0
+2022-04-09,UCLA,Pepperdine,3,0,0
+2022-04-13,Belmont Abbey,Lees-McRae,3,1,0
+2022-04-13,Erskine,Barton,3,0,0
+2022-04-14,Limestone,Queens (NC),1,3,0
+2022-04-14,Pepperdine,Stanford,3,0,0
+2022-04-15,BYU,UCLA,1,3,0
+2022-04-15,CUI,UC Santa Barbara,0,3,0
+2022-04-15,Central St. (OH),Kentucky St.,3,0,0
+2022-04-15,Charleston (WV),Penn St.,1,3,0
+2022-04-15,Edward Waters,Fort Valley St.,3,2,0
+2022-04-15,George Mason,Harvard,2,3,0
+2022-04-15,Grand Canyon,Southern California,2,3,0
+2022-04-15,Long Beach St.,CSUN,3,2,0
+2022-04-15,NJIT,St. Francis Brooklyn,3,1,0
+2022-04-15,Princeton,Sacred Heart,3,0,0
+2022-04-15,UC Irvine,Hawaii,0,3,0
+2022-04-16,BYU,UCLA,2,3,0
+2022-04-16,Ball St.,Quincy,3,0,0
+2022-04-16,CSUN,Long Beach St.,0,3,0
+2022-04-16,Charleston (WV),Saint Francis,3,1,0
+2022-04-16,D'Youville,Daemen,0,3,0
+2022-04-16,Edward Waters,Morehouse,3,0,0
+2022-04-16,George Mason,Harvard,0,3,0
+2022-04-16,Grand Canyon,Southern California,0,3,0
+2022-04-16,Lewis,Ohio St.,3,2,0
+2022-04-16,Loyola Chicago,Lindenwood,3,0,0
+2022-04-16,McKendree,Purdue Fort Wayne,1,3,0
+2022-04-16,Pepperdine,Stanford,3,2,0
+2022-04-16,Princeton,Sacred Heart,3,0,0
+2022-04-16,St. Francis Brooklyn,NJIT,0,3,0
+2022-04-16,UC Irvine,Hawaii,2,3,0
+2022-04-16,UC San Diego,UC Santa Barbara,1,3,0
+2022-04-19,Benedict,Kentucky St.,3,0,1
+2022-04-19,Benedict,Central St. (OH),1,3,1
+2022-04-19,Edward Waters,Fort Valley St.,3,2,1
+2022-04-19,Emmanuel (GA),Erskine,3,2,0
+2022-04-19,Fort Valley St.,Morehouse,3,0,1
+2022-04-19,Mount Olive,Belmont Abbey,3,2,0
+2022-04-20,BYU,Pepperdine,2,3,1
+2022-04-20,Ball St.,Lewis,3,0,0
+2022-04-20,Benedict,Morehouse,3,0,1
+2022-04-20,Benedict,Fort Valley St.,3,2,1
+2022-04-20,CUI,Southern California,0,3,1
+2022-04-20,Central St. (OH),Edward Waters,3,2,1
+2022-04-20,Fort Valley St.,Kentucky St.,3,0,1
+2022-04-20,George Mason,NJIT,1,3,1
+2022-04-20,Grand Canyon,Stanford,1,3,1
+2022-04-20,Loyola Chicago,Purdue Fort Wayne,0,3,0
+2022-04-20,Princeton,Saint Francis,3,0,1
+2022-04-21,Benedict,Edward Waters,0,3,1
+2022-04-21,CSUN,UC Santa Barbara,0,3,1
+2022-04-21,Central St. (OH),Edward Waters,3,2,1
+2022-04-21,Harvard,NJIT,1,3,1
+2022-04-21,Penn St.,Princeton,2,3,0
+2022-04-21,Pepperdine,Southern California,3,1,1
+2022-04-21,Stanford,UCLA,3,2,1
+2022-04-21,UC Irvine,UC San Diego,3,0,1
+2022-04-22,Alderson Broaddus,Lincoln Memorial,0,3,1
+2022-04-22,Alderson Broaddus,FDU,1,3,1
+2022-04-22,D'Youville,Tusculum,0,3,1
+2022-04-22,Daemen,Tusculum,3,0,1
+2022-04-22,Emmanuel (GA),North Greenville,0,3,1
+2022-04-22,FDU,Limestone,0,3,1
+2022-04-22,Hawaii,UC Santa Barbara,3,0,0
+2022-04-22,Limestone,Lincoln Memorial,0,3,1
+2022-04-22,Long Beach St.,UC Irvine,3,1,1
+2022-04-22,Mount Olive,King (TN),3,1,0
+2022-04-22,Queens (NC),D'Youville,3,0,0
+2022-04-22,Queens (NC),Daemen,1,3,0
+2022-04-23,Alderson Broaddus,D'Youville,0,3,1
+2022-04-23,Ball St.,Purdue Fort Wayne,3,0,0
+2022-04-23,FDU,Tusculum,2,3,1
+2022-04-23,Hawaii,Long Beach St.,3,0,0
+2022-04-23,Lincoln Memorial,Daemen,3,0,0
+2022-04-23,Mount Olive,North Greenville,2,3,0
+2022-04-23,NJIT,Princeton,1,3,1
+2022-04-23,Pepperdine,Stanford,3,2,1
+2022-04-23,Queens (NC),Limestone,3,0,0
+2022-05-01,North Greenville,Princeton,3,0,1
+2022-05-03,Hawaii,North Greenville,3,0,1
+2022-05-03,UCLA,Pepperdine,3,1,0
+2022-05-05,Ball St.,Hawaii,2,3,1
+2022-05-05,UCLA,Long Beach St.,2,3,0
+2022-05-07,Hawaii,Long Beach St.,3,0,1
+2023-01-03,CUI,Keyano (CAN),3,0,0
+2023-01-04,Pepperdine,Lincoln Memorial,3,0,0
+2023-01-05,CSUN,UCLA,0,3,1
+2023-01-05,Lincoln Memorial,UC San Diego,2,3,1
+2023-01-05,Ohio St.,Central St. (OH),3,0,0
+2023-01-05,UC Santa Barbara,Southern California,3,1,0
+2023-01-06,BYU,McKendree,3,0,0
+2023-01-06,Belmont Abbey,Eastern Nazarene,3,0,1
+2023-01-06,Belmont Abbey,St. Francis Brooklyn,0,3,1
+2023-01-06,CSUN,Southern California,0,3,1
+2023-01-06,Eastern Nazarene,FDU,0,3,1
+2023-01-06,Erskine,Tusculum,3,0,0
+2023-01-06,Grand Canyon,Lindenwood,3,1,0
+2023-01-06,Lewis,UC Irvine,1,3,1
+2023-01-06,Penn St.,Central St. (OH),3,1,0
+2023-01-06,Purdue Fort Wayne,King (TN),3,0,0
+2023-01-06,Stanford,Saint Francis,3,1,0
+2023-01-06,UC San Diego,UCLA,0,3,1
+2023-01-06,UC Santa Barbara,Lincoln Memorial,2,3,0
+2023-01-07,American Int'l,Eastern Nazarene,0,3,1
+2023-01-07,American Int'l,St. Francis Brooklyn,0,3,1
+2023-01-07,BYU,Lewis,3,1,0
+2023-01-07,Belmont Abbey,FDU,1,3,1
+2023-01-07,CSUN,Lincoln Memorial,3,0,1
+2023-01-07,Eastern Nazarene,St. Francis Brooklyn,0,3,1
+2023-01-07,Emmanuel (GA),Tusculum,3,1,0
+2023-01-07,McKendree,UC Irvine,0,3,1
+2023-01-07,Ohio St.,Penn St.,1,3,0
+2023-01-07,Purdue Fort Wayne,NJIT,0,3,0
+2023-01-07,Southern California,UC San Diego,3,2,1
+2023-01-07,Stanford,Saint Francis,3,2,0
+2023-01-07,UC Santa Barbara,UCLA,0,3,0
+2023-01-08,Grand Canyon,Lindenwood,3,0,0
+2023-01-09,D'Youville,Princeton,0,3,0
+2023-01-09,Loyola Chicago,Missouri S&T,3,0,0
+2023-01-10,Belmont Abbey,LIU,0,3,0
+2023-01-10,Daemen,Princeton,3,1,0
+2023-01-10,Lewis,Missouri S&T,3,0,0
+2023-01-10,McKendree,NJIT,3,1,0
+2023-01-11,CUI,Vanguard,3,0,0
+2023-01-11,Erskine,Central St. (OH),2,3,0
+2023-01-11,Lewis,King (TN),3,0,0
+2023-01-11,Lindenwood,NJIT,3,0,0
+2023-01-11,Queens (NC),LIU,1,3,0
+2023-01-11,Springfield,St. Francis Brooklyn,3,0,0
+2023-01-12,Hawaii,Ball St.,3,1,0
+2023-01-12,Limestone,LIU,3,1,0
+2023-01-12,Loyola Chicago,King (TN),3,0,0
+2023-01-12,Tusculum,Mount Olive,1,3,0
+2023-01-13,American Int'l,FDU,0,3,0
+2023-01-13,CSUN,Cal Lutheran,3,0,0
+2023-01-13,Charleston (WV),Belmont Abbey,3,0,0
+2023-01-13,George Mason,Grand Canyon,0,3,0
+2023-01-13,Hawaii,Ball St.,3,1,0
+2023-01-13,Lincoln Memorial,Mount Olive,3,0,0
+2023-01-13,Lindenwood,Southern California,0,3,1
+2023-01-13,Long Beach St.,King (TN),3,0,0
+2023-01-13,Loyola Chicago,UC San Diego,3,0,0
+2023-01-13,Maryville (MO),Kentucky St.,3,1,0
+2023-01-13,Penn St.,Daemen,3,0,0
+2023-01-13,Pepperdine,Master's,3,0,0
+2023-01-13,Purdue Fort Wayne,Carthage,3,0,0
+2023-01-13,Sacred Heart,Harvard,1,3,0
+2023-01-13,Stanford,UC Santa Barbara,3,0,0
+2023-01-13,Tusculum,Barton,3,2,0
+2023-01-13,UC Irvine,Emmanuel (GA),3,0,0
+2023-01-13,UCLA,Princeton,3,1,0
+2023-01-14,Belmont Abbey,D'Youville,0,3,1
+2023-01-14,FDU,American Int'l,3,0,0
+2023-01-14,Grand Canyon,Ohio St.,3,2,1
+2023-01-14,King (TN),Southern California,0,3,1
+2023-01-14,Lewis,UC San Diego,3,1,0
+2023-01-14,Lincoln Memorial,Barton,3,0,0
+2023-01-14,Long Beach St.,Lindenwood,3,0,0
+2023-01-14,Missouri S&T,Kentucky St.,3,0,0
+2023-01-14,NJIT,Sacred Heart,3,0,0
+2023-01-14,North Greenville,Queens (NC),3,0,0
+2023-01-14,Penn St.,Merrimack,3,0,0
+2023-01-14,Pepperdine,Emmanuel (GA),3,0,0
+2023-01-14,Stanford,UC Santa Barbara,3,2,0
+2023-01-15,Charleston (WV),D'Youville,3,0,0
+2023-01-15,George Mason,Ohio St.,1,3,0
+2023-01-16,Master's,Emmanuel (GA),3,0,0
+2023-01-16,Pepperdine,Princeton,3,0,0
+2023-01-17,Merrimack,Harvard,0,3,0
+2023-01-17,Tusculum,Erskine,3,1,0
+2023-01-17,UC San Diego,Emmanuel (GA),3,0,0
+2023-01-18,CSUN,Master's,3,1,0
+2023-01-18,CUI,Princeton,1,3,0
+2023-01-18,Hawaii,Saint Francis,3,0,0
+2023-01-18,Queens (NC),Lees-McRae,3,0,0
+2023-01-18,Sacred Heart,Stevens,3,2,0
+2023-01-18,UC Irvine,Southern California,3,2,0
+2023-01-18,UC San Diego,Menlo,3,0,0
+2023-01-19,CUI,Menlo,3,1,0
+2023-01-19,Charleston (WV),Lincoln Memorial,3,0,1
+2023-01-19,George Mason,LIU,1,3,0
+2023-01-19,King (TN),Quincy,3,1,0
+2023-01-19,Limestone,Quincy,2,3,1
+2023-01-19,North Greenville,Tusculum,3,0,0
+2023-01-19,Southern California,UC Santa Barbara,3,2,0
+2023-01-20,Adrian,Alderson Broaddus,3,2,1
+2023-01-20,BYU,FDU,3,0,0
+2023-01-20,Ball St.,Harvard,3,0,0
+2023-01-20,Barton,Randolph-Macon,1,3,0
+2023-01-20,CSUN,Menlo,3,0,0
+2023-01-20,Charleston (WV),Quincy,3,0,1
+2023-01-20,D'Youville,American Int'l,3,0,0
+2023-01-20,Hawaii,Saint Francis,3,0,0
+2023-01-20,Hiram,Kentucky St.,3,1,0
+2023-01-20,King (TN),Limestone,1,3,0
+2023-01-20,LIU,Long Beach St.,0,3,1
+2023-01-20,Lewis,Stanford,1,3,1
+2023-01-20,Lincoln Memorial,Quincy,3,0,1
+2023-01-20,Mount Olive,Merrimack,3,0,0
+2023-01-20,NJIT,Loyola Chicago,0,3,0
+2023-01-20,Ohio St.,Maryville (MO),3,0,0
+2023-01-20,Penn St.,Pepperdine,3,1,1
+2023-01-20,Purdue Fort Wayne,Missouri S&T,3,0,0
+2023-01-20,UC Irvine,CUI,3,0,0
+2023-01-20,UCLA,UC Santa Barbara,3,0,0
+2023-01-21,Adrian,Kentucky St.,3,0,1
+2023-01-21,Alderson Broaddus,Kentucky St.,3,2,0
+2023-01-21,BYU,FDU,3,0,0
+2023-01-21,Ball St.,Tusculum,3,2,0
+2023-01-21,Barton,Merrimack,1,3,0
+2023-01-21,CUI,UC Irvine,0,3,0
+2023-01-21,Central St. (OH),Maryville (MO),3,1,0
+2023-01-21,Daemen,American Int'l,3,0,0
+2023-01-21,Erskine,Fort Valley St.,3,1,0
+2023-01-21,George Mason,Long Beach St.,0,3,0
+2023-01-21,Hiram,Alderson Broaddus,0,3,0
+2023-01-21,King (TN),Charleston (WV),0,3,0
+2023-01-21,LIU,Loyola Chicago,1,3,0
+2023-01-21,Lees-McRae,Limestone,3,2,0
+2023-01-21,Lewis,Pepperdine,1,3,1
+2023-01-21,NJIT,St. Francis Brooklyn,3,1,0
+2023-01-21,Ohio St.,Missouri S&T,3,0,0
+2023-01-21,Penn St.,Stanford,3,1,1
+2023-01-21,Purdue Fort Wayne,Harvard,3,0,0
+2023-01-21,UCLA,UC San Diego,3,0,0
+2023-01-22,Central St. (OH),Missouri S&T,3,0,0
+2023-01-22,Queens (NC),Merrimack,2,3,0
+2023-01-24,Emmanuel (GA),Fort Valley St.,3,1,0
+2023-01-24,Tusculum,King (TN),2,3,0
+2023-01-25,CSUN,Southern California,1,3,0
+2023-01-25,North Greenville,Limestone,3,0,0
+2023-01-25,Penn St.,Long Beach St.,1,3,0
+2023-01-25,Queens (NC),Hawaii,0,3,0
+2023-01-25,Quincy,Maryville (MO),3,0,0
+2023-01-25,UC Irvine,BYU,3,0,0
+2023-01-26,Belmont Abbey,Hawaii,0,3,0
+2023-01-26,George Mason,NJIT,2,3,0
+2023-01-26,Midway,Kentucky St.,3,0,0
+2023-01-26,Missouri S&T,Mo. Baptist,3,1,0
+2023-01-26,Ohio St.,Princeton,3,1,0
+2023-01-27,Alderson Broaddus,Tusculum,1,3,0
+2023-01-27,Ball St.,Queens (NC),3,0,0
+2023-01-27,CSUN,UCLA,0,3,0
+2023-01-27,Charleston (WV),Thomas More,3,0,0
+2023-01-27,D'Youville,Central St. (OH),3,1,0
+2023-01-27,Fort Valley St.,King (TN),2,3,0
+2023-01-27,Grand Canyon,Erskine,3,0,0
+2023-01-27,Harvard,North Greenville,3,0,0
+2023-01-27,Lewis,St. Francis Brooklyn,3,0,0
+2023-01-27,Limestone,Edward Waters,3,0,0
+2023-01-27,Loyola Chicago,Maryville (MO),3,1,0
+2023-01-27,McKendree,Saint Francis,3,1,1
+2023-01-27,Morehouse,Mount Olive,0,3,0
+2023-01-27,NJIT,Pepperdine,1,3,1
+2023-01-27,Ohio St.,Princeton,3,2,0
+2023-01-27,Purdue Fort Wayne,Sacred Heart,3,0,0
+2023-01-27,Quincy,Missouri S&T,3,0,0
+2023-01-27,UC Irvine,BYU,2,3,0
+2023-01-28,Alderson Broaddus,Thomas More,2,3,0
+2023-01-28,American Int'l,Emerson,3,0,1
+2023-01-28,Ball St.,Sacred Heart,3,0,0
+2023-01-28,Barton,Hawaii,0,3,0
+2023-01-28,Charleston (WV),Tusculum,3,0,0
+2023-01-28,Cumberland (TN),Limestone,0,3,0
+2023-01-28,Cumberland (TN),Edward Waters,1,3,1
+2023-01-28,Daemen,Central St. (OH),3,0,0
+2023-01-28,Eastern Nazarene,American Int'l,3,1,0
+2023-01-28,Erskine,UC San Diego,0,3,1
+2023-01-28,Fort Valley St.,Mount Olive,0,3,0
+2023-01-28,George Mason,Pepperdine,0,3,0
+2023-01-28,Harvard,McKendree,2,3,0
+2023-01-28,Kentucky St.,Culver-Stockton,3,2,0
+2023-01-28,Lees-McRae,St. Andrews,3,0,0
+2023-01-28,Lewis,Maryville (MO),3,0,0
+2023-01-28,Loyola Chicago,St. Francis Brooklyn,3,0,0
+2023-01-28,Morehouse,Rio Grande,0,3,1
+2023-01-28,North Greenville,Saint Francis,3,2,1
+2023-01-28,Purdue Fort Wayne,Queens (NC),3,0,0
+2023-01-28,Reinhardt,Morehouse,3,0,0
+2023-01-28,Truett-McConnell,Benedict,0,3,0
+2023-01-28,UC Santa Cruz,Stanford,0,3,0
+2023-01-29,Fort Valley St.,Campbellsville,3,1,0
+2023-01-29,Grand Canyon,UC San Diego,3,0,0
+2023-01-29,Merrimack,Central St. (OH),3,2,0
+2023-01-29,St. John Fisher,Daemen,2,3,0
+2023-01-31,Fort Valley St.,Emmanuel (GA),1,3,0
+2023-01-31,George Mason,UCLA,0,3,0
+2023-01-31,Grand Canyon,Lees-McRae,3,0,0
+2023-01-31,Lincoln Memorial,King (TN),3,0,0
+2023-02-01,CSUN,Vanguard,0,3,0
+2023-02-01,Grand Canyon,Lees-McRae,3,1,0
+2023-02-01,Limestone,North Greenville,3,2,0
+2023-02-01,Missouri S&T,Maryville (MO),3,0,0
+2023-02-01,Pepperdine,UC Santa Barbara,3,0,0
+2023-02-02,Ball St.,BYU,1,3,0
+2023-02-02,CUI,Loyola Chicago,3,1,0
+2023-02-02,Park (AZ),Lees-McRae,0,3,0
+2023-02-03,Alderson Broaddus,Erskine,0,3,0
+2023-02-03,American Int'l,Merrimack,1,3,0
+2023-02-03,Ball St.,BYU,3,1,0
+2023-02-03,CSUN,Stanford,3,2,0
+2023-02-03,George Mason,Lewis,3,0,0
+2023-02-03,Grand Canyon,UC Irvine,3,1,0
+2023-02-03,Harvard,Daemen,1,3,0
+2023-02-03,Lincoln Memorial,Central St. (OH),3,0,0
+2023-02-03,Lindenwood,LIU,0,3,0
+2023-02-03,Long Beach St.,Loyola Chicago,3,2,0
+2023-02-03,Maryville (MO),Culver-Stockton,3,0,0
+2023-02-03,McKendree,Missouri S&T,3,1,0
+2023-02-03,Mount Olive,Purdue Fort Wayne,0,3,1
+2023-02-03,NJIT,Saint Francis,3,0,0
+2023-02-03,North Greenville,Campbellsville,3,0,0
+2023-02-03,Ohio St.,UCLA,1,3,1
+2023-02-03,Penn St.,Southern California,3,1,0
+2023-02-03,Princeton,Sacred Heart,3,1,0
+2023-02-03,Queens (NC),King (TN),1,3,0
+2023-02-03,Thomas More,Kentucky St.,3,0,0
+2023-02-03,UC San Diego,Ottawa (AZ),3,0,0
+2023-02-03,UC Santa Barbara,Pepperdine,3,2,0
+2023-02-04,American Int'l,Daemen,0,3,0
+2023-02-04,Barton,Queens (NC),1,3,0
+2023-02-04,Charleston (WV),Erskine,3,0,0
+2023-02-04,George Mason,Purdue Fort Wayne,2,3,0
+2023-02-04,Grand Canyon,UC Irvine,3,2,0
+2023-02-04,King (TN),Fort Valley St.,3,2,0
+2023-02-04,Lewis,Mount Olive,3,0,1
+2023-02-04,Lincoln Memorial,Central St. (OH),3,0,0
+2023-02-04,Lindenwood,Missouri S&T,3,0,0
+2023-02-04,Master's,Stanford,0,3,0
+2023-02-04,McKendree,LIU,3,0,0
+2023-02-04,Merrimack,Fisher,3,0,0
+2023-02-04,Ohio St.,Southern California,3,1,1
+2023-02-04,Penn St.,UCLA,3,1,0
+2023-02-04,Quincy,St. Ambrose,3,0,0
+2023-02-04,Quincy,Grand View,0,3,0
+2023-02-04,Saint Francis,Alderson Broaddus,3,0,0
+2023-02-07,Alderson Broaddus,Charleston (WV),0,3,0
+2023-02-07,American Int'l,Sacred Heart,1,3,0
+2023-02-07,Benedict,Truett-McConnell,3,1,0
+2023-02-07,Campbellsville,Kentucky St.,3,0,0
+2023-02-07,Fort Valley St.,Reinhardt,1,3,0
+2023-02-07,Morehouse,Life (GA),0,3,0
+2023-02-07,Thomas More,Central St. (OH),3,1,0
+2023-02-08,Erskine,Belmont Abbey,3,2,0
+2023-02-08,Harvard,Merrimack,3,0,0
+2023-02-08,King (TN),North Greenville,3,2,0
+2023-02-08,Maryville (MO),Purdue Fort Wayne,0,3,0
+2023-02-08,Pepperdine,UC Irvine,2,3,0
+2023-02-08,Princeton,CSUN,2,3,0
+2023-02-09,Ball St.,Lewis,2,3,0
+2023-02-09,CUI,Benedictine Mesa,2,3,0
+2023-02-09,Charleston (WV),Wittenberg,3,0,0
+2023-02-09,Charleston (WV),Rio Grande,3,0,0
+2023-02-09,Edward Waters,Webber Int'l,3,0,0
+2023-02-09,Ohio St.,McKendree,3,1,0
+2023-02-09,Tusculum,Queens (NC),0,3,0
+2023-02-09,UCLA,Long Beach St.,3,0,0
+2023-02-10,Alderson Broaddus,Missouri S&T,2,3,1
+2023-02-10,American Int'l,King's (PA),1,3,0
+2023-02-10,BYU,UC Santa Barbara,3,1,0
+2023-02-10,Belmont Abbey,Mount Olive,3,0,0
+2023-02-10,CUI,Master's,1,3,0
+2023-02-10,Central St. (OH),Maryville (MO),0,3,1
+2023-02-10,D'Youville,Daemen,0,3,0
+2023-02-10,FDU,Saint Francis,0,3,0
+2023-02-10,Grand Canyon,Arizona Christian,3,0,0
+2023-02-10,King (TN),Emmanuel (GA),3,1,0
+2023-02-10,Lees-McRae,Erskine,3,0,0
+2023-02-10,Lincoln Memorial,Queens (NC),3,1,0
+2023-02-10,Lindenwood,Purdue Fort Wayne,3,2,0
+2023-02-10,Long Beach St.,UCLA,1,3,0
+2023-02-10,Morehouse,St. Andrews,0,3,0
+2023-02-10,NJIT,CSUN,2,3,0
+2023-02-10,North Greenville,Barton,3,0,0
+2023-02-10,Quincy,Loyola Chicago,0,3,0
+2023-02-10,Stanford,Hawaii,0,3,0
+2023-02-10,Tusculum,Limestone,0,3,0
+2023-02-10,UC Irvine,Pepperdine,3,1,0
+2023-02-11,Alderson Broaddus,Central St. (OH),0,3,1
+2023-02-11,BYU,UC Santa Barbara,3,1,0
+2023-02-11,Ball St.,McKendree,3,1,0
+2023-02-11,Belmont Abbey,Barton,3,1,0
+2023-02-11,Central St. (OH),Missouri S&T,2,3,1
+2023-02-11,FDU,CSUN,0,3,0
+2023-02-11,Kentucky St.,St. Andrews,0,3,1
+2023-02-11,King (TN),Erskine,3,2,0
+2023-02-11,Lees-McRae,Emmanuel (GA),3,1,0
+2023-02-11,Lincoln Memorial,Limestone,3,0,0
+2023-02-11,Lindenwood,Loyola Chicago,2,3,0
+2023-02-11,Maryville (MO),Alderson Broaddus,3,0,0
+2023-02-11,North Greenville,Mount Olive,3,0,0
+2023-02-11,Ohio St.,Lewis,3,0,0
+2023-02-11,Princeton,St. Francis Brooklyn,3,0,0
+2023-02-11,Quincy,Purdue Fort Wayne,0,3,0
+2023-02-11,Reinhardt,Kentucky St.,3,0,0
+2023-02-11,Saint Francis,Penn St.,2,3,0
+2023-02-11,Stanford,Hawaii,0,3,0
+2023-02-14,Lees-McRae,King (TN),3,2,0
+2023-02-14,North Greenville,Belmont Abbey,3,1,0
+2023-02-14,Tusculum,Lincoln Memorial,0,3,0
+2023-02-14,UC San Diego,Westcliff,3,0,0
+2023-02-15,Emmanuel (GA),Limestone,3,2,0
+2023-02-15,Fontbonne,Maryville (MO),3,2,0
+2023-02-15,Lewis,Quincy,3,0,0
+2023-02-15,McKendree,Lindenwood,1,3,0
+2023-02-15,Mount Olive,Queens (NC),0,3,0
+2023-02-15,Southern California,Grand Canyon,1,3,0
+2023-02-16,Belmont Abbey,King (TN),3,1,0
+2023-02-16,CSUN,Benedictine (IL),3,0,0
+2023-02-16,Hawaii,CUI,3,1,0
+2023-02-16,Lees-McRae,Fort Valley St.,1,3,0
+2023-02-16,Loyola Chicago,Ball St.,3,1,0
+2023-02-16,Purdue Fort Wayne,Ohio St.,1,3,0
+2023-02-17,Adrian,Central St. (OH),1,3,0
+2023-02-17,Alderson Broaddus,CarolinaU,3,1,0
+2023-02-17,Alderson Broaddus,CarolinaU,3,0,0
+2023-02-17,Barton,Erskine,1,3,0
+2023-02-17,Belmont Abbey,Fort Valley St.,3,1,0
+2023-02-17,Charleston (WV),Harvard,3,0,0
+2023-02-17,Hawaii,CUI,3,0,0
+2023-02-17,Kentucky St.,Thomas More,0,3,0
+2023-02-17,LIU,FDU,3,0,0
+2023-02-17,Lewis,Lindenwood,2,3,0
+2023-02-17,Long Beach St.,NJIT,3,0,0
+2023-02-17,McKendree,Quincy,3,0,0
+2023-02-17,Merrimack,Daemen,2,3,0
+2023-02-17,Mount Olive,Emmanuel (GA),1,3,0
+2023-02-17,Penn St.,Princeton,3,0,0
+2023-02-17,Sacred Heart,D'Youville,3,0,0
+2023-02-17,Southern California,Grand Canyon,1,3,0
+2023-02-17,Stanford,Pepperdine,0,3,0
+2023-02-17,UCLA,BYU,3,0,0
+2023-02-18,Barton,Emmanuel (GA),3,1,0
+2023-02-18,Central St. (OH),Thiel,3,1,1
+2023-02-18,Charleston (WV),Harvard,3,0,0
+2023-02-18,George Mason,King (TN),3,0,0
+2023-02-18,Kentucky St.,Midway,0,3,0
+2023-02-18,LIU,Saint Francis,3,2,0
+2023-02-18,Limestone,Fort Valley St.,3,1,0
+2023-02-18,Long Beach St.,NJIT,3,0,0
+2023-02-18,Loyola Chicago,Ohio St.,3,0,0
+2023-02-18,Maranatha Baptist,Central St. (OH),0,3,0
+2023-02-18,Merrimack,D'Youville,3,2,0
+2023-02-18,Mount Olive,Erskine,1,3,0
+2023-02-18,North Greenville,Lees-McRae,3,1,0
+2023-02-18,Penn St.,Princeton,3,0,0
+2023-02-18,Purdue Fort Wayne,Ball St.,2,3,0
+2023-02-18,St. Francis Brooklyn,FDU,3,1,0
+2023-02-18,Stanford,Pepperdine,3,2,0
+2023-02-18,UCLA,BYU,3,0,0
+2023-02-19,Sacred Heart,Daemen,2,3,0
+2023-02-21,Belmont Abbey,Emmanuel (GA),3,0,0
+2023-02-21,CUI,UC San Diego,3,1,0
+2023-02-21,Erskine,North Greenville,3,1,0
+2023-02-21,Maryville (MO),Mo. Baptist,1,3,0
+2023-02-21,Mount Olive,Barton,3,1,0
+2023-02-22,Benedict,Reinhardt,0,3,0
+2023-02-22,CSUN,Westcliff,3,0,0
+2023-02-22,Hawaii,LIU,3,0,0
+2023-02-22,Lewis,Loyola Chicago,1,3,0
+2023-02-22,McKendree,Purdue Fort Wayne,1,3,0
+2023-02-22,Pepperdine,Grand Canyon,2,3,0
+2023-02-23,Belmont Abbey,Queens (NC),1,3,0
+2023-02-23,Daemen,D'Youville,3,1,0
+2023-02-23,Edward Waters,Central St. (OH),3,1,0
+2023-02-23,Kentucky St.,Maryville (MO),0,3,0
+2023-02-24,Alderson Broaddus,Webber Int'l,0,3,0
+2023-02-24,Alderson Broaddus,Truett-McConnell,3,0,1
+2023-02-24,Barton,Lees-McRae,3,0,0
+2023-02-24,CUI,BYU,0,3,0
+2023-02-24,FDU,Merrimack,3,2,0
+2023-02-24,Fort Valley St.,Tusculum,3,2,0
+2023-02-24,George Mason,Charleston (WV),2,3,0
+2023-02-24,Hawaii,LIU,3,0,0
+2023-02-24,Lindenwood,Ball St.,2,3,0
+2023-02-24,Morehouse,Benedict,0,3,0
+2023-02-24,Mount Olive,King (TN),0,3,0
+2023-02-24,Mt. St. Joseph,Kentucky St.,3,0,0
+2023-02-24,NJIT,Penn St.,0,3,0
+2023-02-24,Pepperdine,Grand Canyon,3,2,0
+2023-02-24,Princeton,Harvard,3,1,0
+2023-02-24,Purdue Fort Wayne,Lewis,3,1,0
+2023-02-24,Queens (NC),Limestone,3,0,0
+2023-02-24,Quincy,Ohio St.,0,3,0
+2023-02-24,Saint Francis,Sacred Heart,3,0,0
+2023-02-24,Southern California,Stanford,1,3,0
+2023-02-24,UC Irvine,UCLA,1,3,0
+2023-02-24,UC San Diego,CSUN,1,3,0
+2023-02-25,American Int'l,Widener,3,1,0
+2023-02-25,Barton,King (TN),3,1,0
+2023-02-25,Belmont Abbey,Erskine,1,3,0
+2023-02-25,Benedict,Central St. (OH),0,3,0
+2023-02-25,CUI,BYU,2,3,0
+2023-02-25,D'Youville,St. Francis Brooklyn,0,3,0
+2023-02-25,Emmanuel (GA),North Greenville,2,3,0
+2023-02-25,FDU,Sacred Heart,1,3,0
+2023-02-25,Fort Valley St.,Lincoln Memorial,0,3,0
+2023-02-25,George Mason,Charleston (WV),3,0,0
+2023-02-25,Kentucky St.,Edward Waters,0,3,0
+2023-02-25,Lindenwood,Ohio St.,3,2,0
+2023-02-25,Loyola Chicago,McKendree,3,1,0
+2023-02-25,Morehouse,Tusculum,0,3,0
+2023-02-25,Mount Olive,Lees-McRae,1,3,0
+2023-02-25,NJIT,Penn St.,0,3,0
+2023-02-25,Princeton,Harvard,3,1,0
+2023-02-25,Quincy,Ball St.,0,3,0
+2023-02-25,Saint Francis,Merrimack,3,0,0
+2023-02-25,UHSP,Maryville (MO),0,3,0
+2023-02-26,Daemen,St. Francis Brooklyn,3,0,0
+2023-02-26,Southern California,Stanford,3,2,0
+2023-02-26,UCLA,UC Irvine,3,1,0
+2023-02-27,Missouri S&T,MSOE,3,0,0
+2023-02-28,Belmont Abbey,Limestone,0,3,0
+2023-02-28,Erskine,Benedict,3,1,0
+2023-02-28,Lees-McRae,Tusculum,0,3,0
+2023-02-28,MSOE,Maryville (MO),1,3,1
+2023-03-01,Ball St.,Central St. (OH),3,0,0
+2023-03-01,Edward Waters,Warner,1,3,0
+2023-03-01,Hawaii,Pepperdine,3,1,0
+2023-03-01,Quincy,MSOE,3,1,0
+2023-03-01,UC Santa Barbara,Vanguard,3,1,0
+2023-03-01,UCLA,CUI,3,0,0
+2023-03-02,Lees-McRae,Queens (NC),0,3,0
+2023-03-02,Quincy,Lindenwood,0,3,0
+2023-03-03,American Int'l,LIU,0,3,0
+2023-03-03,CUI,UCLA,0,3,0
+2023-03-03,Central St. (OH),Fort Valley St.,3,0,0
+2023-03-03,D'Youville,Alderson Broaddus,3,1,0
+2023-03-03,George Mason,North Greenville,3,0,0
+2023-03-03,Grand Canyon,BYU,3,0,0
+2023-03-03,Harvard,St. Francis Brooklyn,3,2,0
+2023-03-03,Hawaii,Pepperdine,3,0,0
+2023-03-03,Kentucky St.,Morehouse,3,0,0
+2023-03-03,Long Beach St.,Ball St.,3,1,0
+2023-03-03,Maryville (MO),Emmanuel (GA),1,3,0
+2023-03-03,McKendree,Lewis,2,3,0
+2023-03-03,Princeton,FDU,3,0,0
+2023-03-03,Southern California,Menlo,3,1,0
+2023-03-03,Stanford,CSUN,0,3,0
+2023-03-03,UC Santa Barbara,UC San Diego,3,1,0
+2023-03-04,CUI,Penn St.,0,3,0
+2023-03-04,Central St. (OH),Morehouse,3,0,0
+2023-03-04,Emmanuel (GA),Missouri S&T,0,3,1
+2023-03-04,George Mason,Barton,3,1,0
+2023-03-04,Grand Canyon,BYU,3,2,0
+2023-03-04,Harvard,LIU,3,1,0
+2023-03-04,Kentucky St.,Fort Valley St.,0,3,0
+2023-03-04,Lees-McRae,Randolph-Macon,3,0,0
+2023-03-04,Loyola Chicago,Purdue Fort Wayne,3,2,0
+2023-03-04,Maryville (MO),Lewis,0,3,0
+2023-03-04,Merrimack,NJIT,0,3,0
+2023-03-04,Ohio St.,Charleston (WV),1,3,0
+2023-03-04,Stanford,UC Irvine,0,3,0
+2023-03-05,UC Irvine,Penn St.,2,3,0
+2023-03-05,UC San Diego,Ball St.,2,3,0
+2023-03-06,Edward Waters,Thomas More,3,0,0
+2023-03-06,Maryville (MO),UHSP,3,0,0
+2023-03-06,Quincy,Cornerstone,2,3,0
+2023-03-07,Kentucky St.,Mt. Vernon Naz.,1,3,1
+2023-03-07,Loyola Chicago,Queens (NC),3,0,0
+2023-03-07,Wittenberg,Kentucky St.,3,2,0
+2023-03-08,D'Youville,LIU,1,3,0
+2023-03-08,Grand Canyon,Ball St.,3,0,0
+2023-03-08,Lewis,Queens (NC),3,0,0
+2023-03-08,Maryville (MO),Fontbonne,3,2,0
+2023-03-09,Daemen,LIU,3,0,0
+2023-03-09,Hawaii,Purdue Fort Wayne,3,0,0
+2023-03-09,Kentucky St.,Erskine,0,3,0
+2023-03-09,Missouri S&T,Quincy,0,3,0
+2023-03-09,Penn St.,UCLA,2,3,1
+2023-03-09,Pepperdine,Southern California,3,0,0
+2023-03-09,Saint Francis,St. Francis Brooklyn,0,3,0
+2023-03-10,American Int'l,D'Youville,1,3,0
+2023-03-10,BYU,Ohio St.,3,1,0
+2023-03-10,Central St. (OH),Benedict,3,0,0
+2023-03-10,Charleston (WV),Mount Olive,3,2,0
+2023-03-10,George Mason,Limestone,3,0,0
+2023-03-10,Grand Canyon,Olivet Nazarene,3,0,0
+2023-03-10,Hawaii,Penn St.,1,3,0
+2023-03-10,Lewis,Erskine,3,2,0
+2023-03-10,Lincoln Memorial,Emmanuel (GA),3,0,0
+2023-03-10,Maryville (MO),Quincy,1,3,0
+2023-03-10,McKendree,Loyola Chicago,2,3,0
+2023-03-10,Missouri S&T,Kan. Wesleyan,3,1,0
+2023-03-10,Morehouse,Belmont Abbey,0,3,0
+2023-03-10,Purdue Fort Wayne,UCLA,0,3,1
+2023-03-10,Sacred Heart,Merrimack,3,2,0
+2023-03-10,Saint Francis,FDU,3,0,0
+2023-03-10,Tusculum,North Greenville,0,3,0
+2023-03-10,UC Irvine,UC San Diego,3,0,0
+2023-03-10,UC Santa Barbara,Long Beach St.,1,3,0
+2023-03-11,American Int'l,D'Youville,0,3,0
+2023-03-11,BYU,Ohio St.,3,2,0
+2023-03-11,Charleston (WV),Mount Olive,3,0,0
+2023-03-11,Fort Valley St.,Belmont Abbey,0,3,0
+2023-03-11,George Mason,Limestone,3,1,0
+2023-03-11,Hawaii,UCLA,3,1,0
+2023-03-11,Kentucky St.,Benedict,1,3,0
+2023-03-11,Kentucky St.,Benedict,0,3,0
+2023-03-11,Lindenwood,Maryville (MO),3,0,0
+2023-03-11,Long Beach St.,UC Santa Barbara,3,2,0
+2023-03-11,NJIT,Princeton,2,3,0
+2023-03-11,Penn St.,Purdue Fort Wayne,3,0,1
+2023-03-11,Southern California,Pepperdine,1,3,0
+2023-03-11,Tusculum,Emmanuel (GA),3,2,0
+2023-03-11,UC San Diego,UC Irvine,0,3,0
+2023-03-13,North Greenville,Reinhardt,3,0,0
+2023-03-14,Emmanuel (GA),Erskine,0,3,0
+2023-03-14,King (TN),Belmont Abbey,3,2,0
+2023-03-14,LIU,St. Francis Brooklyn,3,1,0
+2023-03-14,Morehouse,Fort Valley St.,0,3,0
+2023-03-14,North Greenville,NJIT,2,3,0
+2023-03-14,UC Santa Barbara,Harvard,3,0,0
+2023-03-15,Ball St.,Ohio St.,3,0,0
+2023-03-15,CUI,Daemen,3,0,0
+2023-03-15,Grand Canyon,Princeton,3,0,0
+2023-03-15,Limestone,Edward Waters,3,0,0
+2023-03-15,Missouri S&T,Mo. Baptist,3,0,0
+2023-03-15,Pepperdine,Harvard,3,0,0
+2023-03-16,Belmont Abbey,FDU,3,2,0
+2023-03-16,CSUN,UC San Diego,0,3,0
+2023-03-16,Loyola Chicago,Charleston (WV),3,1,0
+2023-03-16,NJIT,Saint Francis,1,3,1
+2023-03-16,Queens (NC),Saint Francis,1,3,0
+2023-03-16,St. Francis Brooklyn,LIU,2,3,0
+2023-03-16,UC Santa Barbara,UC Irvine,2,3,0
+2023-03-17,Benedict,Edward Waters,0,3,0
+2023-03-17,Emmanuel (GA),Barton,3,2,0
+2023-03-17,Erskine,Mount Olive,1,3,0
+2023-03-17,George Mason,FDU,3,1,0
+2023-03-17,Grand Canyon,Princeton,3,0,0
+2023-03-17,Hawaii,Long Beach St.,0,3,0
+2023-03-17,Merrimack,American Int'l,3,1,0
+2023-03-17,Pepperdine,Daemen,3,0,0
+2023-03-17,Purdue Fort Wayne,Charleston (WV),0,3,0
+2023-03-17,Queens (NC),NJIT,3,0,0
+2023-03-17,Stanford,UCLA,0,3,0
+2023-03-17,Tusculum,Fort Valley St.,3,1,0
+2023-03-17,UC Irvine,UC Santa Barbara,3,0,0
+2023-03-18,Alderson Broaddus,Carlow,3,0,0
+2023-03-18,Belmont Abbey,Lees-McRae,3,0,0
+2023-03-18,Benedict,Morehouse,3,0,0
+2023-03-18,CSUN,Daemen,2,3,0
+2023-03-18,Central St. (OH),Thomas More,3,0,0
+2023-03-18,D'Youville,Elmira,3,1,0
+2023-03-18,Emmanuel (GA),Mount Olive,1,3,0
+2023-03-18,Erskine,Barton,3,1,0
+2023-03-18,George Mason,FDU,3,0,0
+2023-03-18,Hawaii,Long Beach St.,3,0,0
+2023-03-18,Kean,St. Francis Brooklyn,0,3,0
+2023-03-18,LIU,American Int'l,3,0,0
+2023-03-18,Lewis,McKendree,3,0,0
+2023-03-18,Limestone,Reinhardt,3,0,0
+2023-03-18,Lincoln Memorial,Fort Valley St.,3,0,0
+2023-03-18,Lindenwood,Quincy,3,0,0
+2023-03-18,Merrimack,Sacred Heart,3,1,0
+2023-03-18,Ohio St.,Ball St.,3,2,0
+2023-03-18,Penn St.,Saint Francis,3,0,0
+2023-03-18,Purdue Fort Wayne,Loyola Chicago,3,2,0
+2023-03-18,Randolph-Macon,St. Francis Brooklyn,1,3,1
+2023-03-18,Stanford,UCLA,0,3,0
+2023-03-20,Reinhardt,Benedict,3,0,0
+2023-03-21,Charleston (WV),Alderson Broaddus,3,0,0
+2023-03-21,Mo. Baptist,Maryville (MO),3,0,0
+2023-03-21,Morehouse,Edward Waters,0,3,0
+2023-03-21,NJIT,George Mason,3,0,0
+2023-03-21,North Greenville,King (TN),3,1,0
+2023-03-21,Penn St.,Ohio St.,2,3,0
+2023-03-22,American Int'l,Rivier,1,3,0
+2023-03-22,Harvard,Sacred Heart,2,3,0
+2023-03-22,Life (GA),Morehouse,3,0,0
+2023-03-22,Limestone,Belmont Abbey,2,3,0
+2023-03-22,Tusculum,Lees-McRae,3,1,0
+2023-03-23,Emmanuel (GA),King (TN),1,3,0
+2023-03-23,Loyola Chicago,Lewis,3,0,0
+2023-03-23,Purdue Fort Wayne,McKendree,3,2,0
+2023-03-24,BYU,Pepperdine,3,2,0
+2023-03-24,Ball St.,Quincy,3,1,0
+2023-03-24,Barton,Belmont Abbey,2,3,0
+2023-03-24,Benedict,Fort Valley St.,3,2,0
+2023-03-24,CSUN,Hawaii,0,3,0
+2023-03-24,Carlow,Alderson Broaddus,0,3,0
+2023-03-24,D'Youville,Saint Francis,0,3,0
+2023-03-24,Daemen,FDU,3,0,0
+2023-03-24,Emmanuel (GA),Lees-McRae,3,2,0
+2023-03-24,Erskine,King (TN),3,2,0
+2023-03-24,George Mason,Princeton,1,3,0
+2023-03-24,Grand Canyon,CUI,2,3,0
+2023-03-24,Harvard,American Int'l,3,0,0
+2023-03-24,Limestone,Tusculum,3,1,0
+2023-03-24,Long Beach St.,Southern California,3,0,0
+2023-03-24,Maryville (MO),Thomas More,3,1,0
+2023-03-24,Merrimack,LIU,1,3,0
+2023-03-24,Missouri S&T,Judson (IL),3,0,0
+2023-03-24,Mount Olive,North Greenville,3,1,0
+2023-03-24,Ohio St.,Lindenwood,3,1,0
+2023-03-24,Queens (NC),Lincoln Memorial,1,3,0
+2023-03-24,Sacred Heart,St. Francis Brooklyn,3,0,0
+2023-03-24,Webber Int'l,Edward Waters,3,2,0
+2023-03-25,Alderson Broaddus,Thiel,3,2,0
+2023-03-25,BYU,Pepperdine,3,2,0
+2023-03-25,Ball St.,Lindenwood,3,0,0
+2023-03-25,Barton,North Greenville,2,3,0
+2023-03-25,CSUN,Hawaii,0,3,0
+2023-03-25,D'Youville,FDU,3,2,0
+2023-03-25,Daemen,Saint Francis,2,3,0
+2023-03-25,Edward Waters,Benedict,3,0,0
+2023-03-25,Erskine,Lees-McRae,1,3,0
+2023-03-25,Geneva,Alderson Broaddus,3,1,0
+2023-03-25,Grand Canyon,CUI,3,0,0
+2023-03-25,Lewis,Purdue Fort Wayne,3,1,0
+2023-03-25,Limestone,Lincoln Memorial,0,3,0
+2023-03-25,Loyola Chicago,Princeton,1,3,1
+2023-03-25,Maryville (MO),Judson (IL),2,3,0
+2023-03-25,Merrimack,St. Francis Brooklyn,0,3,0
+2023-03-25,Missouri S&T,Thomas More,3,1,0
+2023-03-25,Mount Olive,Belmont Abbey,1,3,0
+2023-03-25,Ohio St.,Quincy,3,0,0
+2023-03-25,Queens (NC),Tusculum,3,1,0
+2023-03-25,Sacred Heart,LIU,1,3,0
+2023-03-25,Southern California,Long Beach St.,1,3,0
+2023-03-26,Edward Waters,Fort Valley St.,3,0,0
+2023-03-26,Emmanuel (GA),Lincoln Memorial,0,3,0
+2023-03-26,George Mason,Loyola Chicago,2,3,0
+2023-03-28,CarolinaU,Benedict,2,3,0
+2023-03-28,Lees-McRae,North Greenville,1,3,0
+2023-03-28,Queens (NC),Barton,3,2,0
+2023-03-28,Rivier,American Int'l,3,0,0
+2023-03-29,Limestone,Emmanuel (GA),3,0,0
+2023-03-29,Warner,Edward Waters,0,3,0
+2023-03-30,BYU,Southern California,3,1,0
+2023-03-30,Fort Valley St.,Morehouse,3,0,0
+2023-03-30,Lewis,Ohio St.,0,3,0
+2023-03-30,McKendree,Ball St.,0,3,0
+2023-03-30,Purdue Fort Wayne,Quincy,3,1,0
+2023-03-30,Queens (NC),Alderson Broaddus,3,0,0
+2023-03-31,BYU,Southern California,3,1,0
+2023-03-31,Central St. (OH),Edward Waters,0,3,0
+2023-03-31,Charleston (WV),NJIT,3,1,0
+2023-03-31,Grand Canyon,UCLA,1,3,0
+2023-03-31,Harvard,Penn St.,0,3,0
+2023-03-31,King (TN),Barton,3,0,0
+2023-03-31,LIU,Daemen,2,3,0
+2023-03-31,Lees-McRae,Mount Olive,0,3,0
+2023-03-31,Limestone,Kentucky St.,3,0,0
+2023-03-31,Lincoln Memorial,Alderson Broaddus,3,0,0
+2023-03-31,Loyola Chicago,Lindenwood,3,0,0
+2023-03-31,Merrimack,FDU,3,1,0
+2023-03-31,Queens (NC),Belmont Abbey,3,0,0
+2023-03-31,Sacred Heart,Saint Francis,0,3,0
+2023-03-31,St. Francis Brooklyn,D'Youville,2,3,0
+2023-03-31,Stanford,CUI,3,0,0
+2023-03-31,UC Irvine,CSUN,3,0,0
+2023-03-31,UC San Diego,Long Beach St.,0,3,0
+2023-03-31,UC Santa Barbara,Hawaii,0,3,0
+2023-04-01,Alderson Broaddus,Tusculum,2,3,1
+2023-04-01,American Int'l,Vassar,0,3,0
+2023-04-01,CSUN,UC Irvine,0,3,0
+2023-04-01,Charleston (WV),NJIT,3,2,0
+2023-04-01,Emmanuel (GA),Belmont Abbey,2,3,0
+2023-04-01,Grand Canyon,UCLA,0,3,0
+2023-04-01,Harvard,Penn St.,0,3,0
+2023-04-01,King (TN),Mount Olive,3,2,0
+2023-04-01,LIU,D'Youville,3,1,0
+2023-04-01,Lees-McRae,Barton,2,3,0
+2023-04-01,Lewis,Ball St.,2,3,0
+2023-04-01,Lincoln Memorial,Tusculum,3,0,0
+2023-04-01,Long Beach St.,UC San Diego,3,0,0
+2023-04-01,Loyola Chicago,Quincy,3,2,0
+2023-04-01,McKendree,Ohio St.,1,3,0
+2023-04-01,Merrimack,Saint Francis,1,3,0
+2023-04-01,North Greenville,Erskine,3,0,0
+2023-04-01,Pepperdine,Cal Lutheran,3,0,0
+2023-04-01,Princeton,George Mason,0,3,0
+2023-04-01,Purdue Fort Wayne,Lindenwood,3,1,0
+2023-04-01,Sacred Heart,FDU,2,3,0
+2023-04-01,St. Francis Brooklyn,Daemen,2,3,0
+2023-04-01,Stanford,CUI,3,0,0
+2023-04-01,UC Santa Barbara,Hawaii,0,3,0
+2023-04-04,Central St. (OH),Charleston (WV),0,3,0
+2023-04-04,Erskine,Limestone,1,3,0
+2023-04-04,Maryville (MO),Missouri S&T,2,3,0
+2023-04-04,Queens (NC),Mount Olive,3,0,0
+2023-04-04,Sacred Heart,American Int'l,3,0,0
+2023-04-05,Fort Valley St.,Kentucky St.,3,0,0
+2023-04-05,Lees-McRae,Belmont Abbey,3,1,0
+2023-04-05,North Greenville,Emmanuel (GA),3,0,0
+2023-04-06,Ball St.,Loyola Chicago,3,0,0
+2023-04-06,CUI,Pepperdine,3,1,0
+2023-04-06,Fort Valley St.,Central St. (OH),2,3,0
+2023-04-06,Limestone,Queens (NC),0,3,0
+2023-04-06,Lindenwood,Lewis,0,3,0
+2023-04-06,Morehouse,Kentucky St.,1,3,0
+2023-04-06,Ohio St.,Purdue Fort Wayne,3,0,0
+2023-04-06,Quincy,McKendree,3,2,0
+2023-04-06,UCLA,Southern California,3,0,0
+2023-04-07,Barton,Tusculum,3,2,0
+2023-04-07,CSUN,Long Beach St.,2,3,0
+2023-04-07,Charleston (WV),Princeton,0,3,0
+2023-04-07,D'Youville,Merrimack,3,1,0
+2023-04-07,Daemen,Sacred Heart,3,1,0
+2023-04-07,Endicott,American Int'l,3,0,0
+2023-04-07,FDU,LIU,1,3,0
+2023-04-07,George Mason,Penn St.,0,3,0
+2023-04-07,Hawaii,UC Irvine,3,1,0
+2023-04-07,Morehouse,Central St. (OH),0,3,0
+2023-04-07,Mount Olive,Lincoln Memorial,1,3,0
+2023-04-07,NJIT,Harvard,2,3,0
+2023-04-07,Saint Francis,St. Francis Brooklyn,3,0,0
+2023-04-07,Stanford,Grand Canyon,3,0,0
+2023-04-07,UC San Diego,UC Santa Barbara,3,2,0
+2023-04-08,Ball St.,Purdue Fort Wayne,3,0,0
+2023-04-08,Barton,Lincoln Memorial,0,3,0
+2023-04-08,Charleston (WV),Princeton,1,3,0
+2023-04-08,D'Youville,Sacred Heart,1,3,0
+2023-04-08,Daemen,Merrimack,3,0,0
+2023-04-08,FDU,St. Francis Brooklyn,1,3,0
+2023-04-08,George Mason,Penn St.,0,3,0
+2023-04-08,Hawaii,UC Irvine,3,0,0
+2023-04-08,Lindenwood,McKendree,3,1,0
+2023-04-08,Long Beach St.,CSUN,3,0,0
+2023-04-08,Mount Olive,Tusculum,3,1,0
+2023-04-08,NJIT,Harvard,2,3,0
+2023-04-08,Ohio St.,Loyola Chicago,3,0,0
+2023-04-08,Pepperdine,CUI,3,0,0
+2023-04-08,Quincy,Lewis,1,3,0
+2023-04-08,Saint Francis,LIU,3,0,0
+2023-04-08,Southern California,UCLA,0,3,0
+2023-04-08,Stanford,Grand Canyon,3,2,0
+2023-04-13,Barton,Mount Olive,0,3,0
+2023-04-13,Belmont Abbey,North Greenville,1,3,0
+2023-04-13,Benedict,CarolinaU,3,2,0
+2023-04-13,CUI,Southern California,2,3,0
+2023-04-13,Erskine,Emmanuel (GA),3,0,0
+2023-04-13,Fort Valley St.,Edward Waters,2,3,0
+2023-04-13,King (TN),Lees-McRae,1,3,0
+2023-04-13,Pepperdine,UCLA,1,3,0
+2023-04-14,Alderson Broaddus,Limestone,0,3,1
+2023-04-14,BYU,Stanford,3,1,0
+2023-04-14,CSUN,UC Santa Barbara,0,3,0
+2023-04-14,Edward Waters,Morehouse,3,0,0
+2023-04-14,FDU,Daemen,3,1,0
+2023-04-14,Harvard,George Mason,0,3,0
+2023-04-14,Hawaii,UC San Diego,3,1,0
+2023-04-14,Kentucky St.,Central St. (OH),0,3,0
+2023-04-14,LIU,Merrimack,3,0,0
+2023-04-14,Lincoln Memorial,Maryville (MO),3,0,1
+2023-04-14,Long Beach St.,UC Irvine,3,0,0
+2023-04-14,Maryville (MO),Tusculum,3,2,1
+2023-04-14,Penn St.,Charleston (WV),3,0,0
+2023-04-14,Princeton,NJIT,3,1,0
+2023-04-14,Queens (NC),Limestone,3,2,0
+2023-04-14,Saint Francis,D'Youville,3,0,0
+2023-04-14,St. Francis Brooklyn,Sacred Heart,1,3,0
+2023-04-15,Alderson Broaddus,Tusculum,3,1,1
+2023-04-15,BYU,Stanford,3,0,0
+2023-04-15,Ball St.,Quincy,3,0,0
+2023-04-15,FDU,D'Youville,3,0,0
+2023-04-15,Fort Valley St.,Benedict,2,3,0
+2023-04-15,Harvard,George Mason,1,3,0
+2023-04-15,Hawaii,UC San Diego,3,0,0
+2023-04-15,LIU,Sacred Heart,2,3,0
+2023-04-15,Lewis,Purdue Fort Wayne,3,1,0
+2023-04-15,Limestone,Maryville (MO),3,1,0
+2023-04-15,Lincoln Memorial,Queens (NC),3,0,0
+2023-04-15,Loyola Chicago,McKendree,2,3,0
+2023-04-15,Ohio St.,Lindenwood,3,0,0
+2023-04-15,Penn St.,Charleston (WV),3,1,0
+2023-04-15,Saint Francis,Daemen,3,1,0
+2023-04-15,Southern California,CUI,3,0,0
+2023-04-15,St. Francis Brooklyn,Merrimack,1,3,0
+2023-04-15,UC Irvine,Long Beach St.,2,3,0
+2023-04-15,UC Santa Barbara,CSUN,3,1,0
+2023-04-15,UCLA,Pepperdine,3,1,0
+2023-04-18,Belmont Abbey,Lees-McRae,3,0,0
+2023-04-18,King (TN),Mount Olive,3,2,0
+2023-04-19,BYU,CUI,3,1,1
+2023-04-19,Ball St.,Lewis,3,0,0
+2023-04-19,Charleston (WV),NJIT,2,3,1
+2023-04-19,George Mason,Harvard,3,2,1
+2023-04-19,Grand Canyon,Pepperdine,3,0,1
+2023-04-19,LIU,Merrimack,3,1,0
+2023-04-19,Ohio St.,McKendree,3,1,0
+2023-04-19,Sacred Heart,St. Francis Brooklyn,3,0,0
+2023-04-19,Stanford,Southern California,3,1,0
+2023-04-20,Benedict,Morehouse,3,0,1
+2023-04-20,Benedict,Central St. (OH),1,3,1
+2023-04-20,Daemen,LIU,0,3,1
+2023-04-20,Fort Valley St.,Edward Waters,0,3,0
+2023-04-20,Fort Valley St.,Kentucky St.,3,0,0
+2023-04-20,Grand Canyon,UCLA,0,3,1
+2023-04-20,NJIT,Princeton,1,3,1
+2023-04-20,Penn St.,George Mason,3,1,0
+2023-04-20,Saint Francis,Sacred Heart,3,0,0
+2023-04-20,Stanford,BYU,3,2,0
+2023-04-20,UC Irvine,CSUN,3,0,0
+2023-04-20,UC San Diego,UC Santa Barbara,2,3,1
+2023-04-21,Belmont Abbey,North Greenville,0,3,1
+2023-04-21,Central St. (OH),Edward Waters,1,3,1
+2023-04-21,Hawaii,UC Santa Barbara,3,0,1
+2023-04-21,King (TN),Erskine,3,0,0
+2023-04-21,UC Irvine,Long Beach St.,3,0,0
+2023-04-22,Ball St.,Ohio St.,1,3,0
+2023-04-22,King (TN),North Greenville,3,2,0
+2023-04-22,Penn St.,Princeton,3,0,0
+2023-04-22,Saint Francis,LIU,0,3,0
+2023-04-22,Stanford,UCLA,0,3,0
+2023-04-22,UC Irvine,Hawaii,1,3,0
+2023-04-30,King (TN),Ohio St.,0,3,1
+2023-05-02,Grand Canyon,Long Beach St.,1,3,1
+2023-05-02,Ohio St.,Penn St.,1,3,1
+2023-05-04,Hawaii,Penn St.,3,2,1
+2023-05-04,Long Beach St.,UCLA,0,3,1
+2023-05-06,Hawaii,UCLA,1,3,1
+2024-01-02,Ball St.,Wabash,3,0,0
+2024-01-03,Ball St.,Thomas More,3,0,0
+2024-01-03,Ball St.,Wabash,3,0,0
+2024-01-03,Hawaii,Loyola Chicago,3,0,0
+2024-01-03,Ohio St.,North Greenville,3,0,0
+2024-01-03,Pepperdine,Fort Valley St.,3,0,0
+2024-01-03,Thomas More,Wabash,3,1,1
+2024-01-04,CSUN,Grand Canyon,0,3,1
+2024-01-04,George Mason,UC San Diego,1,3,1
+2024-01-04,Penn St.,Central St. (OH),3,0,0
+2024-01-04,UC Santa Barbara,NJIT,3,1,0
+2024-01-04,UCLA,Fort Valley St.,3,0,0
+2024-01-04,UCLA,Morehouse,3,0,0
+2024-01-05,BYU,Ball St.,3,0,0
+2024-01-05,CSUN,NJIT,3,1,1
+2024-01-05,Central St. (OH),Lewis,0,3,1
+2024-01-05,Grand Canyon,UC San Diego,3,0,1
+2024-01-05,Hawaii,Loyola Chicago,2,3,0
+2024-01-05,Pepperdine,Morehouse,3,0,0
+2024-01-05,Purdue Fort Wayne,Thomas More,3,0,0
+2024-01-05,Southern California,Fort Valley St.,3,0,0
+2024-01-05,UC Santa Barbara,George Mason,3,2,0
+2024-01-06,BYU,Ball St.,3,0,0
+2024-01-06,CSUN,George Mason,1,3,1
+2024-01-06,NJIT,UC San Diego,2,3,1
+2024-01-06,Penn St.,Lewis,3,2,0
+2024-01-06,Purdue Fort Wayne,North Greenville,3,0,0
+2024-01-06,Southern California,Morehouse,3,0,0
+2024-01-06,UC Santa Barbara,Grand Canyon,1,3,0
+2024-01-07,Ohio St.,Daemen,3,1,0
+2024-01-07,Stanford,Loyola Chicago,3,0,0
+2024-01-08,Ohio St.,Saint Francis,3,1,0
+2024-01-08,Queens (NC),Princeton,0,3,0
+2024-01-08,Stanford,Loyola Chicago,3,2,0
+2024-01-09,Lincoln Memorial,Thomas More,3,0,0
+2024-01-09,Queens (NC),Princeton,1,3,0
+2024-01-09,UC Irvine,George Mason,2,3,0
+2024-01-10,CUI,LIU,3,0,0
+2024-01-10,Hawaii,Emmanuel (GA),3,0,0
+2024-01-10,Sacred Heart,Stevens,1,3,0
+2024-01-10,Tusculum,Erskine,0,3,0
+2024-01-10,UC Irvine,Saint Francis,3,0,0
+2024-01-11,American Int'l,Regis (MA),3,2,0
+2024-01-11,Ball St.,UC San Diego,3,0,0
+2024-01-11,Lewis,UCLA,1,3,0
+2024-01-11,Loyola Chicago,BYU,2,3,0
+2024-01-11,Penn St.,Lees-McRae,3,0,0
+2024-01-11,Southern California,Harvard,3,1,0
+2024-01-11,Thomas More,Kentucky St.,3,0,0
+2024-01-12,Ball St.,Tusculum,3,1,0
+2024-01-12,Barton,FDU,1,3,1
+2024-01-12,Belmont Abbey,FDU,3,2,1
+2024-01-12,Belmont Abbey,St. Thomas Aquinas,3,0,1
+2024-01-12,CSUN,Harvard,3,1,0
+2024-01-12,CUI,Springfield,3,0,0
+2024-01-12,Charleston (WV),Queens (NC),3,0,0
+2024-01-12,Erskine,Edward Waters,2,3,0
+2024-01-12,Grand Canyon,Lindenwood,3,1,0
+2024-01-12,Hawaii,Emmanuel (GA),3,0,0
+2024-01-12,Long Beach St.,LIU,3,0,0
+2024-01-12,NJIT,King (TN),3,0,0
+2024-01-12,Quincy,Dominican (IL),3,0,0
+2024-01-12,Sacred Heart,Purdue Fort Wayne,1,3,0
+2024-01-12,Saint Vincent,Lees-McRae,3,2,0
+2024-01-12,UC Santa Barbara,Stanford,2,3,0
+2024-01-13,Ball St.,Tusculum,3,0,0
+2024-01-13,Barton,St. Thomas Aquinas,3,0,1
+2024-01-13,Barton,Sacred Heart,3,2,1
+2024-01-13,Belmont Abbey,Sacred Heart,3,0,1
+2024-01-13,FDU,St. Thomas Aquinas,3,0,1
+2024-01-13,Lewis,BYU,3,2,0
+2024-01-13,Long Beach St.,Saint Francis,3,1,0
+2024-01-13,Loyola Chicago,UCLA,0,3,0
+2024-01-13,Maryville (MO),Kentucky St.,3,0,0
+2024-01-13,Mount Olive,Roanoke,3,0,1
+2024-01-13,NJIT,Purdue Fort Wayne,3,2,0
+2024-01-13,Ohio St.,UC San Diego,3,2,0
+2024-01-13,Penn St.,King (TN),3,0,0
+2024-01-13,Pepperdine,LIU,3,1,0
+2024-01-13,Randolph-Macon,Mount Olive,0,3,0
+2024-01-13,Southern California,Lincoln Memorial,3,1,0
+2024-01-13,UC Irvine,Princeton,3,1,0
+2024-01-13,UC Santa Barbara,Stanford,1,3,0
+2024-01-14,Charleston (WV),Lees-McRae,3,0,0
+2024-01-14,Grand Canyon,Lindenwood,3,0,0
+2024-01-14,Missouri S&T,Dominican (IL),3,0,0
+2024-01-14,Pepperdine,Lincoln Memorial,3,0,0
+2024-01-16,Ball St.,Trine,3,0,0
+2024-01-16,CSUN,Cal Lutheran,3,0,0
+2024-01-16,Thomas More,Central St. (OH),3,0,0
+2024-01-16,UC San Diego,Princeton,0,3,0
+2024-01-17,Central St. (OH),Quincy,0,3,0
+2024-01-17,Merrimack,Long Beach St.,0,3,0
+2024-01-17,Queens (NC),Lees-McRae,3,1,0
+2024-01-17,Roberts Wesleyan,FDU,0,3,0
+2024-01-17,UC Irvine,McKendree,3,0,0
+2024-01-18,IIT,Maryville (MO),0,3,0
+2024-01-18,King (TN),Tusculum,2,3,0
+2024-01-18,Queens (NC),Mount Olive,3,0,0
+2024-01-18,Roberts Wesleyan,FDU,0,3,0
+2024-01-18,St. Thomas Aquinas,LIU,0,3,0
+2024-01-19,Ball St.,Southern California,1,3,1
+2024-01-19,CSUN,Princeton,2,3,0
+2024-01-19,Charleston (WV),Emmanuel (GA),3,0,0
+2024-01-19,D'Youville,American Int'l,3,0,0
+2024-01-19,Erskine,Benedict,3,0,0
+2024-01-19,George Mason,Long Beach St.,1,3,1
+2024-01-19,Lewis,Merrimack,3,0,0
+2024-01-19,Loyola Chicago,Kentucky St.,3,0,0
+2024-01-19,NJIT,Lindenwood,3,0,0
+2024-01-19,Ohio St.,UCLA,3,2,1
+2024-01-19,Penn St.,Stanford,0,3,1
+2024-01-19,Pepperdine,McKendree,3,1,0
+2024-01-19,Purdue Fort Wayne,Maryville (MO),3,0,0
+2024-01-19,Roanoke,Lees-McRae,3,2,0
+2024-01-19,Thomas More,Quincy,0,3,0
+2024-01-19,UC San Diego,Grand Canyon,0,3,0
+2024-01-19,UC Santa Barbara,BYU,1,3,0
+2024-01-20,Ball St.,Stanford,1,3,1
+2024-01-20,Central St. (OH),Dominican (NY),1,3,1
+2024-01-20,Charleston (WV),Edward Waters,3,0,0
+2024-01-20,Daemen,American Int'l,3,0,0
+2024-01-20,Fort Valley St.,Truett-McConnell,3,1,0
+2024-01-20,LIU,Lindenwood,0,3,0
+2024-01-20,Lees-McRae,Southern Va.,0,3,1
+2024-01-20,Lees-McRae,Wittenberg,3,0,1
+2024-01-20,Lewis,Kentucky St.,3,0,0
+2024-01-20,Lincoln Memorial,North Greenville,3,2,0
+2024-01-20,Loyola Chicago,Merrimack,3,0,0
+2024-01-20,Morehouse,Truett-McConnell,0,3,1
+2024-01-20,NJIT,Long Beach St.,1,3,0
+2024-01-20,Ohio St.,Southern California,3,2,1
+2024-01-20,Penn St.,UCLA,0,3,1
+2024-01-20,Pepperdine,McKendree,3,0,0
+2024-01-20,Queens (NC),Erskine,3,0,0
+2024-01-20,Sacred Heart,George Mason,0,3,0
+2024-01-20,Saint Francis,Dominican (NY),3,0,0
+2024-01-20,Saint Francis,Central St. (OH),3,0,0
+2024-01-20,UC Santa Barbara,BYU,0,3,0
+2024-01-22,BYU,Princeton,3,0,0
+2024-01-23,BYU,Princeton,3,0,0
+2024-01-23,Thomas More,Mt. St. Joseph,3,0,0
+2024-01-23,Tusculum,North Greenville,1,3,0
+2024-01-24,Belmont Abbey,Queens (NC),1,3,0
+2024-01-24,CUI,Central St. (OH),3,0,0
+2024-01-24,D'Youville,Roberts Wesleyan,3,0,0
+2024-01-24,Erskine,Tusculum,3,0,0
+2024-01-24,Southern California,CSUN,2,3,0
+2024-01-25,Daemen,Warner,3,0,0
+2024-01-25,Maryville (MO),Lindenwood,3,1,0
+2024-01-25,Ohio St.,Penn St.,1,3,0
+2024-01-25,Purdue Fort Wayne,Hawaii,1,3,0
+2024-01-25,Southern California,Central St. (OH),3,0,0
+2024-01-25,UCLA,UC Santa Barbara,2,3,0
+2024-01-26,BYU,UC Irvine,1,3,0
+2024-01-26,Benedict,Erskine,0,3,0
+2024-01-26,Dominican (NY),D'Youville,0,3,0
+2024-01-26,East. Mennonite,Mount Olive,1,3,1
+2024-01-26,FDU,St. Thomas Aquinas,3,0,0
+2024-01-26,Lewis,George Mason,3,0,0
+2024-01-26,Lincoln Memorial,Emmanuel (GA),3,0,0
+2024-01-26,Long Beach St.,Pepperdine,3,0,0
+2024-01-26,Loyola Chicago,LIU,3,0,0
+2024-01-26,McKendree,King (TN),3,0,0
+2024-01-26,Merrimack,American Int'l,3,0,0
+2024-01-26,Missouri S&T,Viterbo,3,0,1
+2024-01-26,Morningside,Missouri S&T,3,2,0
+2024-01-26,Purdue Fort Wayne,Hawaii,0,3,0
+2024-01-26,Roberts Wesleyan,Houghton,3,0,0
+2024-01-26,Roberts Wesleyan,Redeemer Ancas. (CAN),2,3,0
+2024-01-26,Sacred Heart,Harvard,2,3,0
+2024-01-26,Saint Francis,NJIT,2,3,0
+2024-01-26,UC San Diego,UCLA,0,3,0
+2024-01-26,Va. Wesleyan,Mount Olive,1,3,0
+2024-01-27,BYU,UC Irvine,2,3,0
+2024-01-27,Barton,East. Mennonite,3,0,1
+2024-01-27,CSUN,Central St. (OH),3,0,0
+2024-01-27,Lewis,LIU,1,3,0
+2024-01-27,Lincoln Memorial,Charleston (WV),3,2,0
+2024-01-27,Lindenwood,King (TN),3,0,0
+2024-01-27,Long Beach St.,CUI,3,0,0
+2024-01-27,Loyola Chicago,George Mason,3,1,0
+2024-01-27,Maryville (MO),McKendree,1,3,0
+2024-01-27,Missouri S&T,Ottawa (KS),3,0,1
+2024-01-27,Mount Olive,St. Andrews,3,0,1
+2024-01-27,Mount Olive,Randolph-Macon,3,0,1
+2024-01-27,NJIT,Queens (NC),3,2,1
+2024-01-27,Park (MO),Missouri S&T,3,1,0
+2024-01-27,Roberts Wesleyan,Geneva,3,1,0
+2024-01-27,Roberts Wesleyan,Redeemer Ancas. (CAN),3,1,0
+2024-01-27,Va. Wesleyan,Barton,0,3,0
+2024-01-28,Ball St.,Hawaii,1,3,0
+2024-01-28,Penn St.,Ohio St.,3,2,0
+2024-01-28,Saint Francis,Queens (NC),3,0,0
+2024-01-28,St. Thomas Aquinas,D'Youville,2,3,0
+2024-01-28,Tusculum,Charleston (WV),0,3,0
+2024-01-29,Edward Waters,Emmanuel (GA),1,3,0
+2024-01-30,Dominican (NY),Yeshiva,3,0,0
+2024-01-30,Quincy,Missouri S&T,3,0,0
+2024-01-30,Roosevelt,Concordia Chicago,3,0,0
+2024-01-31,Belmont Abbey,Benedict,3,0,0
+2024-01-31,LIU,Dominican (NY),3,0,0
+2024-01-31,Lindenwood,Lewis,1,3,0
+2024-01-31,Merrimack,Grand Canyon,1,3,0
+2024-01-31,Princeton,UC Santa Barbara,3,1,0
+2024-01-31,Sacred Heart,St. Thomas Aquinas,3,1,0
+2024-01-31,UC Irvine,UCLA,2,3,0
+2024-01-31,UC San Diego,Southern California,3,2,0
+2024-02-01,Ball St.,Loyola Chicago,3,1,0
+2024-02-02,Ball St.,Penn St.,0,3,0
+2024-02-02,Benedict,Kentucky St.,2,3,0
+2024-02-02,Charleston (WV),Thomas More,3,0,0
+2024-02-02,Daemen,UC Santa Barbara,3,2,1
+2024-02-02,Dominican (NY),FDU,1,3,0
+2024-02-02,Erskine,Lincoln Memorial,1,3,0
+2024-02-02,Harvard,Grand Canyon,0,3,0
+2024-02-02,Hawaii,Tusculum,3,0,0
+2024-02-02,Long Beach St.,King (TN),3,0,0
+2024-02-02,Maryville (MO),Olivet Nazarene,3,0,0
+2024-02-02,McKendree,Lewis,1,3,0
+2024-02-02,Missouri S&T,St. Xavier,3,2,0
+2024-02-02,NJIT,LIU,3,2,0
+2024-02-02,Princeton,Pepperdine,3,0,0
+2024-02-02,Purdue Fort Wayne,Saint Francis,3,2,0
+2024-02-02,Quincy,Queens (NC),2,3,0
+2024-02-02,Sacred Heart,American Int'l,3,0,0
+2024-02-02,Southern California,UC San Diego,3,0,0
+2024-02-02,Stanford,CSUN,3,1,0
+2024-02-02,Talladega,Edward Waters,0,3,0
+2024-02-02,UCLA,UC Irvine,3,1,0
+2024-02-03,Charleston (WV),Central St. (OH),3,0,0
+2024-02-03,Daemen,Grand Canyon,0,3,1
+2024-02-03,Dominican (NY),Merrimack,0,3,0
+2024-02-03,Emmanuel (GA),Lincoln Memorial,1,3,0
+2024-02-03,FDU,Pepperdine,0,3,0
+2024-02-03,Harvard,UC Santa Barbara,0,3,0
+2024-02-03,Houghton,Roberts Wesleyan,0,3,0
+2024-02-03,Long Beach St.,King (TN),3,0,0
+2024-02-03,McKendree,Missouri S&T,3,0,0
+2024-02-03,Purdue Fort Wayne,Penn St.,3,2,0
+2024-02-03,Quincy,Queens (NC),3,2,0
+2024-02-03,St. Thomas Aquinas,Russell Sage,3,0,0
+2024-02-03,Stanford,CSUN,1,3,0
+2024-02-03,Truett-McConnell,Benedict,3,0,0
+2024-02-03,Warren Wilson,Kentucky St.,2,3,0
+2024-02-04,American Int'l,Daemen,0,3,0
+2024-02-04,Fort Valley St.,Life (GA),3,0,0
+2024-02-04,Hawaii,Tusculum,3,0,0
+2024-02-04,NJIT,Merrimack,3,0,0
+2024-02-04,Ohio St.,Lindenwood,3,1,0
+2024-02-06,Erskine,Emmanuel (GA),3,1,0
+2024-02-06,Mo. Baptist,Maryville (MO),3,1,0
+2024-02-06,North Greenville,Belmont Abbey,3,1,0
+2024-02-06,Purdue Fort Wayne,Loyola Chicago,0,3,0
+2024-02-06,Sacred Heart,Dominican (NY),3,0,0
+2024-02-06,Talladega,Fort Valley St.,0,3,0
+2024-02-07,CSUN,UC Merced,3,1,0
+2024-02-07,Hawaii,Stanford,3,1,0
+2024-02-07,Lewis,Ohio St.,0,3,0
+2024-02-07,Missouri S&T,Lindenwood,0,3,0
+2024-02-07,Rivier,American Int'l,3,1,0
+2024-02-07,UC Irvine,Southern California,3,1,0
+2024-02-08,BYU,LIU,3,0,0
+2024-02-08,CUI,UC San Diego,3,0,0
+2024-02-08,Daemen,D'Youville,3,0,0
+2024-02-08,Dominican (NY),UMSV,3,0,0
+2024-02-08,Quincy,McKendree,0,3,0
+2024-02-08,Sacred Heart,NJIT,3,0,0
+2024-02-08,UC Santa Barbara,Pepperdine,2,3,0
+2024-02-09,CSUN,Master's,0,3,0
+2024-02-09,Charleston (WV),Saint Francis,0,3,0
+2024-02-09,Daemen,St. Thomas Aquinas,3,0,0
+2024-02-09,Harvard,Merrimack,3,0,0
+2024-02-09,Hawaii,Stanford,3,0,0
+2024-02-09,King (TN),Mount Olive,1,3,0
+2024-02-09,Lees-McRae,Barton,0,3,0
+2024-02-09,Long Beach St.,UCLA,3,1,0
+2024-02-09,Loyola Chicago,Ohio St.,3,2,0
+2024-02-09,Maryville (MO),Central St. (OH),3,0,0
+2024-02-09,McKendree,Ball St.,3,0,0
+2024-02-09,Missouri S&T,Talladega,3,0,0
+2024-02-09,Princeton,Lincoln Memorial,1,3,0
+2024-02-09,Queens (NC),Purdue Fort Wayne,1,3,0
+2024-02-09,Tusculum,Emmanuel (GA),3,0,0
+2024-02-10,BYU,LIU,3,0,0
+2024-02-10,Belmont Abbey,Emmanuel (GA),3,0,0
+2024-02-10,CUI,Master's,3,1,0
+2024-02-10,CarolinaU,Benedict,3,1,0
+2024-02-10,Charleston (WV),Saint Francis,1,3,0
+2024-02-10,D'Youville,St. Thomas Aquinas,3,0,0
+2024-02-10,Erskine,North Greenville,2,3,0
+2024-02-10,Harvard,Lincoln Memorial,3,2,0
+2024-02-10,King (TN),Barton,3,0,0
+2024-02-10,Lees-McRae,Mount Olive,0,3,0
+2024-02-10,Lindenwood,Ball St.,2,3,0
+2024-02-10,Maryville (MO),Talladega,3,0,0
+2024-02-10,Missouri S&T,Central St. (OH),3,0,0
+2024-02-10,Penn St.,FDU,3,1,0
+2024-02-10,Pepperdine,UC Santa Barbara,3,0,0
+2024-02-10,Princeton,Sacred Heart,2,3,0
+2024-02-10,Queens (NC),Purdue Fort Wayne,3,2,0
+2024-02-10,Southern California,UC Irvine,3,1,0
+2024-02-10,Thomas More,Roberts Wesleyan,3,1,0
+2024-02-10,Thomas More,Roberts Wesleyan,3,0,0
+2024-02-10,UCLA,Long Beach St.,3,1,0
+2024-02-13,Emmanuel (GA),Fort Valley St.,3,0,0
+2024-02-13,Kentucky St.,Thomas More,2,3,0
+2024-02-13,Maryville (MO),Missouri S&T,3,1,0
+2024-02-13,St. Andrews,Benedict,3,0,0
+2024-02-14,CSUN,Hope Int'l,3,0,0
+2024-02-14,CUI,Southern California,0,3,0
+2024-02-14,Lewis,Loyola Chicago,0,3,0
+2024-02-14,Lincoln Memorial,King (TN),3,0,0
+2024-02-14,Roberts Wesleyan,St. John Fisher,1,3,0
+2024-02-14,UCLA,Pepperdine,3,0,0
+2024-02-15,Ball St.,Purdue Fort Wayne,3,0,0
+2024-02-15,Cal Lutheran,UC Santa Barbara,1,3,0
+2024-02-15,Central St. (OH),UC San Diego,0,3,1
+2024-02-15,Dominican (NY),Bard,3,0,0
+2024-02-15,McKendree,Queens (NC),3,1,0
+2024-02-16,BYU,Grand Canyon,0,3,0
+2024-02-16,Belmont Abbey,Barton,3,1,0
+2024-02-16,Edward Waters,UC San Diego,0,3,1
+2024-02-16,Emmanuel (GA),King (TN),3,0,0
+2024-02-16,Erskine,Lees-McRae,3,0,0
+2024-02-16,Fort Valley St.,Talladega,3,0,0
+2024-02-16,Harvard,Charleston (WV),3,1,0
+2024-02-16,LIU,Saint Francis,2,3,0
+2024-02-16,Lewis,Lindenwood,1,3,0
+2024-02-16,Long Beach St.,Central St. (OH),3,0,0
+2024-02-16,Maryville (MO),Cumberland (TN),3,0,0
+2024-02-16,McKendree,Queens (NC),3,0,0
+2024-02-16,Merrimack,D'Youville,3,0,0
+2024-02-16,Missouri S&T,Roosevelt,3,0,1
+2024-02-16,NJIT,George Mason,1,3,0
+2024-02-16,North Greenville,Mount Olive,3,1,0
+2024-02-16,Ohio St.,Quincy,3,0,0
+2024-02-16,Princeton,Penn St.,1,3,0
+2024-02-16,Sacred Heart,Daemen,1,3,0
+2024-02-16,Southern California,CUI,3,2,0
+2024-02-16,St. Thomas Aquinas,Roberts Wesleyan,3,0,0
+2024-02-16,Stanford,UC Irvine,1,3,0
+2024-02-16,Thomas More,Tusculum,2,3,0
+2024-02-17,American Int'l,Emerson,1,3,1
+2024-02-17,BYU,Grand Canyon,0,3,0
+2024-02-17,Belmont Abbey,Mount Olive,3,0,0
+2024-02-17,Cumberland (TN),Missouri S&T,0,3,1
+2024-02-17,Eastern Nazarene,American Int'l,3,0,0
+2024-02-17,Emmanuel (GA),Lees-McRae,3,1,0
+2024-02-17,Erskine,King (TN),3,0,0
+2024-02-17,FDU,George Mason,0,3,0
+2024-02-17,Harvard,Charleston (WV),3,2,0
+2024-02-17,LIU,Saint Francis,2,3,0
+2024-02-17,Long Beach St.,Edward Waters,3,0,0
+2024-02-17,Loyola Chicago,Ball St.,2,3,0
+2024-02-17,Maryville (MO),Roosevelt,3,0,0
+2024-02-17,Merrimack,Daemen,0,3,0
+2024-02-17,North Greenville,Barton,3,1,0
+2024-02-17,Ohio St.,Quincy,3,0,0
+2024-02-17,Pepperdine,UCLA,0,3,0
+2024-02-17,Princeton,Penn St.,0,3,0
+2024-02-17,Sacred Heart,D'Youville,3,1,0
+2024-02-17,St. Thomas Aquinas,Roberts Wesleyan,3,1,0
+2024-02-17,Stanford,UC Irvine,1,3,0
+2024-02-20,Emmanuel (GA),Edward Waters,3,0,0
+2024-02-20,King (TN),Belmont Abbey,2,3,0
+2024-02-20,Lees-McRae,North Greenville,0,3,0
+2024-02-20,Ohio St.,Purdue Fort Wayne,3,2,0
+2024-02-20,Quincy,Lewis,0,3,0
+2024-02-20,Tusculum,Lincoln Memorial,0,3,0
+2024-02-21,Dominican (NY),Russell Sage,3,0,0
+2024-02-21,Mt. St. Joseph,Thomas More,0,3,0
+2024-02-22,Barton,Warner,3,0,0
+2024-02-22,Central St. (OH),Georgetown (KY),0,3,0
+2024-02-22,Hawaii,Missouri S&T,3,0,0
+2024-02-23,BYU,UCLA,3,2,0
+2024-02-23,Barton,Emmanuel (GA),3,2,0
+2024-02-23,Charleston (WV),George Mason,3,1,0
+2024-02-23,D'Youville,LIU,1,3,0
+2024-02-23,Daemen,FDU,3,1,0
+2024-02-23,Dominican (NY),St. Thomas Aquinas,3,2,0
+2024-02-23,Grand Canyon,Southern California,3,1,0
+2024-02-23,Harvard,Princeton,0,3,0
+2024-02-23,Hawaii,Missouri S&T,3,0,0
+2024-02-23,Lees-McRae,Belmont Abbey,1,3,0
+2024-02-23,Lindenwood,Loyola Chicago,3,1,0
+2024-02-23,Long Beach St.,Lewis,3,1,0
+2024-02-23,Morehouse,Life (GA),0,3,0
+2024-02-23,Mount Olive,Erskine,3,0,0
+2024-02-23,Olivet,Roosevelt,0,3,1
+2024-02-23,Penn St.,NJIT,3,1,0
+2024-02-23,Pepperdine,Stanford,3,1,0
+2024-02-23,Purdue Fort Wayne,McKendree,3,1,0
+2024-02-23,Queens (NC),Ohio St.,0,3,0
+2024-02-23,Quincy,Ball St.,0,3,0
+2024-02-23,Regis (MA),American Int'l,3,0,0
+2024-02-23,Sacred Heart,Saint Francis,1,3,0
+2024-02-23,Thomas More,Maryville (MO),1,3,0
+2024-02-23,UC Irvine,CUI,3,0,0
+2024-02-23,UC San Diego,UC Santa Barbara,3,1,0
+2024-02-24,BYU,UCLA,2,3,0
+2024-02-24,Barton,Erskine,2,3,0
+2024-02-24,CSUN,Lewis,2,3,0
+2024-02-24,CUI,UC Irvine,0,3,0
+2024-02-24,Calvin,Roosevelt,0,3,1
+2024-02-24,Charleston (WV),George Mason,2,3,0
+2024-02-24,D'Youville,FDU,3,1,0
+2024-02-24,Daemen,LIU,3,0,0
+2024-02-24,Edward Waters,Talladega,3,1,0
+2024-02-24,Grand Canyon,Southern California,3,0,0
+2024-02-24,Harvard,Princeton,3,1,0
+2024-02-24,John Jay,Dominican (NY),2,3,0
+2024-02-24,Kentucky St.,Maryville (MO),0,3,0
+2024-02-24,King (TN),North Greenville,3,0,0
+2024-02-24,Lincoln Memorial,Lees-McRae,3,0,0
+2024-02-24,Lindenwood,Loyola Chicago,1,3,0
+2024-02-24,Mount Olive,Emmanuel (GA),3,1,0
+2024-02-24,Penn St.,NJIT,3,0,0
+2024-02-24,Pepperdine,Stanford,1,3,0
+2024-02-24,Purdue Fort Wayne,McKendree,3,2,0
+2024-02-24,Queens (NC),Ohio St.,0,3,0
+2024-02-24,Sacred Heart,Saint Francis,0,3,0
+2024-02-27,American Int'l,Merrimack,2,3,0
+2024-02-27,Belmont Abbey,North Greenville,3,1,0
+2024-02-27,Benedict,CarolinaU,2,3,0
+2024-02-27,CUI,Charleston (WV),3,1,0
+2024-02-27,Dominican (NY),Brooklyn,3,0,0
+2024-02-27,Emmanuel (GA),Erskine,0,3,0
+2024-02-27,Fontbonne,Maryville (MO),0,3,0
+2024-02-27,Tusculum,Lees-McRae,3,1,0
+2024-02-28,CSUN,Pepperdine,2,3,0
+2024-02-28,Emmanuel (GA),Reinhardt,0,3,0
+2024-02-28,McKendree,Lindenwood,3,0,0
+2024-02-28,Talladega,Central St. (OH),3,1,0
+2024-02-28,Talladega,Central St. (OH),2,3,0
+2024-02-28,UC San Diego,Charleston (WV),3,1,0
+2024-02-29,CUI,UC Santa Barbara,2,3,0
+2024-02-29,D'Youville,Daemen,0,3,0
+2024-02-29,Loyola Chicago,Purdue Fort Wayne,3,0,0
+2024-02-29,Ohio St.,Lewis,3,0,0
+2024-02-29,Southern California,UCLA,0,3,0
+2024-03-01,Ball St.,Queens (NC),3,0,0
+2024-03-01,Barton,King (TN),3,0,0
+2024-03-01,Benedict,Edward Waters,0,3,0
+2024-03-01,CSUN,Charleston (WV),3,0,0
+2024-03-01,Daemen,Harvard,1,3,0
+2024-03-01,Erskine,Belmont Abbey,2,3,0
+2024-03-01,Fort Valley St.,Central St. (OH),3,0,0
+2024-03-01,Grand Canyon,Stanford,3,0,0
+2024-03-01,Hawaii,Sacred Heart,3,0,0
+2024-03-01,Lindenwood,Lincoln Memorial,3,1,0
+2024-03-01,Long Beach St.,Penn St.,3,1,0
+2024-03-01,McKendree,Quincy,3,0,0
+2024-03-01,Merrimack,Dominican (NY),3,1,0
+2024-03-01,Morehouse,Central St. (OH),0,3,0
+2024-03-01,Morehouse,Kentucky St.,2,3,0
+2024-03-01,Morehouse,Kentucky St.,0,3,0
+2024-03-01,Mount Olive,Lees-McRae,3,0,0
+2024-03-01,NJIT,FDU,3,0,0
+2024-03-01,North Greenville,Emmanuel (GA),3,1,0
+2024-03-01,Princeton,George Mason,3,0,0
+2024-03-01,Roosevelt,Maranatha Baptist,3,0,0
+2024-03-01,Tusculum,Maryville (MO),0,3,0
+2024-03-01,UC San Diego,UC Irvine,0,3,0
+2024-03-02,American Int'l,Dominican (NY),2,3,0
+2024-03-02,Barton,Lees-McRae,3,0,0
+2024-03-02,CUI,Pepperdine,2,3,0
+2024-03-02,D'Youville,Harvard,1,3,0
+2024-03-02,FDU,LIU,1,3,0
+2024-03-02,Fort Valley St.,Kentucky St.,3,0,0
+2024-03-02,George Mason,Saint Francis,3,1,0
+2024-03-02,Lewis,Purdue Fort Wayne,3,1,0
+2024-03-02,Merrimack,St. Thomas Aquinas,3,2,0
+2024-03-02,Morehouse,Central St. (OH),1,3,0
+2024-03-02,Mount Olive,King (TN),3,1,0
+2024-03-02,Ohio St.,Loyola Chicago,2,3,0
+2024-03-02,Quincy,Lincoln Memorial,0,3,0
+2024-03-02,Roberts Wesleyan,Thomas More,0,3,0
+2024-03-02,Tusculum,Maryville (MO),0,3,0
+2024-03-02,UC Santa Barbara,Charleston (WV),3,0,0
+2024-03-02,UCLA,Southern California,3,1,0
+2024-03-03,Ball St.,Queens (NC),3,0,0
+2024-03-03,Grand Canyon,Stanford,3,0,0
+2024-03-03,Hawaii,Sacred Heart,3,0,0
+2024-03-03,Reinhardt,Edward Waters,3,0,0
+2024-03-03,UC Irvine,UC San Diego,3,0,0
+2024-03-04,D'Youville,Thomas More,3,0,0
+2024-03-05,Benedict,St. Andrews,1,3,0
+2024-03-05,CSUN,Penn St.,1,3,0
+2024-03-05,Daemen,Thomas More,3,0,0
+2024-03-05,Edward Waters,Saint Francis,0,3,1
+2024-03-05,Lindenwood,Quincy,3,0,0
+2024-03-05,Missouri S&T,Maryville (MO),2,3,0
+2024-03-06,Fort Valley St.,Saint Francis,1,3,0
+2024-03-06,Missouri S&T,McKendree,0,3,0
+2024-03-06,Southern California,Penn St.,3,1,0
+2024-03-06,UC San Diego,St. Katherine,3,0,0
+2024-03-07,Belmont Abbey,Pepperdine,0,3,0
+2024-03-07,Erskine,Lindenwood,1,3,1
+2024-03-07,Fort Valley St.,Emmanuel (GA),3,0,0
+2024-03-07,Grand Canyon,UC Irvine,2,3,1
+2024-03-07,Hawaii,Lewis,3,0,0
+2024-03-07,North Greenville,Mt. Vernon Naz.,1,3,0
+2024-03-08,CUI,St. Xavier,1,3,0
+2024-03-08,Central St. (OH),Benedict,3,2,0
+2024-03-08,Central St. (OH),Benedict,1,3,0
+2024-03-08,Daemen,Tusculum,3,0,0
+2024-03-08,Fort Valley St.,Morehouse,3,0,0
+2024-03-08,George Mason,NJIT,3,1,0
+2024-03-08,Hawaii,Grand Canyon,3,0,0
+2024-03-08,Kentucky St.,Edward Waters,1,3,0
+2024-03-08,LIU,Barton,3,0,0
+2024-03-08,Lees-McRae,Campbellsville,1,3,0
+2024-03-08,Lewis,UC Irvine,3,2,1
+2024-03-08,Long Beach St.,UC Santa Barbara,3,1,0
+2024-03-08,Maryville (MO),Quincy,3,2,0
+2024-03-08,McKendree,Erskine,3,0,0
+2024-03-08,Merrimack,Harvard,0,3,0
+2024-03-08,North Greenville,Pepperdine,1,3,0
+2024-03-08,Penn St.,UCLA,2,3,1
+2024-03-08,Southern California,Ohio St.,1,3,0
+2024-03-08,Stanford,BYU,2,3,0
+2024-03-08,Talladega,Emmanuel (GA),0,3,0
+2024-03-09,American Int'l,St. Thomas Aquinas,0,3,0
+2024-03-09,Central St. (OH),Edward Waters,0,3,0
+2024-03-09,D'Youville,Tusculum,3,1,0
+2024-03-09,George Mason,FDU,3,1,0
+2024-03-09,Kentucky St.,Benedict,3,2,0
+2024-03-09,LIU,Barton,3,0,0
+2024-03-09,Lees-McRae,Life (GA),0,3,1
+2024-03-09,Lincoln Memorial,Mount Olive,1,3,0
+2024-03-09,McKendree,Maryville (MO),3,1,0
+2024-03-09,Missouri S&T,Quincy,3,1,0
+2024-03-09,Roberts Wesleyan,Dominican (NY),3,0,0
+2024-03-09,St. Andrews,Lees-McRae,3,0,0
+2024-03-09,Stanford,BYU,3,0,0
+2024-03-09,UC Santa Barbara,Long Beach St.,2,3,0
+2024-03-10,Grand Canyon,Lewis,3,2,1
+2024-03-10,Hawaii,UC Irvine,3,2,0
+2024-03-10,Lincoln Memorial,Mount Olive,3,2,0
+2024-03-10,UCLA,Ohio St.,3,0,0
+2024-03-11,Loyola Chicago,Princeton,3,1,0
+2024-03-11,Maryville (MO),Clarke,3,0,0
+2024-03-11,Saint Francis,Tusculum,3,0,0
+2024-03-11,Thomas More,Edward Waters,3,0,0
+2024-03-12,Roberts Wesleyan,D'Youville,0,3,0
+2024-03-12,UC San Diego,Harvard,3,1,0
+2024-03-13,CUI,Harvard,2,3,0
+2024-03-13,Central St. (OH),Thomas More,1,3,0
+2024-03-13,Queens (NC),Barton,3,2,0
+2024-03-13,UC Irvine,UC Santa Barbara,3,0,0
+2024-03-14,Lewis,McKendree,2,3,0
+2024-03-14,Loyola Chicago,Quincy,3,1,0
+2024-03-14,Ohio St.,Ball St.,1,3,0
+2024-03-14,Pepperdine,Southern California,3,1,0
+2024-03-14,Roberts Wesleyan,Kentucky St.,3,1,0
+2024-03-14,UC San Diego,CSUN,3,1,0
+2024-03-15,Belmont Abbey,Tusculum,3,1,0
+2024-03-15,CSUN,UC San Diego,2,3,0
+2024-03-15,Charleston (WV),North Greenville,1,3,1
+2024-03-15,Dominican (NY),Kentucky St.,3,0,0
+2024-03-15,Edward Waters,Reinhardt,2,3,1
+2024-03-15,FDU,Princeton,2,3,0
+2024-03-15,George Mason,Mount Olive,3,0,0
+2024-03-15,Grand Canyon,NJIT,3,1,0
+2024-03-15,King (TN),Warner,3,0,0
+2024-03-15,LIU,St. Thomas Aquinas,3,0,0
+2024-03-15,Long Beach St.,Hawaii,3,0,0
+2024-03-15,Purdue Fort Wayne,Lindenwood,3,0,0
+2024-03-15,Sacred Heart,Merrimack,3,0,0
+2024-03-15,Thomas More,Lincoln Memorial,1,3,0
+2024-03-15,UC Santa Barbara,UC Irvine,0,3,0
+2024-03-16,American Int'l,Roberts Wesleyan,3,0,0
+2024-03-16,Ball St.,Lindenwood,3,0,0
+2024-03-16,Belmont Abbey,Charleston (WV),2,3,0
+2024-03-16,Central St. (OH),Lincoln Memorial,0,3,0
+2024-03-16,Central St. (OH),D'Youville,0,3,0
+2024-03-16,D'Youville,Lincoln Memorial,0,3,1
+2024-03-16,Edward Waters,Life (GA),0,3,1
+2024-03-16,Fort Valley St.,Tusculum,2,3,1
+2024-03-16,George Mason,Mount Olive,3,1,0
+2024-03-16,Grand Canyon,NJIT,3,1,0
+2024-03-16,King (TN),Talladega,3,0,0
+2024-03-16,LIU,FDU,3,0,0
+2024-03-16,Lewis,Quincy,3,0,0
+2024-03-16,Long Beach St.,Hawaii,3,2,0
+2024-03-16,Loyola Chicago,McKendree,3,0,0
+2024-03-16,Merrimack,Sacred Heart,3,1,0
+2024-03-16,Pepperdine,CUI,3,0,0
+2024-03-16,Purdue Fort Wayne,Ohio St.,3,0,0
+2024-03-16,Queens (NC),Tusculum,3,0,0
+2024-03-16,Queens (NC),Fort Valley St.,3,0,0
+2024-03-16,Saint Francis,Penn St.,2,3,0
+2024-03-16,St. Andrews,Edward Waters,3,2,0
+2024-03-16,St. Thomas Aquinas,Kentucky St.,3,0,0
+2024-03-17,Penn St.,Saint Francis,3,2,0
+2024-03-19,Emmanuel (GA),Talladega,3,0,0
+2024-03-19,King (TN),Lincoln Memorial,0,3,0
+2024-03-19,Lees-McRae,Tusculum,0,3,0
+2024-03-19,Maryville (MO),Fontbonne,3,0,0
+2024-03-20,Lindenwood,McKendree,3,0,0
+2024-03-21,Ball St.,Ohio St.,0,3,0
+2024-03-21,CUI,Grand Canyon,0,3,0
+2024-03-21,Queens (NC),Lewis,1,3,0
+2024-03-21,Quincy,Loyola Chicago,0,3,0
+2024-03-22,Barton,North Greenville,3,2,0
+2024-03-22,CUI,Grand Canyon,0,3,0
+2024-03-22,FDU,Sacred Heart,3,2,0
+2024-03-22,Fort Valley St.,Benedict,3,0,0
+2024-03-22,George Mason,Tusculum,3,0,0
+2024-03-22,Hawaii,CSUN,3,1,0
+2024-03-22,King (TN),Erskine,0,3,0
+2024-03-22,LIU,Merrimack,3,1,0
+2024-03-22,Lees-McRae,Emmanuel (GA),2,3,0
+2024-03-22,Missouri S&T,Thomas More,3,0,0
+2024-03-22,Mount Olive,Belmont Abbey,0,3,0
+2024-03-22,Pepperdine,BYU,2,3,0
+2024-03-22,Saint Francis,Daemen,3,1,0
+2024-03-22,Wentworth,Dominican (NY),3,0,0
+2024-03-23,Barton,Belmont Abbey,0,3,0
+2024-03-23,Charleston (WV),Georgetown (KY),3,2,0
+2024-03-23,FDU,Merrimack,3,0,0
+2024-03-23,Fort Valley St.,Edward Waters,3,0,0
+2024-03-23,George Mason,Tusculum,3,0,0
+2024-03-23,Harvard,Dominican (NY),3,1,0
+2024-03-23,Hawaii,CSUN,1,3,0
+2024-03-23,King (TN),Emmanuel (GA),3,0,0
+2024-03-23,LIU,Sacred Heart,3,0,0
+2024-03-23,Lees-McRae,Erskine,0,3,0
+2024-03-23,Maryville (MO),Thomas More,2,3,0
+2024-03-23,McKendree,Loyola Chicago,3,0,0
+2024-03-23,Morehouse,Benedict,1,3,0
+2024-03-23,Mount Olive,North Greenville,2,3,0
+2024-03-23,NJIT,Princeton,1,3,0
+2024-03-23,Pepperdine,BYU,2,3,0
+2024-03-23,Purdue Fort Wayne,Ball St.,2,3,0
+2024-03-23,Queens (NC),Lewis,0,3,0
+2024-03-23,Quincy,Lindenwood,2,3,0
+2024-03-23,Roberts Wesleyan,St. Thomas Aquinas,1,3,0
+2024-03-23,Saint Francis,Daemen,3,1,0
+2024-03-25,Lincoln Memorial,Missouri S&T,3,0,0
+2024-03-26,American Int'l,Sacred Heart,0,3,0
+2024-03-26,Barton,Va. Wesleyan,3,0,0
+2024-03-26,Kentucky St.,Central St. (OH),0,3,0
+2024-03-26,Lincoln Memorial,Missouri S&T,3,0,0
+2024-03-26,North Greenville,Tusculum,3,1,0
+2024-03-26,Quincy,Maryville (MO),1,3,0
+2024-03-27,Barton,Mount Olive,0,3,0
+2024-03-27,Emmanuel (GA),Belmont Abbey,2,3,0
+2024-03-27,King (TN),Lees-McRae,3,0,0
+2024-03-27,Morehouse,Fort Valley St.,0,3,0
+2024-03-27,North Greenville,Erskine,3,0,0
+2024-03-27,Warner,Edward Waters,3,2,0
+2024-03-28,Dominican (NY),St. Thomas Aquinas,0,3,1
+2024-03-28,Emmanuel (GA),Tusculum,3,0,0
+2024-03-28,Lewis,Ball St.,2,3,0
+2024-03-28,Loyola Chicago,Queens (NC),3,0,0
+2024-03-28,McKendree,Ohio St.,2,3,0
+2024-03-28,Saint Francis,Merrimack,3,0,0
+2024-03-29,BYU,CUI,3,0,0
+2024-03-29,CSUN,UC Irvine,3,1,0
+2024-03-29,Edward Waters,Central St. (OH),3,0,0
+2024-03-29,FDU,D'Youville,3,2,0
+2024-03-29,George Mason,Sacred Heart,3,1,0
+2024-03-29,Hawaii,UC Santa Barbara,3,0,0
+2024-03-29,LIU,Daemen,3,1,0
+2024-03-29,Lindenwood,Purdue Fort Wayne,3,0,0
+2024-03-29,Long Beach St.,UC San Diego,3,0,0
+2024-03-29,NJIT,Charleston (WV),2,3,0
+2024-03-29,Penn St.,Harvard,3,0,0
+2024-03-29,Saint Francis,Merrimack,3,0,0
+2024-03-29,Tusculum,Thomas More,2,3,0
+2024-03-29,UCLA,Stanford,3,1,0
+2024-03-29,Webber Int'l,Kentucky St.,3,0,0
+2024-03-30,BYU,CUI,3,0,0
+2024-03-30,Edward Waters,Kentucky St.,3,0,0
+2024-03-30,FDU,Daemen,0,3,0
+2024-03-30,George Mason,Princeton,3,2,0
+2024-03-30,Hawaii,UC Santa Barbara,3,2,0
+2024-03-30,LIU,D'Youville,3,1,0
+2024-03-30,Lees-McRae,Thomas More,2,3,0
+2024-03-30,Lewis,Ball St.,3,2,0
+2024-03-30,Life (GA),Morehouse,3,0,1
+2024-03-30,Lindenwood,Ohio St.,3,1,0
+2024-03-30,Loyola Chicago,Queens (NC),3,0,0
+2024-03-30,Misericordia,Sacred Heart,0,3,1
+2024-03-30,NJIT,Charleston (WV),3,0,0
+2024-03-30,Penn St.,Harvard,3,1,0
+2024-03-30,Quincy,Purdue Fort Wayne,0,3,0
+2024-03-30,Roberts Wesleyan,American Int'l,3,1,0
+2024-03-30,Southern California,Pepperdine,1,3,0
+2024-03-30,Stevenson,Sacred Heart,1,3,0
+2024-03-30,UC Irvine,CSUN,3,0,0
+2024-03-30,UC San Diego,Long Beach St.,0,3,0
+2024-03-30,UCLA,Stanford,3,0,0
+2024-03-30,Webber Int'l,Central St. (OH),3,0,0
+2024-04-01,Warner,Central St. (OH),1,3,0
+2024-04-03,Belmont Abbey,Lees-McRae,3,0,0
+2024-04-03,Fort Valley St.,Reinhardt,1,3,0
+2024-04-03,North Greenville,King (TN),3,0,0
+2024-04-04,Ball St.,Quincy,3,0,0
+2024-04-04,Central St. (OH),Maryville (MO),2,3,0
+2024-04-04,Ohio St.,McKendree,3,2,0
+2024-04-04,Purdue Fort Wayne,Lewis,3,2,0
+2024-04-04,Queens (NC),Lindenwood,0,3,0
+2024-04-04,Roberts Wesleyan,Daemen,0,3,0
+2024-04-04,Thomas More,Midway,3,0,0
+2024-04-05,CUI,Stanford,2,3,0
+2024-04-05,Charleston (WV),Penn St.,1,3,0
+2024-04-05,D'Youville,Saint Francis,1,3,0
+2024-04-05,Dominican (NY),American Int'l,3,0,0
+2024-04-05,Emmanuel (GA),Mount Olive,1,3,0
+2024-04-05,Erskine,Barton,3,0,0
+2024-04-05,George Mason,Harvard,3,0,0
+2024-04-05,Kentucky St.,Fort Valley St.,0,3,0
+2024-04-05,Long Beach St.,CSUN,3,0,0
+2024-04-05,Merrimack,FDU,1,3,0
+2024-04-05,Ohio St.,Maryville (MO),3,0,0
+2024-04-05,Pepperdine,Master's,2,3,0
+2024-04-05,Princeton,NJIT,3,0,0
+2024-04-05,Sacred Heart,LIU,0,3,0
+2024-04-05,Southern California,BYU,1,3,0
+2024-04-05,UC Irvine,Hawaii,3,0,0
+2024-04-05,UC Santa Barbara,UC San Diego,3,2,0
+2024-04-05,UCLA,Grand Canyon,3,0,0
+2024-04-05,Webber Int'l,Edward Waters,3,2,0
+2024-04-06,Ball St.,McKendree,3,2,0
+2024-04-06,Belmont Abbey,King (TN),3,0,0
+2024-04-06,CSUN,Long Beach St.,0,3,0
+2024-04-06,CUI,Stanford,1,3,0
+2024-04-06,Central St. (OH),Fort Valley St.,0,3,0
+2024-04-06,Charleston (WV),Penn St.,0,3,0
+2024-04-06,D'Youville,Saint Francis,1,3,0
+2024-04-06,Daemen,Roberts Wesleyan,3,0,0
+2024-04-06,Edward Waters,Benedict,3,0,0
+2024-04-06,Emmanuel (GA),Barton,2,3,0
+2024-04-06,Erskine,Mount Olive,3,0,0
+2024-04-06,George Mason,Harvard,3,0,0
+2024-04-06,Lincoln Memorial,Tusculum,3,0,0
+2024-04-06,Loyola Chicago,Lewis,3,0,0
+2024-04-06,MIT,American Int'l,3,0,0
+2024-04-06,Merrimack,LIU,3,1,0
+2024-04-06,North Greenville,Lees-McRae,3,0,0
+2024-04-06,Purdue Fort Wayne,Quincy,3,0,0
+2024-04-06,Queens (NC),Lindenwood,1,3,0
+2024-04-06,Sacred Heart,FDU,1,3,0
+2024-04-06,Southern California,BYU,3,2,0
+2024-04-06,UC Irvine,Hawaii,1,3,0
+2024-04-06,UCLA,Grand Canyon,3,2,0
+2024-04-09,Benedict,Truett-McConnell,3,2,0
+2024-04-09,Edward Waters,Warner,3,0,0
+2024-04-09,Queens (NC),Belmont Abbey,1,3,0
+2024-04-09,Sacred Heart,Springfield,2,3,0
+2024-04-09,Tusculum,King (TN),3,0,0
+2024-04-11,Belmont Abbey,Erskine,3,1,0
+2024-04-11,CUI,UCLA,0,3,0
+2024-04-11,Emmanuel (GA),North Greenville,2,3,0
+2024-04-11,Grand Canyon,Pepperdine,3,0,0
+2024-04-11,Lees-McRae,King (TN),3,0,0
+2024-04-11,Mount Olive,Barton,3,0,0
+2024-04-12,Benedict,Morehouse,2,3,0
+2024-04-12,Central St. (OH),Kentucky St.,3,1,0
+2024-04-12,D'Youville,Sacred Heart,0,3,0
+2024-04-12,Daemen,Merrimack,3,1,0
+2024-04-12,Edward Waters,Fort Valley St.,1,3,0
+2024-04-12,Grand Canyon,Pepperdine,3,0,0
+2024-04-12,Harvard,NJIT,2,3,0
+2024-04-12,Lincoln Memorial,Tusculum,3,0,1
+2024-04-12,Penn St.,George Mason,3,2,0
+2024-04-12,Princeton,Charleston (WV),2,3,0
+2024-04-12,Saint Francis,FDU,3,0,0
+2024-04-12,Stanford,Southern California,3,0,0
+2024-04-12,Thomas More,Maryville (MO),3,2,0
+2024-04-12,UC Irvine,Long Beach St.,3,0,0
+2024-04-12,UC San Diego,Hawaii,1,3,0
+2024-04-12,UC Santa Barbara,CSUN,3,1,0
+2024-04-13,Ball St.,Queens (NC),3,0,0
+2024-04-13,CSUN,UC Santa Barbara,3,1,0
+2024-04-13,D'Youville,Merrimack,1,3,0
+2024-04-13,Daemen,Sacred Heart,3,1,0
+2024-04-13,Dominican (NY),Roberts Wesleyan,2,3,0
+2024-04-13,Harvard,NJIT,1,3,0
+2024-04-13,Lindenwood,Purdue Fort Wayne,3,0,0
+2024-04-13,Long Beach St.,UC Irvine,3,0,0
+2024-04-13,Loyola Chicago,McKendree,3,0,0
+2024-04-13,Maryville (MO),Tusculum,1,3,1
+2024-04-13,Ohio St.,Lewis,3,1,0
+2024-04-13,Penn St.,George Mason,3,1,0
+2024-04-13,Princeton,Charleston (WV),3,2,0
+2024-04-13,Saint Francis,FDU,3,0,0
+2024-04-13,St. Thomas Aquinas,American Int'l,3,0,0
+2024-04-13,Stanford,Southern California,3,1,0
+2024-04-13,Thomas More,Lincoln Memorial,0,3,0
+2024-04-13,UC San Diego,Hawaii,3,0,0
+2024-04-13,UCLA,CUI,3,0,0
+2024-04-14,Benedict,Fort Valley St.,0,3,0
+2024-04-16,Erskine,King (TN),1,3,0
+2024-04-16,Mount Olive,Barton,3,2,0
+2024-04-17,BYU,Southern California,2,3,1
+2024-04-17,CUI,Grand Canyon,0,3,1
+2024-04-17,Charleston (WV),Princeton,3,0,1
+2024-04-17,FDU,Merrimack,3,1,1
+2024-04-17,Harvard,NJIT,3,0,1
+2024-04-17,LIU,Sacred Heart,1,3,1
+2024-04-17,Pepperdine,Stanford,0,3,1
+2024-04-18,Ball St.,Lindenwood,2,3,0
+2024-04-18,Benedict,Kentucky St.,0,3,1
+2024-04-18,CSUN,UC San Diego,3,0,1
+2024-04-18,Central St. (OH),Morehouse,3,0,1
+2024-04-18,Charleston (WV),George Mason,0,3,1
+2024-04-18,Daemen,FDU,3,0,1
+2024-04-18,Edward Waters,Central St. (OH),1,3,0
+2024-04-18,Fort Valley St.,Kentucky St.,3,0,1
+2024-04-18,Grand Canyon,Stanford,3,1,1
+2024-04-18,Hawaii,UC Santa Barbara,3,1,0
+2024-04-18,Loyola Chicago,Ohio St.,1,3,1
+2024-04-18,Penn St.,Harvard,3,1,0
+2024-04-18,Saint Francis,Sacred Heart,3,0,0
+2024-04-18,Southern California,UCLA,0,3,0
+2024-04-19,Belmont Abbey,Mount Olive,3,0,1
+2024-04-19,CSUN,Long Beach St.,1,3,1
+2024-04-19,Central St. (OH),Fort Valley St.,0,3,1
+2024-04-19,Hawaii,UC Irvine,0,3,0
+2024-04-19,King (TN),North Greenville,1,3,1
+2024-04-20,American Int'l,St. Thomas Aquinas,1,3,1
+2024-04-20,Belmont Abbey,North Greenville,3,1,1
+2024-04-20,Dominican (NY),Roberts Wesleyan,3,0,0
+2024-04-20,Grand Canyon,UCLA,3,2,1
+2024-04-20,Lindenwood,Ohio St.,1,3,1
+2024-04-20,Long Beach St.,UC Irvine,3,1,1
+2024-04-20,Penn St.,George Mason,3,1,0
+2024-04-20,Saint Francis,Daemen,1,3,0
+2024-04-21,Dominican (NY),St. Thomas Aquinas,2,3,1
+2024-04-30,Fort Valley St.,UCLA,0,3,1
+2024-04-30,Grand Canyon,Ohio St.,3,0,1
+2024-04-30,Long Beach St.,Belmont Abbey,3,0,0
+2024-04-30,Penn St.,UC Irvine,0,3,1
+2024-05-02,Long Beach St.,Grand Canyon,3,2,0
+2024-05-02,UC Irvine,UCLA,2,3,1
+2024-05-04,Long Beach St.,UCLA,1,3,0
+2025-01-02,CUI,Brandon (CAN),3,2,0
+2025-01-03,Ball St.,Wabash,3,0,0
+2025-01-03,Hawaii,McKendree,3,1,0
+2025-01-03,Ohio St.,BYU,1,3,0
+2025-01-04,Menlo,UC Santa Cruz,3,1,0
+2025-01-04,Ohio St.,BYU,1,3,0
+2025-01-05,Ball St.,Trine,3,0,0
+2025-01-05,Hawaii,McKendree,3,0,0
+2025-01-07,Charleston (WV),Catawba,3,0,0
+2025-01-07,UC San Diego,McKendree,3,0,0
+2025-01-08,CUI,Merrimack,3,1,0
+2025-01-08,Central St. (OH),Roberts Wesleyan,0,3,0
+2025-01-08,Hawaii,Harvard,3,0,0
+2025-01-08,King (TN),Catawba,1,3,0
+2025-01-08,UC San Diego,Saint Francis,3,0,0
+2025-01-09,Barry,Erskine,3,2,0
+2025-01-09,CSUN,Tusculum,3,0,1
+2025-01-09,Menlo,UC Irvine,0,3,1
+2025-01-09,North Greenville,Lincoln Memorial,1,3,0
+2025-01-09,Southern California,Daemen,3,1,0
+2025-01-09,Thomas More,Roberts Wesleyan,1,3,0
+2025-01-09,UC Santa Barbara,Missouri S&T,3,0,0
+2025-01-09,Vanguard,Merrimack,3,0,0
+2025-01-10,BYU,St. Thomas Aquinas,3,0,0
+2025-01-10,Barry,Barton,3,0,0
+2025-01-10,Belmont Abbey,Lincoln Memorial,1,3,0
+2025-01-10,CSUN,Missouri S&T,3,0,1
+2025-01-10,Hawaii,Harvard,3,2,0
+2025-01-10,Lewis,Maryville (MO),3,0,0
+2025-01-10,Lindenwood,Rockhurst,3,0,0
+2025-01-10,Long Beach St.,Saint Francis,3,0,0
+2025-01-10,Loyola Chicago,Penn St.,3,1,0
+2025-01-10,NJIT,Grand Canyon,1,3,0
+2025-01-10,Ohio St.,Fort Valley St.,3,0,0
+2025-01-10,Purdue Fort Wayne,Central St. (OH),3,1,0
+2025-01-10,Saint Francis,UCLA,0,3,1
+2025-01-10,Stanford,Ball St.,0,3,0
+2025-01-10,Tusculum,UC Irvine,0,3,1
+2025-01-10,UC San Diego,Daemen,3,0,0
+2025-01-10,UC Santa Barbara,Menlo,3,1,0
+2025-01-11,BYU,St. Thomas Aquinas,3,0,0
+2025-01-11,Barry,Barton,3,0,0
+2025-01-11,CSUN,Menlo,3,1,1
+2025-01-11,CUI,Daemen,1,3,0
+2025-01-11,Edward Waters,Erskine,0,3,0
+2025-01-11,Lewis,Penn St.,3,0,0
+2025-01-11,Loyola Chicago,Maryville (MO),3,1,0
+2025-01-11,McKendree,Rockhurst,3,2,0
+2025-01-11,Missouri S&T,UC Irvine,0,3,1
+2025-01-11,NJIT,Grand Canyon,1,3,0
+2025-01-11,Ohio St.,Fort Valley St.,3,0,0
+2025-01-11,Queens (NC),Charleston (WV),3,1,0
+2025-01-11,Southern California,Princeton,3,0,0
+2025-01-11,Stanford,Ball St.,3,0,0
+2025-01-11,UC Santa Barbara,Tusculum,3,0,0
+2025-01-12,Queens (NC),Charleston (WV),3,2,0
+2025-01-13,Pepperdine,Missouri S&T,3,0,0
+2025-01-14,Lewis,Roosevelt,3,0,0
+2025-01-14,Thomas More,Central St. (OH),3,0,0
+2025-01-14,UC San Diego,George Mason,3,0,0
+2025-01-15,Catawba,Belmont Abbey,1,3,0
+2025-01-15,FDU,Barry,3,1,0
+2025-01-15,Hawaii,Princeton,3,1,0
+2025-01-15,Lindenwood,Long Beach St.,0,3,0
+2025-01-15,Menlo,SUNY New Paltz,3,0,0
+2025-01-16,Ball St.,BYU,2,3,0
+2025-01-16,Belmont Abbey,Queens (NC),0,3,0
+2025-01-16,Dominican (NY),Barry,3,0,0
+2025-01-16,LIU,Roberts Wesleyan,3,1,0
+2025-01-16,McKendree,Long Beach St.,0,3,0
+2025-01-16,Mt. St. Joseph,Thomas More,1,3,0
+2025-01-16,Roosevelt,Quincy,1,3,0
+2025-01-17,American Int'l,Russell Sage,3,1,0
+2025-01-17,Ball St.,BYU,2,3,0
+2025-01-17,CSUN,Purdue Fort Wayne,3,0,0
+2025-01-17,CUI,Springfield,3,0,0
+2025-01-17,Catawba,Lees-McRae,3,0,0
+2025-01-17,Charleston (WV),Lincoln Memorial,0,3,0
+2025-01-17,Erskine,Tusculum,0,3,0
+2025-01-17,FDU,Sacred Heart,2,3,0
+2025-01-17,Fort Valley St.,Mount Olive,0,3,0
+2025-01-17,Grand Canyon,George Mason,3,0,0
+2025-01-17,Hawaii,Princeton,3,0,0
+2025-01-17,LIU,Barry,3,0,0
+2025-01-17,Lewis,Rockhurst,3,0,0
+2025-01-17,Lindenwood,UC San Diego,1,3,1
+2025-01-17,Loyola Chicago,Saint Francis,3,0,0
+2025-01-17,NJIT,Roberts Wesleyan,3,0,0
+2025-01-17,Ohio St.,Stanford,0,3,1
+2025-01-17,Penn St.,UCLA,0,3,1
+2025-01-17,Southern California,D'Youville,3,0,0
+2025-01-17,St. Thomas Aquinas,Barry,3,1,0
+2025-01-17,UC Santa Barbara,Emmanuel (GA),3,0,0
+2025-01-18,American Int'l,Emmanuel (MA),0,3,1
+2025-01-18,CSUN,Lindenwood,3,1,0
+2025-01-18,CUI,D'Youville,3,0,0
+2025-01-18,Charleston (WV),Lincoln Memorial,1,3,0
+2025-01-18,Fort Valley St.,Mount Olive,1,3,0
+2025-01-18,Grand Canyon,George Mason,3,1,0
+2025-01-18,Harvard,St. Thomas Aquinas,3,0,0
+2025-01-18,Lewis,Long Beach St.,1,3,0
+2025-01-18,Loyola Chicago,Rockhurst,3,1,0
+2025-01-18,MIT,American Int'l,3,0,0
+2025-01-18,Ohio St.,UCLA,3,1,1
+2025-01-18,Penn St.,Stanford,1,3,1
+2025-01-18,Purdue Fort Wayne,UC San Diego,0,3,1
+2025-01-18,Rockhurst,Saint Francis,1,3,1
+2025-01-18,Southern California,Emmanuel (GA),3,0,0
+2025-01-19,Barton,Tusculum,3,1,1
+2025-01-19,Pepperdine,D'Youville,3,0,0
+2025-01-19,Queens (NC),Barton,3,1,0
+2025-01-19,Queens (NC),Tusculum,3,1,0
+2025-01-20,Lees-McRae,Quincy,0,3,0
+2025-01-20,Pacific Union,Jessup,1,3,0
+2025-01-20,Pepperdine,Emmanuel (GA),3,0,0
+2025-01-21,North Greenville,Catawba,3,1,0
+2025-01-21,Sacred Heart,American Int'l,3,0,0
+2025-01-21,Tusculum,Quincy,3,1,0
+2025-01-22,CSUN,Southern California,1,3,0
+2025-01-22,Harvard,Merrimack,3,0,0
+2025-01-22,LIU,Lees-McRae,3,1,1
+2025-01-22,UC Irvine,BYU,3,2,0
+2025-01-23,Ball St.,Lees-McRae,3,0,0
+2025-01-23,Catawba,Benedict,3,0,0
+2025-01-23,George Mason,Queens (NC),3,1,0
+2025-01-23,King (TN),Quincy,0,3,0
+2025-01-23,Purdue Fort Wayne,LIU,3,2,0
+2025-01-23,UCLA,UC San Diego,3,1,0
+2025-01-24,American Int'l,Concordia Wisconsin,1,3,0
+2025-01-24,Ball St.,Maryville (MO),3,0,0
+2025-01-24,Barry,Fort Valley St.,2,3,1
+2025-01-24,Barton,Marymount (VA),3,0,1
+2025-01-24,CSUN,UCLA,1,3,0
+2025-01-24,Daemen,Dominican (NY),3,0,0
+2025-01-24,Emmanuel (GA),Barry,3,1,0
+2025-01-24,Emmanuel (GA),Fort Valley St.,0,3,0
+2025-01-24,FDU,Roberts Wesleyan,3,1,0
+2025-01-24,George Mason,King (TN),3,0,0
+2025-01-24,Grand Canyon,UC Santa Barbara,0,3,0
+2025-01-24,Lewis,Mount Olive,3,2,0
+2025-01-24,Long Beach St.,CUI,3,0,0
+2025-01-24,Loyola Chicago,Missouri S&T,3,0,0
+2025-01-24,NJIT,Queens (NC),3,2,0
+2025-01-24,Princeton,Saint Francis,3,2,0
+2025-01-24,St. Mary-Woods,Kentucky St.,3,0,0
+2025-01-24,St. Thomas Aquinas,Edward Waters,3,1,0
+2025-01-24,Truett-McConnell,Kentucky St.,3,0,0
+2025-01-24,UC Irvine,BYU,3,0,0
+2025-01-24,UC San Diego,Vanguard,3,0,0
+2025-01-25,American Int'l,Merrimack,0,3,0
+2025-01-25,Barton,Hood,3,0,1
+2025-01-25,Barton,St. Norbert,3,2,1
+2025-01-25,D'Youville,Dominican (NY),3,0,0
+2025-01-25,Erskine,Barry,3,0,0
+2025-01-25,FDU,Roberts Wesleyan,3,0,0
+2025-01-25,Franklin,Kentucky St.,3,1,1
+2025-01-25,George Mason,King (TN),3,0,0
+2025-01-25,Grand Canyon,UC Santa Barbara,3,2,0
+2025-01-25,Kentucky St.,Governors St.,0,3,0
+2025-01-25,Lewis,Missouri S&T,3,0,0
+2025-01-25,Lincoln Memorial,Quincy,3,1,0
+2025-01-25,Loyola Chicago,Mount Olive,3,0,0
+2025-01-25,McKendree,Charleston (WV),3,0,0
+2025-01-25,Menlo,Jessup,3,0,0
+2025-01-25,NJIT,Saint Francis,3,0,0
+2025-01-25,Purdue Fort Wayne,Lees-McRae,3,0,0
+2025-01-25,St. Thomas Aquinas,Edward Waters,3,0,0
+2025-01-26,LIU,Edward Waters,3,0,0
+2025-01-26,Lindenwood,Charleston (WV),3,0,0
+2025-01-26,Pepperdine,Long Beach St.,2,3,0
+2025-01-26,Princeton,Queens (NC),3,0,0
+2025-01-27,Maryville (MO),Brescia,3,0,0
+2025-01-28,Barton,Catawba,2,3,0
+2025-01-28,Edward Waters,Warner,2,3,0
+2025-01-28,North Greenville,Tusculum,1,3,0
+2025-01-29,Southern California,Central St. (OH),3,0,0
+2025-01-29,UC Santa Barbara,CUI,3,0,0
+2025-01-29,Warren Wilson,Erskine,0,3,0
+2025-01-30,American Int'l,Emerson,3,2,0
+2025-01-30,Ball St.,Tusculum,3,0,0
+2025-01-30,Barton,Edward Waters,3,1,0
+2025-01-30,Menlo,Simpson (CA),3,0,0
+2025-01-30,Pepperdine,Loyola Chicago,2,3,0
+2025-01-30,Queens (NC),Catawba,3,1,0
+2025-01-30,Roberts Wesleyan,Geneva,3,0,0
+2025-01-30,Roberts Wesleyan,Houghton,3,0,0
+2025-01-30,Thomas More,Indiana Tech,0,3,0
+2025-01-30,Vanguard,UC Merced,3,0,0
+2025-01-31,BYU,Hawaii,2,3,0
+2025-01-31,Ball St.,Tusculum,3,0,0
+2025-01-31,Belmont Abbey,Grand Canyon,0,3,1
+2025-01-31,CUI,Master's,1,3,0
+2025-01-31,Central St. (OH),Wabash,0,3,0
+2025-01-31,Charleston (WV),King (TN),3,0,0
+2025-01-31,Emmanuel (GA),Rockhurst,0,3,1
+2025-01-31,Fort Valley St.,Long Beach St.,0,3,1
+2025-01-31,George Mason,St. Thomas Aquinas,3,0,0
+2025-01-31,Harvard,Lincoln Memorial,2,3,0
+2025-01-31,LIU,NJIT,0,3,0
+2025-01-31,McKendree,Maryville (MO),3,0,0
+2025-01-31,Morehouse,Talladega,0,3,0
+2025-01-31,Mount Olive,Edward Waters,3,1,0
+2025-01-31,Ohio St.,Southern California,1,3,0
+2025-01-31,Penn St.,UCLA,0,3,1
+2025-01-31,Princeton,FDU,3,0,0
+2025-01-31,Purdue Fort Wayne,Saint Francis,3,0,1
+2025-01-31,Queens (NC),Lees-McRae,3,0,0
+2025-01-31,Quincy,Missouri S&T,1,3,0
+2025-01-31,Quincy,Roosevelt,3,0,0
+2025-01-31,Sacred Heart,Dominican (NY),3,0,0
+2025-01-31,Simpson (CA),Jessup,1,3,0
+2025-01-31,Stanford,UC Irvine,0,3,0
+2025-01-31,UC Santa Barbara,Lewis,1,3,0
+2025-02-01,American Int'l,FDU,1,3,0
+2025-02-01,BYU,Hawaii,1,3,0
+2025-02-01,Belmont Abbey,Long Beach St.,0,3,1
+2025-02-01,Belmont Abbey,Fort Valley St.,3,1,1
+2025-02-01,Benedict,Milligan,3,0,1
+2025-02-01,CSUN,St. Thomas Aquinas,3,0,1
+2025-02-01,Charleston (WV),King (TN),3,0,0
+2025-02-01,Emmanuel (GA),Missouri S&T,0,3,1
+2025-02-01,Fort Valley St.,Grand Canyon,0,3,1
+2025-02-01,Harvard,Purdue Fort Wayne,0,3,0
+2025-02-01,Lincoln Memorial,Saint Francis,3,2,1
+2025-02-01,Lindenwood,Maryville (MO),3,1,0
+2025-02-01,Missouri S&T,Roosevelt,3,0,1
+2025-02-01,NJIT,Dominican (NY),3,0,0
+2025-02-01,Ohio St.,UCLA,1,3,0
+2025-02-01,Penn St.,Southern California,1,3,1
+2025-02-01,Pepperdine,Lewis,3,0,0
+2025-02-01,Quincy,Emmanuel (GA),3,0,0
+2025-02-01,Quincy,Rockhurst,1,3,0
+2025-02-01,Rockhurst,Roosevelt,3,0,1
+2025-02-01,Sacred Heart,Merrimack,1,3,0
+2025-02-01,Stanford,UC Irvine,0,3,0
+2025-02-01,Truett-McConnell,Benedict,3,1,0
+2025-02-01,UC San Diego,Loyola Chicago,2,3,0
+2025-02-02,George Mason,CSUN,1,3,0
+2025-02-04,Buffalo St.,Roberts Wesleyan,1,3,0
+2025-02-04,Catawba,Mount Olive,0,3,0
+2025-02-04,Erskine,Warren Wilson,3,0,0
+2025-02-04,Lees-McRae,Tusculum,0,3,0
+2025-02-04,Maryville (MO),Mo. Baptist,3,2,0
+2025-02-04,Mt. St. Joseph,Central St. (OH),0,3,0
+2025-02-04,Queens (NC),Quincy,1,3,0
+2025-02-04,UC San Diego,Lincoln Memorial,3,0,0
+2025-02-05,CUI,Lincoln Memorial,1,3,0
+2025-02-05,Daemen,Roberts Wesleyan,3,1,0
+2025-02-05,Hawaii,Stanford,3,2,0
+2025-02-05,Lewis,Lindenwood,3,1,0
+2025-02-05,Queens (NC),Quincy,3,0,0
+2025-02-06,Ball St.,Purdue Fort Wayne,3,2,0
+2025-02-06,Barry,Warner,3,0,1
+2025-02-06,Jessup,UC Merced,0,3,0
+2025-02-06,Loyola Chicago,McKendree,3,0,0
+2025-02-06,Missouri S&T,Park (MO),0,3,0
+2025-02-06,Vanguard,Master's,1,3,0
+2025-02-07,BYU,UC Santa Barbara,3,0,0
+2025-02-07,Barton,Lees-McRae,3,0,0
+2025-02-07,CSUN,Dominican (NY),3,0,0
+2025-02-07,Catawba,Emmanuel (GA),3,0,0
+2025-02-07,Harvard,Penn St.,3,0,0
+2025-02-07,Hawaii,Stanford,1,3,0
+2025-02-07,Jessup,Menlo,3,1,0
+2025-02-07,Long Beach St.,UCLA,3,1,0
+2025-02-07,Maryville (MO),Central St. (OH),3,1,0
+2025-02-07,Merrimack,American Int'l,3,0,0
+2025-02-07,Mount Olive,King (TN),3,0,0
+2025-02-07,NJIT,George Mason,3,2,0
+2025-02-07,Princeton,LIU,1,3,0
+2025-02-07,Roberts Wesleyan,Rockhurst,3,2,0
+2025-02-07,Vanguard,UC San Diego,2,3,0
+2025-02-08,BYU,UC Santa Barbara,3,0,0
+2025-02-08,Barry,Edward Waters,3,1,0
+2025-02-08,Barry,Webber Int'l,0,3,0
+2025-02-08,Barton,King (TN),3,0,0
+2025-02-08,Belmont Abbey,Emmanuel (GA),3,0,0
+2025-02-08,CUI,UC Irvine,1,3,0
+2025-02-08,D'Youville,Rockhurst,1,3,0
+2025-02-08,Daemen,Rockhurst,3,1,1
+2025-02-08,Edward Waters,Webber Int'l,1,3,1
+2025-02-08,Erskine,North Greenville,0,3,0
+2025-02-08,FDU,George Mason,1,3,0
+2025-02-08,Harvard,Penn St.,0,3,0
+2025-02-08,Lewis,McKendree,1,3,0
+2025-02-08,Life (GA),Morehouse,3,0,0
+2025-02-08,Missouri S&T,Central St. (OH),3,0,0
+2025-02-08,Mount Olive,Lees-McRae,3,0,0
+2025-02-08,Ohio St.,Loyola Chicago,1,3,0
+2025-02-08,Pepperdine,CSUN,1,3,0
+2025-02-08,Sacred Heart,Charleston (WV),0,3,0
+2025-02-08,Southern California,Dominican (NY),3,0,0
+2025-02-08,St. Thomas Aquinas,LIU,1,3,0
+2025-02-09,Pepperdine,Dominican (NY),3,0,0
+2025-02-09,Sacred Heart,Charleston (WV),1,3,0
+2025-02-09,Warren Wilson,Benedict,0,3,0
+2025-02-10,Purdue Fort Wayne,Ohio St.,0,3,0
+2025-02-11,Benedict,Warren Wilson,3,0,0
+2025-02-11,Lees-McRae,North Greenville,2,3,0
+2025-02-11,Thomas More,Georgetown (KY),2,3,0
+2025-02-12,Belmont Abbey,King (TN),3,0,0
+2025-02-12,Fort Valley St.,Emmanuel (GA),3,0,0
+2025-02-12,Lincoln Memorial,Tusculum,3,0,0
+2025-02-12,Lindenwood,McKendree,2,3,0
+2025-02-12,UC Irvine,Southern California,3,2,0
+2025-02-12,UC Merced,Jessup,1,3,0
+2025-02-12,UCLA,Long Beach St.,0,3,0
+2025-02-13,Ball St.,Lewis,3,1,0
+2025-02-13,CUI,BYU,1,3,0
+2025-02-13,Dominican (NY),LIU,2,3,0
+2025-02-13,Fort Valley St.,Catawba,3,0,0
+2025-02-13,Lincoln Memorial,Lees-McRae,3,0,0
+2025-02-13,Purdue Fort Wayne,Queens (NC),1,3,0
+2025-02-14,Ball St.,Lewis,2,3,0
+2025-02-14,Belmont Abbey,Mount Olive,0,3,0
+2025-02-14,CSUN,Jessup,3,1,0
+2025-02-14,CUI,BYU,2,3,0
+2025-02-14,Concordia Chicago,Roosevelt,3,1,0
+2025-02-14,Dominican (NY),Wentworth,0,3,0
+2025-02-14,Erskine,Catawba,0,3,0
+2025-02-14,George Mason,Sacred Heart,3,0,0
+2025-02-14,Grand Canyon,UC San Diego,3,1,0
+2025-02-14,King (TN),Cumberland (TN),0,3,0
+2025-02-14,LIU,Dominican (NY),3,0,0
+2025-02-14,Long Beach St.,Vanguard,3,0,0
+2025-02-14,Menlo,Master's,1,3,0
+2025-02-14,NJIT,Princeton,1,3,0
+2025-02-14,North Greenville,Barton,0,3,0
+2025-02-14,Purdue Fort Wayne,Queens (NC),3,1,0
+2025-02-14,Quincy,Loyola Chicago,0,3,0
+2025-02-14,Rockhurst,Maryville (MO),0,3,0
+2025-02-14,Roosevelt,Wis.-Stevens Point,1,3,1
+2025-02-14,Saint Francis,Penn St.,0,3,0
+2025-02-14,Southern California,UC Irvine,0,3,0
+2025-02-14,St. Thomas Aquinas,D'Youville,3,0,0
+2025-02-14,UC Santa Barbara,Pepperdine,0,3,0
+2025-02-15,Belmont Abbey,Barton,3,0,0
+2025-02-15,FDU,American Int'l,3,0,0
+2025-02-15,George Mason,Sacred Heart,3,1,0
+2025-02-15,Grand Canyon,UC San Diego,3,2,0
+2025-02-15,King (TN),Lees-McRae,2,3,0
+2025-02-15,McKendree,Loyola Chicago,3,2,0
+2025-02-15,Menlo,Hope Int'l,3,1,0
+2025-02-15,North Greenville,Mount Olive,0,3,0
+2025-02-15,Ohio St.,Lindenwood,3,1,0
+2025-02-15,Penn St.,Saint Francis,3,0,0
+2025-02-15,Pepperdine,UC Santa Barbara,3,0,0
+2025-02-15,Rockhurst,Maryville (MO),1,3,0
+2025-02-15,St. Thomas Aquinas,Daemen,3,0,0
+2025-02-15,Stanford,Master's,2,3,0
+2025-02-15,Tusculum,Erskine,3,0,0
+2025-02-16,Dominican (NY),Daemen,0,3,0
+2025-02-18,Emmanuel (GA),North Greenville,1,3,0
+2025-02-18,Erskine,Belmont Abbey,0,3,0
+2025-02-18,George Mason,Roberts Wesleyan,3,0,0
+2025-02-18,LIU,St. Thomas Aquinas,2,3,0
+2025-02-18,Mount Olive,Catawba,3,0,0
+2025-02-18,Roosevelt,St. Xavier,1,3,0
+2025-02-18,Thomas More,Mt. St. Joseph,3,0,0
+2025-02-18,Tusculum,Bluefield Univ.,3,1,0
+2025-02-19,CSUN,Grand Canyon,3,1,0
+2025-02-19,Marymount (VA),Roberts Wesleyan,3,0,0
+2025-02-19,UC Irvine,UCLA,0,3,0
+2025-02-20,Belmont Abbey,Hawaii,0,3,0
+2025-02-20,CUI,UC Santa Barbara,1,3,0
+2025-02-20,D'Youville,Central St. (OH),3,2,0
+2025-02-20,Lindenwood,Ball St.,0,3,0
+2025-02-20,Loyola Chicago,Purdue Fort Wayne,3,0,0
+2025-02-20,McKendree,Ohio St.,3,1,0
+2025-02-20,Vanguard,Simpson (CA),3,0,0
+2025-02-21,BYU,Barry,3,1,0
+2025-02-21,Charleston (WV),Princeton,3,1,0
+2025-02-21,Daemen,Central St. (OH),3,0,0
+2025-02-21,King (TN),Emmanuel (GA),3,1,0
+2025-02-21,Lees-McRae,Erskine,1,3,0
+2025-02-21,Lewis,Quincy,3,2,0
+2025-02-21,Lincoln Memorial,Fort Valley St.,3,0,0
+2025-02-21,Long Beach St.,Grand Canyon,3,0,0
+2025-02-21,NJIT,Penn St.,3,0,0
+2025-02-21,Pepperdine,FDU,3,0,0
+2025-02-21,Queens (NC),Hawaii,0,3,0
+2025-02-21,Roosevelt,Culver-Stockton,3,2,0
+2025-02-21,Saint Francis,Dominican (NY),2,3,0
+2025-02-21,Vanguard,Stanford,1,3,0
+2025-02-22,BYU,Barry,3,0,0
+2025-02-22,CUI,UC San Diego,0,3,0
+2025-02-22,Catawba,Hawaii,1,3,0
+2025-02-22,Charleston (WV),Princeton,1,3,0
+2025-02-22,Daemen,American Int'l,3,0,0
+2025-02-22,Harvard,Sacred Heart,3,0,0
+2025-02-22,King (TN),Erskine,0,3,0
+2025-02-22,LeMoyne-Owen,Missouri S&T,0,3,0
+2025-02-22,Lees-McRae,Emmanuel (GA),3,2,0
+2025-02-22,Lewis,Purdue Fort Wayne,3,2,0
+2025-02-22,Lindenwood,Ohio St.,1,3,0
+2025-02-22,Long Beach St.,Barton,3,0,0
+2025-02-22,Loyola Chicago,Quincy,3,1,0
+2025-02-22,McKendree,Ball St.,3,2,0
+2025-02-22,Merrimack,Wentworth,3,0,0
+2025-02-22,NJIT,Penn St.,1,3,0
+2025-02-22,North Greenville,Belmont Abbey,0,3,0
+2025-02-22,Queens (NC),Hawaii,1,3,0
+2025-02-22,Saint Francis,Dominican (NY),3,1,0
+2025-02-22,St. Thomas Aquinas,Roberts Wesleyan,3,0,0
+2025-02-22,UCLA,UC Irvine,3,2,0
+2025-02-22,Vanguard,Stanford,0,3,0
+2025-02-23,Fort Valley St.,Benedict,3,0,0
+2025-02-23,Harvard,Sacred Heart,3,0,0
+2025-02-23,Long Beach St.,Barton,3,0,0
+2025-02-24,Roberts Wesleyan,D'Youville,2,3,0
+2025-02-25,Emmanuel (GA),Erskine,0,3,0
+2025-02-25,Lees-McRae,Belmont Abbey,0,3,0
+2025-02-25,North Greenville,King (TN),2,3,0
+2025-02-25,UC Santa Barbara,Cal Lutheran,3,0,0
+2025-02-26,American Int'l,Dominican (NY),0,3,0
+2025-02-26,Kentucky St.,LeMoyne-Owen,2,3,0
+2025-02-26,Merrimack,Harvard,3,1,0
+2025-02-26,Missouri S&T,Maryville (MO),0,3,0
+2025-02-26,UCLA,UC Santa Barbara,3,1,0
+2025-02-26,Vanguard,Southern California,0,3,0
+2025-02-27,Ball St.,Ohio St.,3,2,0
+2025-02-27,Benedict,Fort Valley St.,0,3,0
+2025-02-27,Catawba,North Greenville,3,1,0
+2025-02-27,Loyola Chicago,Lewis,1,3,0
+2025-02-27,Master's,CUI,3,0,0
+2025-02-27,Pepperdine,Grand Canyon,3,1,0
+2025-02-27,Roberts Wesleyan,Daemen,1,3,0
+2025-02-27,Soka,Jessup,0,3,0
+2025-02-27,Tusculum,Cumberland (TN),3,0,0
+2025-02-28,Barry,Warner,3,0,0
+2025-02-28,CSUN,Cal Lutheran,3,0,0
+2025-02-28,Central St. (OH),Morehouse,3,0,0
+2025-02-28,Charleston (WV),LIU,0,3,1
+2025-02-28,Emmanuel (GA),Barton,0,3,0
+2025-02-28,Erskine,Mount Olive,0,3,0
+2025-02-28,Hawaii,UC Irvine,3,0,0
+2025-02-28,Maryville (MO),Rockhurst,2,3,0
+2025-02-28,Menlo,UC San Diego,0,3,0
+2025-02-28,Penn St.,Merrimack,3,1,0
+2025-02-28,Pepperdine,Grand Canyon,3,1,0
+2025-02-28,Princeton,NJIT,3,1,0
+2025-02-28,Purdue Fort Wayne,Lindenwood,1,3,0
+2025-02-28,Queens (NC),McKendree,0,3,0
+2025-02-28,Saint Francis,George Mason,3,0,0
+2025-02-28,Southern California,Vanguard,3,0,0
+2025-02-28,St. Thomas Aquinas,FDU,3,0,0
+2025-02-28,Stanford,UC Merced,3,0,0
+2025-02-28,UC Santa Barbara,UCLA,1,3,0
+2025-03-01,Ball St.,Lindenwood,3,1,0
+2025-03-01,Central St. (OH),Morehouse,3,0,0
+2025-03-01,Emmanuel (GA),Mount Olive,0,3,0
+2025-03-01,Erskine,Barton,1,3,0
+2025-03-01,George Mason,LIU,3,1,1
+2025-03-01,Jessup,Ottawa (AZ),3,1,1
+2025-03-01,Kentucky St.,Missouri S&T,0,3,0
+2025-03-01,King (TN),Belmont Abbey,1,3,0
+2025-03-01,LeMoyne-Owen,Kentucky St.,3,0,0
+2025-03-01,North Greenville,Lees-McRae,3,1,0
+2025-03-01,Ohio St.,Purdue Fort Wayne,3,2,0
+2025-03-01,Princeton,Lincoln Memorial,0,3,0
+2025-03-01,Queens (NC),McKendree,1,3,0
+2025-03-01,Quincy,Lewis,2,3,0
+2025-03-01,Roberts Wesleyan,Dominican (NY),1,3,0
+2025-03-01,Roberts Wesleyan,Dominican (NY),2,3,0
+2025-03-01,Roosevelt,Maryville (MO),0,3,0
+2025-03-01,Saint Francis,Charleston (WV),3,2,0
+2025-03-01,St. Thomas Aquinas,American Int'l,3,0,0
+2025-03-01,Stanford,UC San Diego,2,3,0
+2025-03-01,UC Santa Cruz,Menlo,3,1,0
+2025-03-02,Edward Waters,Bethel (IN),0,3,0
+2025-03-02,Hawaii,UC Irvine,3,0,0
+2025-03-02,NJIT,Lincoln Memorial,0,3,0
+2025-03-02,Thomas More,Missouri S&T,0,3,0
+2025-03-03,Barry,North Greenville,3,1,0
+2025-03-03,CSUN,Sacred Heart,3,0,0
+2025-03-03,Lees-McRae,Benedict,3,1,0
+2025-03-03,Vanguard,Jamestown,3,0,0
+2025-03-04,Emmanuel (GA),Catawba,0,3,0
+2025-03-04,LeMoyne-Owen,Talladega,0,3,0
+2025-03-04,Queens (NC),Saint Francis,3,1,0
+2025-03-04,Quincy,Ball St.,1,3,0
+2025-03-05,Barry,North Greenville,1,3,0
+2025-03-05,Benedict,Edward Waters,2,3,0
+2025-03-05,CSUN,Long Beach St.,0,3,0
+2025-03-05,Central St. (OH),Thomas More,0,3,0
+2025-03-05,Erskine,Saint Francis,1,3,0
+2025-03-05,Hawaii,Lindenwood,3,0,0
+2025-03-05,King (TN),Lincoln Memorial,0,3,0
+2025-03-05,Maryville (MO),McKendree,1,3,0
+2025-03-05,Tusculum,Lees-McRae,3,1,0
+2025-03-05,UC San Diego,Sacred Heart,3,0,0
+2025-03-05,Vanguard,Olivet Nazarene,3,0,0
+2025-03-06,Benedict,Life (GA),3,2,0
+2025-03-06,CUI,Jessup,3,1,0
+2025-03-06,Emmanuel (GA),Lewis,1,3,0
+2025-03-06,UCLA,Stanford,3,1,0
+2025-03-07,American Int'l,Daemen,0,3,0
+2025-03-07,BYU,Southern California,2,3,0
+2025-03-07,Ball St.,Loyola Chicago,1,3,0
+2025-03-07,Barry,LIU,1,3,0
+2025-03-07,CUI,Jessup,3,0,0
+2025-03-07,Catawba,Barton,3,0,0
+2025-03-07,FDU,Dominican (NY),3,0,0
+2025-03-07,Hawaii,Lindenwood,3,1,0
+2025-03-07,King (TN),Reinhardt,2,3,0
+2025-03-07,LIU,Roosevelt,3,1,1
+2025-03-07,LeMoyne-Owen,Central St. (OH),0,3,0
+2025-03-07,Long Beach St.,Sacred Heart,3,0,0
+2025-03-07,Maryville (MO),Mt. St. Joseph,3,0,0
+2025-03-07,Merrimack,D'Youville,3,1,0
+2025-03-07,NJIT,Ohio St.,0,3,0
+2025-03-07,Purdue Fort Wayne,Thomas More,3,0,0
+2025-03-07,Roosevelt,St. John Fisher,1,3,1
+2025-03-07,UC Irvine,Pepperdine,3,0,0
+2025-03-07,UC Santa Barbara,UC San Diego,1,3,0
+2025-03-07,UCLA,Stanford,3,0,0
+2025-03-07,Vanguard,Menlo,2,3,0
+2025-03-08,American Int'l,Roberts Wesleyan,0,3,0
+2025-03-08,American Int'l,D'Youville,1,3,0
+2025-03-08,BYU,Southern California,0,3,0
+2025-03-08,Barry,Roosevelt,3,0,0
+2025-03-08,Barry,St. John Fisher,2,3,0
+2025-03-08,Charleston (WV),Harvard,2,3,0
+2025-03-08,Edward Waters,Benedict,3,1,0
+2025-03-08,Fort Valley St.,Lewis,0,3,0
+2025-03-08,Fort Valley St.,Morehouse,3,0,0
+2025-03-08,Grand Canyon,Penn St.,3,0,0
+2025-03-08,King (TN),Tusculum,2,3,0
+2025-03-08,LIU,St. John Fisher,3,0,1
+2025-03-08,LeMoyne-Owen,Central St. (OH),0,3,0
+2025-03-08,Lewis,Morehouse,3,0,1
+2025-03-08,McKendree,Missouri S&T,3,1,0
+2025-03-08,Merrimack,Daemen,3,1,0
+2025-03-08,NJIT,Ohio St.,0,3,0
+2025-03-08,Rockhurst,Thomas More,3,0,0
+2025-03-08,UC Irvine,Sacred Heart,3,0,0
+2025-03-08,Vanguard,Menlo,3,1,0
+2025-03-09,Charleston (WV),Harvard,3,1,0
+2025-03-09,Grand Canyon,Penn St.,3,0,0
+2025-03-09,Merrimack,Roberts Wesleyan,3,0,0
+2025-03-09,Rockhurst,Thomas More,3,0,0
+2025-03-10,Barry,Viterbo,3,1,0
+2025-03-10,Central St. (OH),Maryville (MO),0,3,0
+2025-03-10,Dominican (NY),FDU,2,3,0
+2025-03-10,Missouri S&T,Thomas More,3,0,0
+2025-03-10,Morehouse,Fort Valley St.,0,3,0
+2025-03-10,UC San Diego,Princeton,3,1,0
+2025-03-11,Jessup,Simpson (CA),3,0,0
+2025-03-11,Purdue Fort Wayne,Maryville (MO),3,2,0
+2025-03-11,St. Thomas Aquinas,NJIT,3,2,0
+2025-03-12,CSUN,Princeton,3,1,0
+2025-03-12,Roosevelt,Trinity Christian,3,0,0
+2025-03-12,Thomas More,Maryville (MO),0,3,0
+2025-03-12,Tusculum,Belmont Abbey,3,1,0
+2025-03-13,Hawaii,Ball St.,3,0,0
+2025-03-13,Lindenwood,Lewis,3,1,0
+2025-03-13,Missouri S&T,Quincy,2,3,0
+2025-03-13,Ohio St.,Queens (NC),3,0,0
+2025-03-13,Penn St.,Southern California,0,3,1
+2025-03-13,Roberts Wesleyan,Thomas More,2,3,0
+2025-03-13,Vanguard,UCLA,0,3,0
+2025-03-14,Ball St.,Southern California,0,3,1
+2025-03-14,Barton,Belmont Abbey,1,3,0
+2025-03-14,Benedict,LeMoyne-Owen,3,0,0
+2025-03-14,Charleston (WV),Tusculum,3,0,0
+2025-03-14,D'Youville,Thomas More,1,3,0
+2025-03-14,Emmanuel (GA),Lees-McRae,3,0,0
+2025-03-14,Erskine,King (TN),1,3,0
+2025-03-14,George Mason,NJIT,3,1,0
+2025-03-14,Grand Canyon,CUI,3,0,0
+2025-03-14,Hawaii,Penn St.,3,0,0
+2025-03-14,Long Beach St.,CSUN,3,0,0
+2025-03-14,Menlo,UC Merced,3,0,0
+2025-03-14,Mount Olive,North Greenville,3,0,0
+2025-03-14,Purdue Fort Wayne,Loyola Chicago,0,3,0
+2025-03-14,St. Thomas Aquinas,Merrimack,0,3,0
+2025-03-14,Stanford,Pepperdine,1,3,0
+2025-03-14,UC San Diego,UC Santa Barbara,3,1,0
+2025-03-15,BYU,Harvard,3,0,0
+2025-03-15,Ball St.,Penn St.,3,2,1
+2025-03-15,Barton,North Greenville,3,0,0
+2025-03-15,Benedict,LeMoyne-Owen,3,0,0
+2025-03-15,Charleston (WV),Tusculum,2,3,0
+2025-03-15,D'Youville,Thomas More,0,3,0
+2025-03-15,Emmanuel (GA),King (TN),3,1,0
+2025-03-15,Erskine,Lees-McRae,3,0,0
+2025-03-15,George Mason,Merrimack,3,0,0
+2025-03-15,Grand Canyon,CUI,3,0,0
+2025-03-15,Hawaii,Southern California,1,3,0
+2025-03-15,Lindenwood,Quincy,3,1,0
+2025-03-15,Long Beach St.,Princeton,3,0,0
+2025-03-15,McKendree,Lewis,3,2,0
+2025-03-15,Morehouse,Edward Waters,0,3,0
+2025-03-15,Mount Olive,Belmont Abbey,3,0,0
+2025-03-15,Ohio St.,Queens (NC),3,0,0
+2025-03-15,Roberts Wesleyan,Saint Vincent,3,1,1
+2025-03-15,Sacred Heart,FDU,3,1,0
+2025-03-15,Saint Francis,Roberts Wesleyan,3,0,0
+2025-03-15,Stanford,Pepperdine,1,3,0
+2025-03-15,UCLA,Vanguard,3,0,0
+2025-03-16,Dominican (NY),St. Thomas Aquinas,0,3,0
+2025-03-16,Simpson (CA),Jessup,3,0,0
+2025-03-17,BYU,Harvard,3,1,0
+2025-03-17,D'Youville,Roberts Wesleyan,3,2,0
+2025-03-18,Barton,Mount Olive,0,3,0
+2025-03-18,Benedict,Truett-McConnell,3,0,0
+2025-03-18,Catawba,Erskine,3,1,0
+2025-03-18,Charleston (WV),Wittenberg,3,0,0
+2025-03-18,Emmanuel (GA),Reinhardt,3,1,0
+2025-03-18,Regis (MA),American Int'l,3,1,0
+2025-03-18,Roosevelt,Bethel (IN),1,3,0
+2025-03-18,Tusculum,Lincoln Memorial,0,3,0
+2025-03-19,Benedict,Morehouse,3,0,0
+2025-03-19,McKendree,Lindenwood,3,2,0
+2025-03-20,American Int'l,Fisher,3,0,0
+2025-03-20,CUI,Vanguard,2,3,0
+2025-03-20,Dominican (NY),Merrimack,0,3,0
+2025-03-20,George Mason,Daemen,3,1,0
+2025-03-20,Jessup,Pacific Union,3,0,0
+2025-03-20,Lewis,CSUN,2,3,0
+2025-03-20,Loyola Chicago,Ohio St.,3,1,0
+2025-03-20,Queens (NC),Ball St.,2,3,0
+2025-03-21,Central St. (OH),Edward Waters,2,3,0
+2025-03-21,Daemen,UC Irvine,0,3,1
+2025-03-21,Grand Canyon,BYU,1,3,0
+2025-03-21,King (TN),Barton,0,3,0
+2025-03-21,LIU,FDU,3,1,0
+2025-03-21,LeMoyne-Owen,Roosevelt,0,3,1
+2025-03-21,Lees-McRae,Mount Olive,1,3,0
+2025-03-21,Lincoln Memorial,North Greenville,3,0,0
+2025-03-21,Long Beach St.,NJIT,3,1,0
+2025-03-21,Merrimack,Sacred Heart,1,3,0
+2025-03-21,Missouri S&T,Rockhurst,3,0,0
+2025-03-21,Morehouse,Benedict,0,3,0
+2025-03-21,Pepperdine,Menlo,3,0,0
+2025-03-21,Quincy,Purdue Fort Wayne,2,3,0
+2025-03-21,Saint Francis,D'Youville,3,0,0
+2025-03-22,Belmont Abbey,Erskine,3,0,0
+2025-03-22,CUI,Vanguard,3,0,0
+2025-03-22,Central St. (OH),Edward Waters,1,3,0
+2025-03-22,Charleston (WV),Thomas More,3,0,0
+2025-03-22,FDU,LIU,3,2,0
+2025-03-22,George Mason,UC Irvine,0,3,0
+2025-03-22,Grand Canyon,BYU,3,0,0
+2025-03-22,King (TN),Mount Olive,0,3,0
+2025-03-22,LeMoyne-Owen,Rockhurst,0,3,1
+2025-03-22,Lees-McRae,Barton,0,3,0
+2025-03-22,Lewis,Ohio St.,3,2,0
+2025-03-22,Lindenwood,Purdue Fort Wayne,3,1,0
+2025-03-22,Long Beach St.,NJIT,3,0,0
+2025-03-22,Loyola Chicago,CSUN,3,2,0
+2025-03-22,Maryville (MO),Wabash,3,0,0
+2025-03-22,Merrimack,Dominican (NY),3,2,0
+2025-03-22,Missouri S&T,Roosevelt,3,1,0
+2025-03-22,North Greenville,Emmanuel (GA),3,2,0
+2025-03-22,Pepperdine,Menlo,3,0,0
+2025-03-22,Princeton,Daemen,3,1,0
+2025-03-22,Queens (NC),Ball St.,1,3,0
+2025-03-22,Quincy,McKendree,1,3,0
+2025-03-22,Rockhurst,Roosevelt,3,0,1
+2025-03-22,Sacred Heart,St. Thomas Aquinas,3,2,0
+2025-03-22,Saint Francis,D'Youville,3,0,0
+2025-03-25,Cal Lutheran,UC Santa Barbara,2,3,0
+2025-03-25,Emerson,American Int'l,2,3,0
+2025-03-25,Warner,Edward Waters,0,3,0
+2025-03-26,Benedict,Catawba,0,3,0
+2025-03-26,Tusculum,King (TN),3,0,0
+2025-03-26,Wis.-Stevens Point,Roosevelt,2,3,0
+2025-03-27,Lewis,Queens (NC),3,0,0
+2025-03-27,Loyola Chicago,Lindenwood,3,0,0
+2025-03-27,Ohio St.,McKendree,3,2,0
+2025-03-27,UCLA,Pepperdine,3,0,0
+2025-03-27,Vanguard,CUI,1,3,0
+2025-03-28,Ball St.,Quincy,2,3,0
+2025-03-28,Barton,Erskine,3,2,0
+2025-03-28,CSUN,UC Santa Barbara,2,3,0
+2025-03-28,Dominican (NY),Roberts Wesleyan,1,3,0
+2025-03-28,FDU,Saint Francis,1,3,0
+2025-03-28,Fort Valley St.,Central St. (OH),3,0,0
+2025-03-28,Harvard,George Mason,2,3,0
+2025-03-28,Hawaii,UC San Diego,3,0,0
+2025-03-28,LIU,Daemen,3,2,0
+2025-03-28,LeMoyne-Owen,Edward Waters,0,3,0
+2025-03-28,Lees-McRae,Catawba,0,3,0
+2025-03-28,Long Beach St.,UC Irvine,0,3,0
+2025-03-28,Loyola Chicago,Lindenwood,3,0,0
+2025-03-28,Menlo,Stanford,0,3,0
+2025-03-28,Merrimack,St. Thomas Aquinas,3,0,0
+2025-03-28,Mount Olive,Emmanuel (GA),3,0,0
+2025-03-28,Penn St.,Charleston (WV),3,0,0
+2025-03-28,Sacred Heart,Princeton,1,3,0
+2025-03-28,Southern California,Grand Canyon,3,1,0
+2025-03-28,Thomas More,Tusculum,2,3,0
+2025-03-29,American Int'l,St. Thomas Aquinas,0,3,0
+2025-03-29,Ball St.,McKendree,3,1,0
+2025-03-29,Barry,Life (GA),3,1,0
+2025-03-29,Barton,Emmanuel (GA),3,0,0
+2025-03-29,Belmont Abbey,Lees-McRae,3,1,0
+2025-03-29,Edward Waters,Maryville (MO),0,3,1
+2025-03-29,FDU,Saint Francis,0,3,0
+2025-03-29,Fort Valley St.,Central St. (OH),3,0,0
+2025-03-29,Harvard,George Mason,3,0,0
+2025-03-29,Hawaii,UC San Diego,3,1,0
+2025-03-29,King (TN),North Greenville,0,3,0
+2025-03-29,LIU,Daemen,3,0,0
+2025-03-29,LeMoyne-Owen,Maryville (MO),0,3,0
+2025-03-29,LeMoyne-Owen,Edward Waters,0,3,0
+2025-03-29,Lewis,Queens (NC),3,2,0
+2025-03-29,Mount Olive,Erskine,3,0,0
+2025-03-29,NJIT,D'Youville,3,0,0
+2025-03-29,Penn St.,Charleston (WV),1,3,0
+2025-03-29,Pepperdine,UCLA,1,3,0
+2025-03-29,Purdue Fort Wayne,Quincy,3,1,0
+2025-03-29,Sacred Heart,Princeton,0,3,0
+2025-03-29,Southern California,Grand Canyon,3,1,0
+2025-03-29,Stanford,Menlo,3,0,0
+2025-03-29,UC Irvine,Long Beach St.,0,3,0
+2025-03-29,UC Santa Barbara,CSUN,3,1,0
+2025-03-29,Vanguard,CUI,2,3,0
+2025-03-30,Dominican (NY),D'Youville,1,3,0
+2025-03-30,Harvard,Daemen,3,0,0
+2025-03-30,LeMoyne-Owen,Maryville (MO),0,3,0
+2025-04-01,Jessup,UC Merced,3,0,0
+2025-04-01,Rockhurst,Quincy,3,0,0
+2025-04-01,Tusculum,North Greenville,2,3,0
+2025-04-02,Belmont Abbey,Catawba,3,1,0
+2025-04-02,Jessup,Simpson (CA),3,0,0
+2025-04-02,Missouri S&T,McKendree,1,3,0
+2025-04-02,Nichols,American Int'l,3,0,0
+2025-04-03,BYU,Stanford,3,0,0
+2025-04-03,Ohio St.,Ball St.,3,1,0
+2025-04-03,Purdue Fort Wayne,Lewis,0,3,0
+2025-04-03,Queens (NC),Loyola Chicago,0,3,0
+2025-04-03,Southern California,Pepperdine,3,1,0
+2025-04-03,UC Santa Barbara,Long Beach St.,1,3,0
+2025-04-04,BYU,Stanford,3,1,0
+2025-04-04,Barton,Lincoln Memorial,0,3,0
+2025-04-04,CSUN,Hawaii,3,0,0
+2025-04-04,Catawba,Tusculum,1,3,0
+2025-04-04,Central St. (OH),Benedict,3,1,0
+2025-04-04,Charleston (WV),NJIT,1,3,0
+2025-04-04,D'Youville,LIU,0,3,0
+2025-04-04,Fort Valley St.,LeMoyne-Owen,3,0,0
+2025-04-04,Grand Canyon,UCLA,3,0,0
+2025-04-04,Harvard,Dominican (NY),3,0,0
+2025-04-04,Long Beach St.,UC Santa Barbara,3,0,0
+2025-04-04,Maryville (MO),Roosevelt,3,0,0
+2025-04-04,Menlo,CUI,3,1,0
+2025-04-04,Penn St.,Sacred Heart,3,0,0
+2025-04-04,Princeton,George Mason,3,1,0
+2025-04-04,Quincy,Lindenwood,1,3,0
+2025-04-04,UC San Diego,UC Irvine,3,1,0
+2025-04-04,Vanguard,Jessup,2,3,0
+2025-04-05,CSUN,Hawaii,0,3,0
+2025-04-05,Central St. (OH),Benedict,2,3,0
+2025-04-05,Charleston (WV),NJIT,0,3,0
+2025-04-05,D'Youville,LIU,1,3,0
+2025-04-05,Daemen,FDU,3,1,0
+2025-04-05,Dominican (NY),American Int'l,3,0,0
+2025-04-05,Emmanuel (GA),Belmont Abbey,1,3,0
+2025-04-05,Fort Valley St.,LeMoyne-Owen,3,0,0
+2025-04-05,Grand Canyon,UCLA,2,3,0
+2025-04-05,McKendree,Quincy,3,2,0
+2025-04-05,Menlo,CUI,3,0,0
+2025-04-05,Mount Olive,Lincoln Memorial,1,3,0
+2025-04-05,North Greenville,Erskine,3,0,0
+2025-04-05,Ohio St.,Lewis,3,1,0
+2025-04-05,Penn St.,Sacred Heart,3,1,0
+2025-04-05,Pepperdine,Southern California,3,1,0
+2025-04-05,Princeton,George Mason,3,0,0
+2025-04-05,Purdue Fort Wayne,Ball St.,3,1,0
+2025-04-05,Queens (NC),Loyola Chicago,0,3,0
+2025-04-05,Roberts Wesleyan,St. Thomas Aquinas,0,3,0
+2025-04-05,Rockhurst,Missouri S&T,3,2,0
+2025-04-05,UC Irvine,UC San Diego,3,0,0
+2025-04-05,Vanguard,Jessup,3,2,0
+2025-04-06,Daemen,FDU,3,1,0
+2025-04-08,Lees-McRae,Lincoln Memorial,0,3,0
+2025-04-08,Trinity Christian,Roosevelt,0,3,0
+2025-04-09,Fort Valley St.,Edward Waters,3,1,0
+2025-04-09,Maryville (MO),Missouri S&T,3,1,0
+2025-04-09,Springfield,Merrimack,1,3,0
+2025-04-10,CSUN,UC San Diego,3,2,0
+2025-04-10,Lewis,Loyola Chicago,3,0,0
+2025-04-10,Lindenwood,Queens (NC),3,1,0
+2025-04-10,Pepperdine,Jessup,3,1,0
+2025-04-10,Thomas More,Charleston (WV),0,3,0
+2025-04-10,UC Santa Barbara,UC Irvine,2,3,0
+2025-04-11,Daemen,Saint Francis,3,1,0
+2025-04-11,FDU,D'Youville,3,1,0
+2025-04-11,George Mason,Penn St.,2,3,0
+2025-04-11,Hawaii,Long Beach St.,1,3,0
+2025-04-11,LIU,Merrimack,1,3,0
+2025-04-11,Lincoln Memorial,King (TN),3,0,0
+2025-04-11,Maryville (MO),Thomas More,3,0,0
+2025-04-11,McKendree,Purdue Fort Wayne,3,0,0
+2025-04-11,Menlo,Vanguard,3,1,0
+2025-04-11,Morehouse,LeMoyne-Owen,3,0,0
+2025-04-11,Pepperdine,Jessup,3,0,0
+2025-04-11,Princeton,Harvard,3,0,0
+2025-04-11,Quincy,Ohio St.,0,3,0
+2025-04-11,Sacred Heart,NJIT,1,3,0
+2025-04-11,Southern California,Stanford,2,3,0
+2025-04-11,Tusculum,Catawba,2,3,0
+2025-04-11,UCLA,BYU,3,2,0
+2025-04-12,Belmont Abbey,North Greenville,3,1,0
+2025-04-12,Daemen,Saint Francis,0,3,0
+2025-04-12,Edward Waters,Fort Valley St.,0,3,0
+2025-04-12,Erskine,Emmanuel (GA),3,0,0
+2025-04-12,FDU,D'Youville,3,0,0
+2025-04-12,George Mason,Penn St.,2,3,0
+2025-04-12,Hawaii,Long Beach St.,3,2,0
+2025-04-12,Lees-McRae,King (TN),0,3,0
+2025-04-12,Lincoln Memorial,Catawba,3,0,0
+2025-04-12,Lindenwood,Queens (NC),3,1,0
+2025-04-12,Loyola Chicago,Ball St.,3,1,0
+2025-04-12,McKendree,Purdue Fort Wayne,3,0,0
+2025-04-12,Menlo,Vanguard,3,0,0
+2025-04-12,Morehouse,LeMoyne-Owen,3,2,0
+2025-04-12,Mount Olive,Barton,3,1,0
+2025-04-12,Princeton,Harvard,3,2,0
+2025-04-12,Quincy,Ohio St.,1,3,0
+2025-04-12,Roberts Wesleyan,American Int'l,3,0,0
+2025-04-12,Sacred Heart,NJIT,0,3,0
+2025-04-12,Southern California,Stanford,1,3,0
+2025-04-12,St. Thomas Aquinas,Dominican (NY),3,0,0
+2025-04-12,Tusculum,Thomas More,3,1,0
+2025-04-12,UC Irvine,UC Santa Barbara,3,0,0
+2025-04-12,UC San Diego,CSUN,2,3,0
+2025-04-12,UCLA,BYU,3,1,0
+2025-04-13,Benedict,Morehouse,3,1,0
+2025-04-15,Benedict,Morehouse,3,0,1
+2025-04-15,Central St. (OH),LeMoyne-Owen,3,0,1
+2025-04-15,Central St. (OH),Edward Waters,1,3,1
+2025-04-15,Fort Valley St.,Benedict,3,0,0
+2025-04-16,Barton,King (TN),3,0,0
+2025-04-16,Benedict,Central St. (OH),1,3,1
+2025-04-16,Fort Valley St.,Edward Waters,3,1,0
+2025-04-16,LeMoyne-Owen,Morehouse,2,3,1
+2025-04-16,North Greenville,Erskine,3,1,0
+2025-04-17,Stanford,Grand Canyon,2,3,0
+2025-04-17,UC Irvine,CSUN,3,0,0
+2025-04-17,UCLA,Southern California,3,2,0
+2025-04-18,BYU,Pepperdine,3,2,0
+2025-04-18,CUI,Menlo,1,3,0
+2025-04-18,Catawba,Rockhurst,1,3,1
+2025-04-18,Daemen,D'Youville,3,1,0
+2025-04-18,Dominican (NY),Roberts Wesleyan,0,3,1
+2025-04-18,FDU,Merrimack,0,3,0
+2025-04-18,George Mason,Charleston (WV),3,0,0
+2025-04-18,Lincoln Memorial,Thomas More,3,0,1
+2025-04-18,Maryville (MO),Barry,3,0,0
+2025-04-18,Missouri S&T,Tusculum,3,2,1
+2025-04-18,NJIT,Harvard,3,0,0
+2025-04-18,Penn St.,Princeton,1,3,0
+2025-04-18,Roosevelt,Thomas More,2,3,1
+2025-04-18,Saint Francis,LIU,3,1,0
+2025-04-18,St. Thomas Aquinas,American Int'l,3,0,0
+2025-04-18,Stanford,Grand Canyon,2,3,0
+2025-04-18,UC San Diego,Long Beach St.,0,3,0
+2025-04-18,UC Santa Barbara,Hawaii,1,3,0
+2025-04-19,BYU,Pepperdine,3,1,0
+2025-04-19,CSUN,UC Irvine,2,3,0
+2025-04-19,CUI,Menlo,0,3,0
+2025-04-19,D'Youville,Daemen,3,1,0
+2025-04-19,FDU,Merrimack,2,3,0
+2025-04-19,George Mason,Charleston (WV),3,1,0
+2025-04-19,Lewis,Ball St.,3,2,0
+2025-04-19,Lincoln Memorial,Rockhurst,3,0,1
+2025-04-19,Long Beach St.,UC San Diego,3,0,0
+2025-04-19,Loyola Chicago,Queens (NC),3,0,0
+2025-04-19,Maryville (MO),Lincoln Memorial,1,3,0
+2025-04-19,Maryville (MO),Missouri S&T,3,2,0
+2025-04-19,McKendree,Purdue Fort Wayne,3,0,0
+2025-04-19,NJIT,Harvard,3,1,0
+2025-04-19,Ohio St.,Lindenwood,3,1,0
+2025-04-19,Penn St.,Princeton,3,0,0
+2025-04-19,Saint Francis,LIU,3,1,0
+2025-04-19,Southern California,UCLA,3,0,0
+2025-04-19,St. Thomas Aquinas,Roberts Wesleyan,3,0,0
+2025-04-19,UC Santa Barbara,Hawaii,3,0,0
+2025-04-22,CUI,Vanguard,3,1,1
+2025-04-23,CUI,Grand Canyon,0,3,1
+2025-04-23,Charleston (WV),George Mason,0,3,1
+2025-04-23,Harvard,Penn St.,0,3,1
+2025-04-23,Loyola Chicago,Lewis,3,0,0
+2025-04-23,McKendree,Ohio St.,0,3,0
+2025-04-23,Menlo,Stanford,1,3,1
+2025-04-24,BYU,Stanford,2,3,1
+2025-04-24,CSUN,UC Irvine,2,3,1
+2025-04-24,Grand Canyon,Pepperdine,0,3,1
+2025-04-24,NJIT,Penn St.,0,3,1
+2025-04-24,Princeton,George Mason,3,1,0
+2025-04-24,UC San Diego,UC Santa Barbara,3,2,1
+2025-04-25,Barton,Belmont Abbey,0,3,1
+2025-04-25,Daemen,LIU,3,2,1
+2025-04-25,Hawaii,UC Irvine,3,1,0
+2025-04-25,Jessup,Roberts Wesleyan,3,1,1
+2025-04-25,Judson (IL),Jessup,0,3,0
+2025-04-25,Long Beach St.,UC San Diego,3,0,1
+2025-04-25,Mount Olive,North Greenville,3,0,1
+2025-04-25,Pepperdine,UCLA,3,2,1
+2025-04-25,Saint Francis,FDU,3,1,0
+2025-04-25,Southern California,Stanford,3,1,1
+2025-04-26,Belmont Abbey,Mount Olive,3,0,1
+2025-04-26,Hawaii,Long Beach St.,3,1,0
+2025-04-26,Jessup,Roberts Wesleyan,3,0,1
+2025-04-26,Jessup,Oakland City,3,0,1
+2025-04-26,Loyola Chicago,Ohio St.,3,0,0
+2025-04-26,Pepperdine,Southern California,3,1,0
+2025-04-26,Princeton,Penn St.,0,3,0
+2025-04-26,Saint Francis,Daemen,1,3,0
+2025-05-02,Daemen,Penn St.,0,3,0
+2025-05-08,Belmont Abbey,UCLA,0,3,1
+2025-05-08,Fort Valley St.,Long Beach St.,0,3,1
+2025-05-08,Hawaii,Penn St.,3,1,1
+2025-05-08,Loyola Chicago,Pepperdine,1,3,1
+2025-05-10,Hawaii,UCLA,0,3,1
+2025-05-10,Long Beach St.,Pepperdine,3,1,1
+2025-05-12,Long Beach St.,UCLA,3,0,1
