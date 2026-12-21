@@ -51,6 +51,11 @@ Add a row to `data/manual_games.csv` using the NCAA's short team names (see `dat
 Put 1 under `neutral` for a neutral site. The feed does not mark neutral sites, so the listed home team gets the
 home boost unless you add a row. Fill in the two set scores later only if the feed never gets the result.
 
+## Logos
+Pulled from the NCAA site into `data/logos` the first time a team shows up. Schools without one there get their
+initials. To add one by hand, save a PNG as `data/logos/<slug>.png` using the slug in `data/logo_names.csv`.
+Logos belong to the schools. They are only used here to show who is playing.
+
 ## Data
 2021-2025 results: ncaavolleyballr by Jeffrey R. Stevens (MIT). 2026 on: NCAA scoreboard feed.
 Font: Barlow Condensed (OFL).

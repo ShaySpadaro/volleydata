@@ -57,8 +57,9 @@ def make_picks(day, games, m, stamp, now_epoch=None):
         if not started:
             out.append(dict(date=day.isoformat(), time=g["time"], away=g["away"], home=g["home"],
                             neutral=g["neutral"], p_home=m.predict(g["home"], g["away"], g["neutral"]),
-                            made_at=stamp, home_sets=None, away_sets=None, hit=None, epoch=g["epoch"] or 9e12))
-    return sorted(out, key=lambda g: g["epoch"])
+                            made_at=stamp, home_sets=None, away_sets=None, hit=None,
+                            level=min(m.r.get(g["home"], 1000), m.r.get(g["away"], 1000))))
+    return sorted(out, key=lambda g: -g["level"])       # best matchups first, so people start swiping
 
 
 def picks_post(day, games, folder):

@@ -1,14 +1,17 @@
-"""Draws the 1080x1350 Instagram slides."""
+"""Draws the 1080x1350 Instagram slides: a few matches each, logos beside the names."""
 import math
 from datetime import date
 from PIL import Image, ImageDraw, ImageFont
+from . import logos
 from .data import ROOT
 
-W, H, M = 1080, 1350, 64
-COURT, FREE, LINE = "#C8552B", "#12453F", "#FFFFFF"   # court floor, free zone, court lines
-PAPER, INK, MUTE, RULE = "#F6F4EF", "#14211F", "#5E6B68", "#D5D3CB"
+W, H, M = 1080, 1350, 72
+PER_SLIDE, MAX_SLIDES = 3, 20                       # Instagram allows 20 slides in a post
+BG, INK, MUTE, LINE = "#FFFFFF", "#111827", "#6B7280", "#E5E7EB"
+GOOD, BAD = "#0F766E", "#C2410C"
+TOP, BOTTOM, LOGO = 196, 1236, 102
 NAMES = {"CUI": "Concordia Irvine", "FDU": "Fairleigh Dickinson", "UMES": "Md. Eastern Shore",
-         "Southern California": "USC", "American Int'l": "American Int'l"}
+         "Southern California": "USC"}
 
 
 def name(t):
@@ -16,11 +19,11 @@ def name(t):
 
 
 def font(size, w="Bold"):
-    return ImageFont.truetype(str(ROOT / "fonts" / f"BarlowCondensed-{w}.ttf"), size)
+    return ImageFont.truetype(str(ROOT / "fonts" / f"BarlowCondensed-{w}.ttf"), int(size))
 
 
 def fit(d, text, size, width, w="Bold"):
-    while size > 20 and d.textlength(text, font=font(size, w)) > width:
+    while size > 24 and d.textlength(text, font=font(size, w)) > width:
         size -= 2
     return font(size, w)
 
@@ -34,68 +37,85 @@ def pct(p):
     return f"{round(p * 100)}%"
 
 
-def _frame(cfg, title, day, page, pages):
-    im = Image.new("RGB", (W, H), PAPER)
-    d = ImageDraw.Draw(im)
-    d.rectangle((0, 0, W, 132), fill=FREE)
-    d.text((M, 66), title, font=font(62, "ExtraBold"), fill=LINE, anchor="lm")
-    d.text((W - M, 66), nice_date(day), font=font(44, "SemiBold"), fill=LINE, anchor="rm")
-    d.text((M, H - 40), cfg["handle"], font=font(36, "SemiBold"), fill=MUTE, anchor="lm")
-    d.text((W - M, H - 40), f"{page} of {pages}", font=font(36, "SemiBold"), fill=MUTE, anchor="rm")
-    return im, d
+def _logo(im, team, known, x, cy, box):
+    """Logo centered in a square, or a plain badge with initials if there is none."""
+    p = logos.path(team, known)
+    if p:
+        g = Image.open(p).convert("RGBA")
+        k = min(box / g.width, box / g.height)
+        g = g.resize((max(1, round(g.width * k)), max(1, round(g.height * k))), Image.LANCZOS)
+        im.paste(g, (round(x + (box - g.width) / 2), round(cy - g.height / 2)), g)
+        return
+    s = 4
+    b = Image.new("L", (box * s, box * s), 0)
+    ImageDraw.Draw(b).ellipse((6 * s, 6 * s, (box - 6) * s, (box - 6) * s), fill=255)
+    im.paste(Image.new("RGB", (box, box), LINE), (round(x), round(cy - box / 2)), b.resize((box, box), Image.LANCZOS))
+    words = [w for w in name(team).split("(")[0].split() if w[0].isalpha()] or [team]
+    text = "".join(w[0] for w in words[:2]).upper() if len(words) > 1 else words[0][:2].upper()
+    ImageDraw.Draw(im).text((x + box / 2, cy), text, font=font(box * .42), fill=MUTE, anchor="mm")
 
 
-def _row(d, g, y, h, result):
-    """Away on the left, home on the right, and a bar split at the win chance."""
-    ph, pa = g["p_home"], 1 - g["p_home"]
-    pick_home = ph >= 0.5
-    cx, half = W / 2, W / 2 - M - 14
-    s = min(1, h / 158)
-    mid = " at " if not g["neutral"] else " vs "
-    top = y + 14 * s
+def _arrow(d, x, y):
+    d.line((x - 44, y, x, y), fill=INK, width=5)
+    d.line((x - 18, y - 16, x, y, x - 18, y + 16), fill=INK, width=5, joint="curve")
+
+
+def _match(im, d, g, known, y, h, result):
+    home_fav = g["p_home"] >= 0.5
+    mid = y + h / 2
+    rows = ((g["away"], 1 - g["p_home"], not home_fav, g.get("away_sets")),
+            (g["home"], g["p_home"], home_fav, g.get("home_sets")))
+    ly = mid - 126                                  # small line above the two teams
     if result:
-        hit = g["hit"]
-        d.text((M, top), "Picked it" if hit else "Missed", font=font(int(32 * s)),
-               fill=FREE if hit else COURT)
-        d.text((W - M, top), "Final", font=font(int(32 * s), "Medium"), fill=MUTE, anchor="ra")
+        d.text((M, ly), "Picked it" if g["hit"] else "Missed", font=font(36), fill=GOOD if g["hit"] else BAD, anchor="lm")
     else:
-        d.text((M, top), g["time"] or "Time TBA", font=font(int(32 * s), "Medium"), fill=MUTE)
-    d.text((cx, top), "neutral site" if g["neutral"] else "", font=font(int(32 * s), "Medium"), fill=MUTE, anchor="ma")
-    ny = top + 66 * s
-    for team, p, picked, left, sets in ((g["away"], pa, not pick_home, True, g.get("away_sets")),
-                                        (g["home"], ph, pick_home, False, g.get("home_sets"))):
-        label = name(team)
-        strong = (sets == 3) if result else picked
-        f = fit(d, label, int(54 * s), half - (56 if result else 0), "Bold" if strong else "Medium")
-        x = M if left else W - M
-        d.text((x, ny), label, font=f, fill=INK if strong else MUTE, anchor="lm" if left else "rm")
+        d.text((M, ly), g["time"] or "Time TBA", font=font(36, "Medium"), fill=MUTE, anchor="lm")
+    where = "Neutral site" if g["neutral"] else f"at {name(g['home'])}"
+    d.text((W - M, ly), where, font=font(36, "Medium"), fill=MUTE, anchor="rm")
+    for i, (team, p, fav, sets) in enumerate(rows):
+        cy = mid - 32 + i * 126
+        strong = sets == 3 if result else fav
+        color, weight = (INK, "Bold") if strong else (MUTE, "Medium")
+        _logo(im, team, known, M, cy, LOGO)
+        nx = M + LOGO + 32
         if result:
-            d.text((cx - 40 if left else cx + 40, ny), str(sets), font=font(int(60 * s), "ExtraBold"),
-                   fill=INK if strong else MUTE, anchor="mm")
-    d.text((cx, ny), "-" if result else mid.strip(), font=font(int(36 * s), "Medium"), fill=MUTE, anchor="mm")
-    by, bh = ny + 38 * s, 36 * s
-    split = M + (W - 2 * M) * pa
-    pc = FREE if not result or g["hit"] else COURT
-    d.rectangle((M, by, W - M, by + bh), fill=RULE)
-    d.rectangle((split, by, W - M, by + bh) if pick_home else (M, by, split, by + bh), fill=pc)
-    f = font(int(34 * s))
-    for p, x, a, on in ((pa, M + 12, "lm", not pick_home), (ph, W - M - 12, "rm", pick_home)):
-        if on or p >= 0.07:
-            d.text((x, by + bh / 2), pct(p), font=f, fill=LINE if on else INK, anchor=a)
-        else:                                       # too thin to hold the number, so put it beside the split
-            d.text((split + (12 if a == "lm" else -12), by + bh / 2), pct(p), font=f, fill=LINE, anchor=a)
+            d.text((W - M, cy), str(sets), font=font(96, "ExtraBold"), fill=color, anchor="rm")
+            d.text((W - M - 84, cy), pct(p), font=font(48, "Medium"), fill=MUTE, anchor="rm")
+            room = W - M - 84 - 110 - nx
+        else:
+            d.text((W - M, cy), pct(p), font=font(104, "ExtraBold" if fav else "Medium"), fill=color, anchor="rm")
+            room = W - M - 220 - nx
+        d.text((nx, cy), name(team), font=fit(d, name(team), 72, room, weight), fill=color, anchor="lm")
 
 
 def pages(cfg, title, day, games, result=False):
-    per = max(7, math.ceil(len(games) / 9))          # 9 slides at most
+    known = logos.slugs()
+    per = PER_SLIDE
+    if len(games) > per * MAX_SLIDES:
+        print(f"{len(games)} matches today, only the top {per * MAX_SLIDES} fit in one post")
+        games = games[:per * MAX_SLIDES]
     n = math.ceil(len(games) / per)
     out = []
     for i in range(n):
-        im, d = _frame(cfg, title, day, i + 1, n)
+        im = Image.new("RGB", (W, H), BG)
+        d = ImageDraw.Draw(im)
+        d.text((M, 104), title, font=font(84, "ExtraBold"), fill=INK, anchor="lm")
+        d.text((W - M, 108), nice_date(day), font=font(44, "Medium"), fill=MUTE, anchor="rm")
+        h = (BOTTOM - TOP) / 3
         chunk = games[i * per:(i + 1) * per]
-        h = (H - 132 - 84 - 12) / per
+        for j in range(len(chunk) + 1):
+            if j < 3 or len(chunk) == 3:
+                d.line((M, TOP + j * h, W - M, TOP + j * h), fill=LINE, width=3)
         for j, g in enumerate(chunk):
-            _row(d, g, 138 + j * h, h, result)
+            _match(im, d, g, known, TOP + j * h, h, result)
+        fy = (BOTTOM + H) / 2
+        d.text((M, fy), cfg["handle"], font=font(40, "SemiBold"), fill=MUTE, anchor="lm")
+        left = len(games) - (i + 1) * per
+        if left > 0:
+            d.text((W - M - 66, fy), f"Swipe for {left} more", font=font(44), fill=INK, anchor="rm")
+            _arrow(d, W - M, fy)
+        elif n > 1:
+            d.text((W - M, fy), f"{i + 1} of {n}", font=font(40, "SemiBold"), fill=MUTE, anchor="rm")
         out.append(im)
     return out
 
@@ -107,6 +127,6 @@ def save(images, folder, prefix):
     paths = []
     for i, im in enumerate(images):
         p = folder / f"{prefix}_{i + 1:02d}.jpg"
-        im.save(p, quality=93, subsampling=0)
+        im.save(p, quality=94, subsampling=0)
         paths.append(p)
     return paths

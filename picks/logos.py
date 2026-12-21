@@ -1,7 +1,7 @@
 """Team logos from the NCAA site, saved as PNGs in data/logos."""
 import io, time, urllib.request
 from datetime import date, timedelta
-from PIL import Image
+from PIL import Image, ImageChops, ImageStat
 from . import data
 from .data import D, read_csv, write_csv
 
@@ -19,6 +19,15 @@ def path(team, known):
     return p if known.get(team) and p.exists() else None
 
 
+def _is_blank(im):
+    """The NCAA serves a gray pennant when it has no logo for a school."""
+    blank = Image.open(D / "logo_blank.png").convert("RGBA")
+    if im.size != blank.size:
+        return False
+    diff = ImageStat.Stat(ImageChops.difference(im, blank)).mean
+    return max(diff) < 4
+
+
 def _download(slug):
     import cairosvg
     for src in SOURCES:
@@ -31,7 +40,7 @@ def _download(slug):
             if box:
                 im = im.crop(box)
                 im.thumbnail((400, 400), Image.LANCZOS)
-                return im
+                return None if _is_blank(im) else im
         except Exception:
             continue
     return None
