@@ -14,15 +14,15 @@ An Elo rating for each team. A 3-0 win moves it more than a 3-2 win, home teams 
 shrink toward average between seasons. Then rosters adjust it: how much of last year's production came back,
 and what transfers did at their old school. Settings were tuned on 2022-2024 and tested on 2025:
 
-| 2025 matches | Right |
-|---|---|
-| With rosters | 78.4% (721 of 920) |
-| Without rosters | 77.7% (715 of 920) |
-| Picking the better record | 71.6% |
-| Always picking the home team | 59% |
+| Season (not used for tuning) | With rosters | Without rosters |
+|---|---|---|
+| 2026 | 79.5% (797 of 1,002) | 79.6% (798 of 1,002) |
+| 2025 | 78.4% (721 of 920) | 77.7% (715 of 920) |
+| 2024 (tuned on 2022-23 only) | 80.0% (672 of 840) | 78.2% (657 of 840) |
 
-The roster test used everyone who played that season as the roster, so real use will be a little worse.
-Run `python run.py backtest 2025` to repeat it.
+For 2025, picking the better record got 71.6% and always picking the home team got 59%.
+The roster tests used everyone who played that season as the roster, so real use will be a little worse.
+Run `python run.py backtest 2026` to repeat one.
 
 It does not know about injuries or freshmen. Adjusting for regulars who missed the last match was tested and made
 picks worse, so it is left out.

@@ -1,5 +1,5 @@
 """Who is on each team: nightly box scores plus this season's roster pages."""
-import html, json, re, time, unicodedata, urllib.parse, urllib.request
+import html, json, re, time, unicodedata, urllib.error, urllib.parse, urllib.request
 from collections import defaultdict
 from datetime import date, timedelta
 from . import data
@@ -98,22 +98,35 @@ def shares():
     return dict(out), names
 
 
-def on_page(tokens_by_last, player):
-    """True if the page has this name, allowing Matt for Matthew."""
-    w = words(player)
-    if len(w) < 2:
-        return False
-    return any(first and first[0] == w[0][0] and (first == w[0] or first[:3] == w[0][:3])
-               for first in tokens_by_last.get(w[-1], ()))
+SUFFIX = {"jr", "sr", "ii", "iii", "iv", "v"}
+NOT_PLAYERS = {"coaches", "staff", "season", "player", "print", "support", "coach"}
 
 
-def page_names(raw):
-    raw = re.sub(r"(?is)<style.*?</style>", " ", raw)
-    text = words(html.unescape(re.sub(r"<[^>]+>", " ", raw)))
-    idx = defaultdict(set)
-    for a, b in zip(text, text[1:]):
-        idx[b].add(a)
-    return idx
+def name_parts(tokens):
+    t = [w for w in tokens if w not in SUFFIX]
+    return (t[0], t[-1]) if len(t) >= 2 else None
+
+
+def same_person(a, b):
+    """Same last name and the same or a shortened first name (Matt and Matthew)."""
+    return bool(a and b and a[1] == b[1] and (a[0] == b[0] or a[0][:3] == b[0][:3]))
+
+
+def page_players(raw):
+    """Names from the page's player links. Staff have a different kind of link."""
+    out = set()
+    for slug in re.findall(r"/roster/(?:player/)?([a-z][a-z0-9.'%-]+)(?:/\d+)?/?[\"'?\\]", raw, re.I):
+        if slug.lower() not in NOT_PLAYERS:
+            n = name_parts(re.findall("[a-z]+", unicodedata.normalize(
+                "NFKD", urllib.parse.unquote(slug)).encode("ascii", "ignore").decode().lower().replace("'", "")))
+            if n:
+                out.add(n)
+    return out
+
+
+def slug_parts(player):
+    """A display name cut up the way roster links are (hyphens split words)."""
+    return name_parts(words(str(player).replace("-", " ")))
 
 
 def right_season(raw, year):
@@ -121,6 +134,17 @@ def right_season(raw, year):
     t = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", raw))).replace("\u2019", "'")
     return bool(re.search(rf"{y} men'?s volleyball|men'?s volleyball {y}\b", t, re.I)
                 or re.search(rf"\b{y}\b[^.]{{0,40}}roster", t, re.I))
+
+
+def _page(url):
+    for u in (url, url.replace("/mens-volleyball/", "/mvball/")):
+        try:
+            req = urllib.request.Request(u, headers={"User-Agent": "Mozilla/5.0 (volleydata bot)"})
+            with urllib.request.urlopen(req, timeout=25) as f:
+                return f.read().decode("utf-8", "ignore")
+        except urllib.error.HTTPError as e:
+            if e.code != 404 or u != url:
+                raise
 
 
 def update_rosters(season, today):
@@ -138,17 +162,21 @@ def update_rosters(season, today):
         if checked.get(t, "") > old:
             continue
         try:
-            req = urllib.request.Request(r["url"], headers={"User-Agent": "Mozilla/5.0 (volleydata bot)"})
-            with urllib.request.urlopen(req, timeout=25) as f:
-                raw = f.read().decode("utf-8", "ignore")
+            raw = _page(r["url"])
             if not right_season(raw, season):
                 raise ValueError(f"page is not showing {season}")
-            idx = page_names(raw)
-            found = sorted({k for k in known if on_page(idx, names[k])})
+            listed = page_players(raw)
+            if not 8 <= len(listed) <= 45:
+                raise ValueError(f"found {len(listed)} player links, expected 8 to 45")
+            found = sorted({k for k in known if any(same_person(slug_parts(names[k]), n) for n in listed)
+                            and (k in last.get(t, {}) or slug_parts(names[k]) in listed)})
             if not any(k in last.get(t, {}) for k in found):
                 raise ValueError("no returning players found, page may not be readable")
             rows = [x for x in rows if not (int(x["season"]) == season and x["team"] == t)]
             rows += [dict(season=season, team=t, player=names[k], checked=today.isoformat()) for k in found]
+            back = sum(last[t].get(k, 0) for k in found)
+            new = [names[k] for k in found if k not in last[t]]
+            print(f"  {t}: {len(listed)} listed, {back:.0%} of last year back" + (f", in: {', '.join(new)}" if new else ""))
             ok.append(t)
         except (OSError, ValueError) as e:
             bad.append(f"{t} ({e})")
