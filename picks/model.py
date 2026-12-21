@@ -1,13 +1,14 @@
 """Team ratings (Elo, adjusted for set score and rosters) turned into win percentages.
 
-Settings were tuned on the 2022-2024 seasons, then tested on 2025.
+Settings are trained on the 2022-2026 seasons. Trained on 2022-2025 only, the same
+method got 802 of 1,002 right on 2026.
 """
 import math
 from collections import defaultdict
 
-P = dict(k=71.118, early=1.125, new_team=2.05, home=62.884, carry=0.709,
-         start=1000.0, mean=1500.0, win31=0.742, win32=0.556, scale=0.008,
-         returning=521.46, returning_strength=0.847, transfers=418.5,
+P = dict(k=65.5752, early=1.5089, new_team=2.1581, home=55.8523, carry=0.8242,
+         start=1000.0, mean=1500.0, win31=0.7324, win32=0.5753, scale=0.0085,
+         returning=331.8429, returning_strength=0.253, transfers=603.554,
          typical_return=0.62, late=0.5)
 
 

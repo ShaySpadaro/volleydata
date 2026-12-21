@@ -50,7 +50,6 @@ def grade(picks, results):
 
 
 def make_picks(day, games, m, stamp, now_epoch=None):
-    m.start_season(day.year)
     out = []
     for g in games:
         started = not g["pre"] or (now_epoch and g["epoch"] and g["epoch"] <= now_epoch)
@@ -75,6 +74,13 @@ def results_post(day, games, folder):
         f"Results for {cards.nice_date(day)}: {w}-{l}.\n\n{CFG['hashtags']}", encoding="utf-8")
 
 
+def save_rankings(m):
+    """data/rankings.csv: how good the bot thinks every team is right now."""
+    teams = sorted((t for t in m.r if t in m.known), key=lambda t: -m.r[t])
+    write_csv(D / "rankings.csv", [dict(rank=i, team=cards.name(t), rating=round(m.r[t]), matches_this_season=m.played.get(t, 0))
+                                   for i, t in enumerate(teams, 1)], ["rank", "team", "rating", "matches_this_season"])
+
+
 def make():
     now = data.now_et()
     today, yday = now.date(), now.date() - timedelta(days=1)
@@ -97,14 +103,16 @@ def make():
     if y and not (ROOT / "posts" / yday.isoformat() / "results_caption.txt").exists():
         results_post(yday.isoformat(), y, ROOT / "posts" / yday.isoformat())
         print(f"results for {yday}: {record(y)}")
+    shares, _ = players.shares()
+    lineups = {}
+    for r in read_csv(D / "boxes.csv"):
+        lineups.setdefault(r["gid"], {}).setdefault(r["team"], set()).add(players.key(r["player"]))
+    m = model.build(results, today.isoformat(), shares, players.rosters(), lineups)
+    m.start_season(today.year + (today.month >= 11))
+    save_rankings(m)
     if any(p["date"] == today.isoformat() for p in picks):
         print("today's picks are already locked")
     else:
-        shares, _ = players.shares()
-        lineups = {}
-        for r in read_csv(D / "boxes.csv"):
-            lineups.setdefault(r["gid"], {}).setdefault(r["team"], set()).add(players.key(r["player"]))
-        m = model.build(results, today.isoformat(), shares, players.rosters(), lineups)
         new = make_picks(today, data.games_on(today), m, now.isoformat(timespec="minutes"), now.timestamp())
         if new:
             picks_post(today.isoformat(), new, ROOT / "posts" / today.isoformat())

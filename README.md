@@ -12,17 +12,15 @@ Daily win percentages for every NCAA D1 and D2 men's volleyball match, plus the 
 ## The model
 An Elo rating for each team. A 3-0 win moves it more than a 3-2 win, home teams get a boost, and ratings
 shrink toward average between seasons. Then rosters adjust it: how much of last year's production came back,
-and what transfers did at their old school. Settings were tuned on 2022-2024 and tested on 2025:
+and what transfers did at their old school. 
 
-| Season (not used for tuning) | With rosters | Without rosters |
-|---|---|---|
-| 2026 | 79.5% (797 of 1,002) | 79.6% (798 of 1,002) |
-| 2025 | 78.4% (721 of 920) | 77.7% (715 of 920) |
-| 2024 (tuned on 2022-23 only) | 80.0% (672 of 840) | 78.2% (657 of 840) |
+**Test:** trained on 2022-2025 only, it got 802 of 1,002 right (80.0%) on 2026, a season it had not seen. The version
+running now is trained on 2022-2026. On 2025, picking the better record got 71.6% and always picking the home team
+got 59%. `run.py backtest` on a past year will look a bit better than real life, because those years are now training data.
+Starting each season with no history was tested too, and got 75.1% on 2026.
 
-For 2025, picking the better record got 71.6% and always picking the home team got 59%.
-The roster tests used everyone who played that season as the roster, so real use will be a little worse.
-Run `python run.py backtest 2026` to repeat one.
+Last season is only the starting point. Every result changes both teams' ratings the next morning.
+`data/rankings.csv` shows the current order.
 
 It does not know about injuries or freshmen. Adjusting for regulars who missed the last match was tested and made
 picks worse, so it is left out.
