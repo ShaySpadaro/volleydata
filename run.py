@@ -240,6 +240,9 @@ if __name__ == "__main__":
     cmd = sys.argv[1] if len(sys.argv) > 1 else "make"
     if cmd == "backtest":
         backtest(sys.argv[2] if len(sys.argv) > 2 else "2025")
+    elif cmd == "backfill":
+        players.school_records(2026, [r["team"] for r in read_csv(D / "teams_2027.csv")])
+        players.backfill_team_stats(data.read_csv(D / "results.csv"))
     elif cmd == "instagram":
         instagram_check()
     elif cmd == "preview":

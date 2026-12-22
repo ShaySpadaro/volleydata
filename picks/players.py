@@ -28,8 +28,8 @@ def _num(v):
         return 0.0
 
 
-def _box(gid):
-    """[(team, player, value, stats)] for everyone who played."""
+def _raw(gid):
+    """The full box score of one match."""
     q = urllib.parse.urlencode({
         "extensions": json.dumps({"persistedQuery": {"version": 1, "sha256Hash": BOX_HASH}}),
         "variables": json.dumps({"contestId": gid, "staticTestEnv": None})})
@@ -39,21 +39,66 @@ def _box(gid):
         try:
             js = data._get(url)
             b = js["data"]["boxscore"] if inner else js
-            names = {str(t["teamId"]): t["nameShort"] for t in b["teams"]}
-            out = []
-            for t in b["teamBoxscore"]:
-                for p in t.get("playerStats") or []:
-                    if p.get("participated") is False:
-                        continue
-                    v = _num(p.get("points")) + .2 * _num(p.get("assists")) + .3 * _num(p.get("digs"))
-                    out.append((names[str(t["teamId"])], f"{p.get('firstName') or ''} {p.get('lastName') or ''}".strip(), round(v, 2),
-                                {name: _num(p.get(field)) for name, field in STATS}))
-            if out:
-                return out
+            if any(t.get("playerStats") for t in b["teamBoxscore"]) and b["teams"]:
+                return b
             err = ValueError("empty box score")
         except (OSError, ValueError, KeyError, TypeError) as e:
             err = e
     raise RuntimeError(str(err))
+
+
+def _players(b):
+    """[(team, player, value, stats)] for everyone who played."""
+    names = {str(t["teamId"]): t["nameShort"] for t in b["teams"]}
+    out = []
+    for t in b["teamBoxscore"]:
+        for p in t.get("playerStats") or []:
+            if p.get("participated") is False:
+                continue
+            v = _num(p.get("points")) + .2 * _num(p.get("assists")) + .3 * _num(p.get("digs"))
+            out.append((names.get(str(t["teamId"]), ""), f"{p.get('firstName') or ''} {p.get('lastName') or ''}".strip(),
+                        round(v, 2), {name: _num(p.get(field)) for name, field in STATS}))
+    return out
+
+
+def _box(gid):
+    return _players(_raw(gid))
+
+
+TEAM_STATS = (("kills", "kills"), ("errors", "attackErrors"), ("attacks", "attackAttempts"), ("assists", "assists"),
+              ("aces", "serviceAces"), ("serve_errors", "serviceErrors"), ("digs", "digs"), ("solos", "blockSolos"),
+              ("block_assists", "blockAssists"), ("rec_errors", "receptionErrors"), ("receptions", "receptionAttempts"))
+TEAM_COLS = ["date", "gid", "team", "sets"] + [n for n, _ in TEAM_STATS]
+
+
+def team_totals(b, day, gid):
+    """One row of team totals per side, or nothing if either side's stats are missing."""
+    names = {str(t["teamId"]): t["nameShort"] for t in b["teams"]}
+    out = []
+    for t in b["teamBoxscore"]:
+        s = t.get("teamStats") or {}
+        if _num(s.get("attackAttempts")) > 0:
+            out.append(dict(date=day, gid=gid, team=names.get(str(t["teamId"]), ""), sets=int(_num(s.get("gamesPlayed"))),
+                            **{n: int(_num(s.get(f))) for n, f in TEAM_STATS}))
+    return out if len(out) == 2 else []
+
+
+def backfill_team_stats(results):
+    """One time: team totals for matches loaded before these were saved."""
+    path = D / "team_box.csv"
+    rows = read_csv(path)
+    have, got = {r["gid"] for r in rows}, 0
+    for r in results:
+        if r.get("gid") and r["gid"] not in have:
+            try:
+                new = team_totals(_raw(r["gid"]), r["date"], r["gid"])
+                rows += new
+                got += bool(new)
+            except RuntimeError:
+                pass
+            time.sleep(0.25)
+    write_csv(path, rows, TEAM_COLS)
+    print(f"team totals: {got} matches added, {len(rows) // 2} in all")
 
 
 def leaders(box):
@@ -72,14 +117,16 @@ def leaders(box):
 def update_boxes(results, today):
     """Load box scores not loaded yet. Old matches with no box score are given up on."""
     path, log = D / "boxes.csv", D / "boxes_done.json"
-    rows, lead = read_csv(path), read_csv(D / "leaders.csv")
+    rows, lead, totals = read_csv(path), read_csv(D / "leaders.csv"), read_csv(D / "team_box.csv")
     done = set(json.loads(log.read_text())) if log.exists() else set()
     todo = [r for r in results if r.get("gid") and r["gid"] not in done]
     fresh = (today - timedelta(days=5)).isoformat()
     got, row_of_fails = 0, []
     for r in todo:
         try:
-            box = _box(r["gid"])
+            raw = _raw(r["gid"])
+            box = _players(raw)
+            totals += team_totals(raw, r["date"], r["gid"])
             rows += [dict(date=r["date"], gid=r["gid"], team=t, player=p, value=v) for t, p, v, _ in box]
             lead += [dict(date=r["date"], gid=r["gid"], **x) for x in leaders(box)]
             done.add(r["gid"])
@@ -95,6 +142,7 @@ def update_boxes(results, today):
         time.sleep(0.35)
     write_csv(path, rows, BOX_COLS)
     write_csv(D / "leaders.csv", lead, LEADER_COLS)
+    write_csv(D / "team_box.csv", totals, TEAM_COLS)
     log.write_text(json.dumps(sorted(done)))
     print(f"box scores: {got} new, {len(todo) - got} not available")
 
@@ -210,3 +258,21 @@ def rosters():
     for r in read_csv(D / "rosters.csv"):
         out[int(r["season"]), r["team"]].add(key(r["player"]))
     return dict(out)
+
+
+def school_records(year, teams):
+    """Win-loss records as each school's own schedule page shows them."""
+    pages, out = {r["team"]: r["url"] for r in read_csv(D / "roster_pages.csv")}, {}
+    for t in teams:
+        if t not in pages:
+            continue
+        try:
+            raw = _page(pages[t].replace("/roster", f"/schedule/{year}"))
+            text = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", re.sub(r"(?is)<(script|style).*?</\\1>", " ", raw))))
+            m = re.search(r"Overall\W{0,12}(?:Record\W{0,6})?(\d{1,2})\s*[-\u2013]\s*(\d{1,2})", text)
+            out[t] = f"{m[1]}-{m[2]}" if m else "not found"
+        except (OSError, ValueError) as e:
+            out[t] = f"error {e}"
+        time.sleep(0.4)
+    (D / f"school_records_{year}.json").write_text(json.dumps(out, indent=1))
+    print("school records:", out)
