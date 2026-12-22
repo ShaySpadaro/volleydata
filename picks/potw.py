@@ -19,7 +19,7 @@ def match_score(r, strength, won):
     """One match: attacking, serving, blocking, setting and defense, worth more against better teams and in a win."""
     base = (r["kills"] - r["errors"] + r["aces"] - .5 * r["serve_errors"] + r["solos"] + .5 * r["block_assists"]
             + .25 * r["assists"] + .5 * r["digs"])
-    return base * strength * (1.1 if won else 1)
+    return base * strength * (1.25 if won else 1)
 
 
 def pick(day, rows, results, m, listed):
@@ -44,7 +44,10 @@ def pick(day, rows, results, m, listed):
         tot = {k: sum(x[k] for x in ms) for k in players.PLAYER_NUMS}
         out.append(dict(team=team, player=ms[0]["player"], pos=next((x["pos"] for x in ms if x["pos"]), ""), matches=ms, **tot,
                         score=sum(sorted((x["score"] for x in ms), reverse=True)[:2])))
-    return sorted(out, key=lambda p: -p["score"])
+    # the winner needs at least one win; players without one can still make the "big week" list
+    out.sort(key=lambda p: -p["score"])
+    first = next((p for p in out if any(x["us"] > x["them"] for x in p["matches"])), None)
+    return [first] + [p for p in out if p is not first] if first else []
 
 
 def _hit(p):
