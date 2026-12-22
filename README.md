@@ -76,3 +76,23 @@ Font: Barlow Condensed (OFL).
 ## Player of the week headshots
 
 Each Monday the bot saves headshots for the ten candidates and the week's top 50 players in `data/headshots`, from this season's roster on each school's site. The slide centers the winner's photo with the team logo tilted over its corner. If a school has no photo up, the slide uses the big logo instead. Roster addresses are in `data/roster_pages.csv` and `data/roster_pages_more.csv` (photos only). To use your own photo, save it as `data/headshots/2027/team_player.jpg`, for example `mountolive_korygrant.jpg`.
+
+## Players to watch
+
+Every Thursday from `watch_first` in `config.json` until early May, the bot saves `watch_01.jpg` in that day's posts folder:
+five hitters for Friday to Sunday, never two from the same match. They are ranked by kills a match, adjusted for how
+close the match should be and how well the other team blocks. `watch_candidates.csv` has those five and five more, and
+its `flag` column marks anyone who missed or sat out part of the last match. In 2026 those players missed the
+next weekend 14% to 18% of the time, against 5% for the others. Setters and liberos are not ranked.
+
+To change the names, their order or a reason (no internet needed):
+
+    python run.py watch 2027-01-21 "First Player" "Second Player/Team" "Third Player=Your own reason."
+
+Week 1 is the Monday to Sunday of the season's first match.
+
+## Positions
+
+The NCAA's box scores get some positions wrong, so player of the week and players to watch use each school's roster page.
+They are saved in `data/positions.csv`, where a row can be fixed by hand (it is looked up again after four weeks).
+If a page can't be read, the NCAA's position is used and the run log says so.

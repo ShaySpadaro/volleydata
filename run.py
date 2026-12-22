@@ -1,6 +1,7 @@
 """python run.py make             results for yesterday, picks for today
    python run.py publish          post whatever is made but not posted yet
    python run.py sheet DATE       spreadsheet post for a past day, saved in the preview folder
+   python run.py watch DATE "Name" "Name=reason"   players to watch again, with other names or reasons
    python run.py check            is the NCAA schedule loaded for the next week (or opening week)
    python run.py instagram        checks the Instagram key without posting
    python run.py preview DATE     sample posts for a past day (YYYY-MM-DD), saved in the preview folder
@@ -8,7 +9,7 @@
 """
 import json, os, sys
 from datetime import date, timedelta
-from picks import cards, colors, data, instagram, logos, model, players, potw, sheet, teamstats
+from picks import cards, colors, data, instagram, logos, model, players, potw, sheet, teamstats, watch
 from picks.data import D, ROOT, read_csv, write_csv
 
 CFG = json.loads((ROOT / "config.json").read_text())
@@ -174,6 +175,13 @@ def make():
             print(f"player of the week: {len(potw.candidates(today, m, results, folder))} candidates")
         except Exception as e:
             print(f"player of the week problem, carrying on: {e!r}")
+    if watch.due(today, CFG):                           # made again by the backup run if late stats came in
+        try:
+            ahead = [g for d in watch.weekend(today) for g in data.games_on(d)]
+            got_players = watch.make(today, ahead, m, results, folder, CFG["hashtags"])
+            print(f"players to watch: {', '.join(p['player'] for p in got_players) or 'not enough regulars with a match'}")
+        except Exception as e:
+            print(f"players to watch problem, carrying on: {e!r}")
     if any(p["date"] == today.isoformat() for p in picks):
         print("today's picks are already locked")
     else:
@@ -272,6 +280,12 @@ def potw_final(day, names):
         print(q["player"], q["team"])
 
 
+def watch_final(day, names):
+    """run.py watch 2027-01-21 "Name" "Name/Team" "Name=your reason". Needs no internet."""
+    for p in watch.final(ROOT / "posts" / day, CFG["hashtags"], names):
+        print(p["player"], "|", p["why"], "|", p["flag"])
+
+
 def sheet_preview(day):
     """The spreadsheet post for a past day, compared with two weeks before. Saved in the preview folder."""
     d, res = date.fromisoformat(day), data.all_results()
@@ -333,6 +347,8 @@ if __name__ == "__main__":
         sheet_preview(sys.argv[2])
     elif cmd == "potw":
         potw_final(sys.argv[2], sys.argv[3:])
+    elif cmd == "watch":
+        watch_final(sys.argv[2], sys.argv[3:])
     elif cmd == "backfill":
         players.school_records(2026, [r["team"] for r in read_csv(D / "teams_2027.csv")])
         players.backfill_team_stats(data.read_csv(D / "results.csv"))
