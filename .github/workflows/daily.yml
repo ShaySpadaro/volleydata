@@ -40,6 +40,12 @@ jobs:
       - name: Is the schedule loaded?
         continue-on-error: true
         run: python run.py check
+      - name: Check the Instagram key
+        continue-on-error: true
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+        run: python run.py instagram
       - name: Post to Instagram
         env:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}

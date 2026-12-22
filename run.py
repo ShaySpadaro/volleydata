@@ -1,6 +1,7 @@
 """python run.py make             results for yesterday, picks for today
    python run.py publish          post whatever is made but not posted yet
    python run.py check            is the NCAA schedule loaded for the next week (or opening week)
+   python run.py instagram        checks the Instagram key without posting
    python run.py preview DATE     sample posts for a past day (YYYY-MM-DD), saved in the preview folder
    python run.py backtest [YEAR]  how good the model was on a past season
 """
@@ -133,20 +134,38 @@ def make():
 
 def publish():
     if not instagram.enabled():
-        print("No Instagram keys set, so nothing was posted. Images are in the posts folder.")
+        print("No Instagram key set, so nothing was posted. Images are in the posts folder.")
         return
     posted = json.loads(POSTED.read_text()) if POSTED.exists() else {}
     today = data.now_et().date()
     base = f"https://raw.githubusercontent.com/{os.environ['GITHUB_REPOSITORY']}/{os.environ['POST_SHA']}/"
+    user = None
     for day, kind in ((today - timedelta(days=1), "results"), (today, "picks")):
         folder = ROOT / "posts" / day.isoformat()
         cap = folder / f"{kind}_caption.txt"
-        key = f"{day} {kind}"
-        if cap.exists() and key not in posted:
-            urls = [base + p.relative_to(ROOT).as_posix() for p in sorted(folder.glob(f"{kind}_*.jpg"))]
-            posted[key] = instagram.publish(urls, cap.read_text(encoding="utf-8"))
+        if not cap.exists():
+            continue
+        text = cap.read_text(encoding="utf-8")
+        urls = [base + p.relative_to(ROOT).as_posix() for p in sorted(folder.glob(f"{kind}_*.jpg"))]
+        size = instagram.MAX_ITEMS
+        parts = [urls[i:i + size] for i in range(0, len(urls), size)]
+        for n, part in enumerate(parts, 1):
+            key = f"{day} {kind}" + (f" part {n}" if n > 1 else "")
+            if key in posted:
+                continue
+            user = user or instagram.account()[0]
+            posted[key] = instagram.publish(part, text if len(parts) == 1 else f"Part {n} of {len(parts)}. {text}", user)
             POSTED.write_text(json.dumps(posted, indent=1))
             print("posted", key)
+
+
+def instagram_check():
+    """Is the Instagram key good? Posts nothing."""
+    if not instagram.enabled():
+        print("INSTAGRAM: no key set yet")
+        return
+    uid, username = instagram.account()
+    print(f"INSTAGRAM: connected to @{username}")
 
 
 def preview(day):
@@ -210,6 +229,8 @@ if __name__ == "__main__":
     cmd = sys.argv[1] if len(sys.argv) > 1 else "make"
     if cmd == "backtest":
         backtest(sys.argv[2] if len(sys.argv) > 2 else "2025")
+    elif cmd == "instagram":
+        instagram_check()
     elif cmd == "preview":
         preview(sys.argv[2])
     elif cmd in ("make", "publish", "check"):

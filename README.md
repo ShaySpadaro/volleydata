@@ -35,11 +35,14 @@ or leave it: for those teams the bot learns the roster from their first two box 
 3. Actions tab > Daily picks > Run workflow. The first run also loads the whole 2026 season, with box scores, so give it 15 to 30 minutes.
 
 ### Automatic posting
-1. Switch the Instagram account to a professional (Creator or Business) account.
-2. At developers.facebook.com, create an app, add the Instagram product with Instagram login, connect your account,
-   and generate a token with the `instagram_business_basic` and `instagram_business_content_publish` permissions.
-3. In the repo: Settings > Secrets and variables > Actions. Add `IG_TOKEN` and `IG_USER_ID`. Never put them in a file.
-4. Tokens last 60 days. Make a new one about every 7 weeks and replace `IG_TOKEN`.
+1. The Instagram account must be a public Creator or Business account.
+2. At developers.facebook.com/apps, create an app with the use case "Manage messaging & content on Instagram" and
+   connect it to a business portfolio.
+3. Use cases > Customize > API setup with Unified login. Create a configuration from the template. It must include
+   `instagram_basic` and `instagram_content_publish`. Pick "never" for expiration if it is offered.
+4. Add the Instagram account as an Instagram Tester and accept the invite on instagram.com.
+5. Generate a token and save it in this repo: Settings > Secrets and variables > Actions, named `IG_TOKEN`.
+   Never put it in a file or a chat. If the log says the account ID was not found, add it as `IG_USER_ID`.
 
 ## When the NCAA feed is missing a match
 Add a row to `data/manual_games.csv` using the NCAA's short team names (see `data/history.csv`). Example:
