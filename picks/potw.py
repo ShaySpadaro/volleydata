@@ -3,7 +3,7 @@ from collections import defaultdict
 from datetime import timedelta
 from PIL import Image, ImageDraw
 from . import cards as c, logos, players
-from .data import D, ROOT, read_csv
+from .data import D, ROOT, read_csv, write_csv
 from .sheet import full
 
 G = "#00FF66"
@@ -44,10 +44,20 @@ def pick(day, rows, results, m, listed):
         tot = {k: sum(x[k] for x in ms) for k in players.PLAYER_NUMS}
         out.append(dict(team=team, player=ms[0]["player"], pos=next((x["pos"] for x in ms if x["pos"]), ""), matches=ms, **tot,
                         score=sum(sorted((x["score"] for x in ms), reverse=True)[:2])))
-    # the winner needs at least one win; players without one can still make the "big week" list
-    out.sort(key=lambda p: -p["score"])
-    first = next((p for p in out if any(x["us"] > x["them"] for x in p["matches"])), None)
-    return [first] + [p for p in out if p is not first] if first else []
+    return sorted(out, key=lambda p: -p["score"])
+
+
+def ten(ranked):
+    """The ten names Shay chooses from. The best setter and best libero always get a spot."""
+    out = ranked[:10]
+    for test in (lambda p: _kind(p)[0], lambda p: _kind(p)[1]):
+        if not any(test(p) for p in out):
+            best = next((p for p in ranked if test(p)), None)
+            if best:
+                keep = [p for p in out if not any(_kind(p))]
+                out.remove(keep[-1])
+                out.append(best)
+    return sorted(out, key=lambda p: -p["score"])
 
 
 def _hit(p):
@@ -71,7 +81,7 @@ def _line(p, setter, libero):
 
 def _kind(p):
     setter = p["assists"] > 2 * p["kills"] and p["assists"] > p["digs"]
-    return setter, not setter and p["digs"] > p["kills"]
+    return setter, not setter and p["digs"] > p["kills"] and p["pos"].upper() not in ("OH", "OPP", "RS", "MB", "MH", "S")
 
 
 def draw(day, ranked):
@@ -116,8 +126,9 @@ def draw(day, ranked):
     top = max(y + 4, 972)
     rule(top)
     d.text((c.M, top + 36), "Also had a big week", font=c.font(34, "Medium"), fill=c.MUTE, anchor="lm")
-    step = (1246 - top - 66) / 3
-    for i, q in enumerate(ranked[1:4]):
+    others = ranked[1:4]
+    step = (1246 - top - 66) / max(2, len(others))
+    for i, q in enumerate(others):
         yy = top + 66 + step * (i + .5) - 4
         c._logo(im, q["team"], known, c.M, yy, 46)
         t = _line(q, *_kind(q))
@@ -129,16 +140,46 @@ def draw(day, ranked):
     return im
 
 
-def make(day, m, results, folder, tags, rows=None):
+COLS = ["player", "team", "position", "record", "kills", "hitting", "aces", "blocks", "digs", "assists", "matches"]
+
+
+def _ranked(day, m, results, rows):
     listed = {r["team"] for r in read_csv(D / f"teams_{day.year}.csv")}
-    ranked = pick(day, rows or read_csv(D / "player_box.csv"), results, m, listed)
-    if len(ranked) < 4:
-        return None
-    p = ranked[0]
-    c.save([draw(day, ranked)], folder, "player")
-    extra = ", ".join(f"{q['player']} ({full(q['team'])})" for q in ranked[1:4])
+    return pick(day, rows or read_csv(D / "player_box.csv"), results, m, listed)
+
+
+def candidates(day, m, results, folder, rows=None):
+    """Saves the ten candidates for the week. The slide is made later, from the names Shay picks."""
+    ranked = _ranked(day, m, results, rows)
+    if len(ranked) < 10:
+        return []
+    out = []
+    for p in ten(ranked):
+        w = sum(x["us"] > x["them"] for x in p["matches"])
+        out.append(dict(player=p["player"], team=full(p["team"]), position=POSITIONS.get(p["pos"].upper(), p["pos"]),
+                        record=f"{w}-{len(p['matches']) - w}", kills=int(p["kills"]), hitting=_hit(p), aces=int(p["aces"]),
+                        blocks=int(_blocks(p)), digs=int(p["digs"]), assists=int(p["assists"]),
+                        matches="; ".join(f"{'W' if x['us'] > x['them'] else 'L'} {x['us']}-{x['them']} "
+                                          f"{'vs' if x['home'] else 'at'} {full(x['opp'])}" for x in p["matches"])))
+    folder.mkdir(parents=True, exist_ok=True)
+    write_csv(folder / "player_candidates.csv", out, COLS)
+    return out
+
+
+def final(day, m, results, folder, tags, names, rows=None):
+    """The slide, from the names Shay picked: the winner first, then the others."""
+    ranked, chosen = _ranked(day, m, results, rows), []
+    for n in names:
+        who, _, team = (x.strip().lower() for x in n.partition("/"))
+        hits = [p for p in ranked if who in p["player"].lower() and team in full(p["team"]).lower()]
+        if len(hits) != 1:
+            raise SystemExit(f"{n!r} matches {len(hits)} players: " + ", ".join(f"{p['player']}/{full(p['team'])}" for p in hits[:8]))
+        chosen += hits
+    p = chosen[0]
+    c.save([draw(day, chosen)], folder, "player")
+    extra = " and ".join(f"{q['player']} ({full(q['team'])})" for q in chosen[1:])
+    n = len(p["matches"])
     (folder / "player_caption.txt").write_text(
-        f"Player of the week: {p['player']}, {full(p['team'])}.\n\n{_line(p, *_kind(p))} in {len(p['matches'])} "
-        f"match{'es' if len(p['matches']) > 1 else ''}.\n\nAlso had a big week: {extra}.\n\nWho did the algorithm miss?\n\n{tags}",
-        encoding="utf-8")
-    return ranked[:6]
+        f"Player of the week: {p['player']}, {full(p['team'])}.\n\n{_line(p, *_kind(p))} in {n} match{'es' if n > 1 else ''}.\n\n"
+        + (f"Also had a big week: {extra}.\n\n" if extra else "") + f"Who would you have picked?\n\n{tags}", encoding="utf-8")
+    return chosen

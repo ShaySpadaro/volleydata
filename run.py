@@ -137,8 +137,7 @@ def make():
             print(f"spreadsheet post problem, carrying on: {e!r}")
     if potw.due(today):                                 # made again by the backup run if late stats came in
         try:
-            top = potw.make(today, m, results, folder, CFG["hashtags"])
-            print("player of the week: " + (top[0]["player"] if top else "not enough matches"))
+            print(f"player of the week: {len(potw.candidates(today, m, results, folder))} candidates")
         except Exception as e:
             print(f"player of the week problem, carrying on: {e!r}")
     if any(p["date"] == today.isoformat() for p in picks):
@@ -228,8 +227,15 @@ def potw_preview(d):
                 pass
     write_csv(ROOT / "data" / "potw_preview.csv", rows, players.PLAYER_COLS)
     m = model.build(res, d.isoformat())
-    for q in potw.make(d, m, res, ROOT / "preview", CFG["hashtags"], rows) or []:
-        print(q["player"], q["team"], q["pos"], round(q["score"], 1), {k: q[k] for k in players.PLAYER_NUMS})
+    for q in potw.candidates(d, m, res, ROOT / "preview", rows):
+        print(q)
+
+
+def potw_final(day, names):
+    """run.py potw 2027-01-11 "Winner" "Second" "Third". Needs no internet. Add /Team if two players share a name."""
+    d, res = date.fromisoformat(day), data.all_results()
+    for q in potw.final(d, model.build(res, day), res, ROOT / "posts" / day, CFG["hashtags"], names):
+        print(q["player"], q["team"])
 
 
 def sheet_preview(day):
@@ -291,6 +297,8 @@ if __name__ == "__main__":
         backtest(sys.argv[2] if len(sys.argv) > 2 else "2025")
     elif cmd == "sheet":
         sheet_preview(sys.argv[2])
+    elif cmd == "potw":
+        potw_final(sys.argv[2], sys.argv[3:])
     elif cmd == "backfill":
         players.school_records(2026, [r["team"] for r in read_csv(D / "teams_2027.csv")])
         players.backfill_team_stats(data.read_csv(D / "results.csv"))
