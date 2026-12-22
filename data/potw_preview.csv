@@ -1,0 +1,1517 @@
+date,gid,team,player,pos,sets,kills,errors,attacks,assists,aces,serve_errors,digs,solos,block_assists
+2026-02-03,6535860,Central St. (OH),Preston Smith,OH,4,0,0,0,0,0,1,0,0,0
+2026-02-03,6535860,Central St. (OH),Deegan Symes,OH,5,6,5,21,0,0,5,3,0,1
+2026-02-03,6535860,Central St. (OH),Prince Michael Trimuel,MB,3,5,0,7,0,1,5,0,0,2
+2026-02-03,6535860,Central St. (OH),Benjamin Latham,L,5,0,0,0,3,0,0,10,0,0
+2026-02-03,6535860,Central St. (OH),Jaedyn Harris,OH,5,9,8,23,0,4,6,6,1,1
+2026-02-03,6535860,Central St. (OH),Bradley Patrick,S,5,0,0,0,40,1,2,3,0,1
+2026-02-03,6535860,Central St. (OH),Toulmin Williams IV,MB,5,11,3,22,0,0,2,3,0,2
+2026-02-03,6535860,Central St. (OH),Simon Falayi,MB,5,12,1,22,0,1,5,1,1,2
+2026-02-03,6535860,Central St. (OH),Amir Taylor,MB,3,2,1,4,0,0,2,1,0,1
+2026-02-03,6535860,Charleston (WV),Dimitris Manikas,MB,5,2,0,4,1,0,1,3,0,4
+2026-02-03,6535860,Charleston (WV),Rafael Chrcanovic,OH,3,2,1,6,0,3,2,2,0,0
+2026-02-03,6535860,Charleston (WV),Alex Peterson,S,1,0,0,0,0,0,0,0,0,0
+2026-02-03,6535860,Charleston (WV),Marco Kost,OPP,4,2,1,4,0,3,4,2,0,1
+2026-02-03,6535860,Charleston (WV),Marton Zarka,S,5,1,0,2,41,3,6,3,0,2
+2026-02-03,6535860,Charleston (WV),Lucas Torres,OH,5,20,7,39,2,2,5,9,0,2
+2026-02-03,6535860,Charleston (WV),Pavlin Ivanov,MB,5,8,2,12,0,0,4,0,0,4
+2026-02-03,6535860,Charleston (WV),Joshua Karshna,L,1,0,0,0,0,0,0,1,0,0
+2026-02-03,6535860,Charleston (WV),Isaiah Lulf,MB,1,1,0,1,0,0,0,0,0,0
+2026-02-03,6535860,Charleston (WV),Krzysztof Buszek,OH,3,0,0,0,0,0,2,0,0,0
+2026-02-03,6535860,Charleston (WV),Xander Bomert,OPP,3,8,6,24,1,0,1,2,0,1
+2026-02-03,6535860,Charleston (WV),Samuel Alo,OH,2,4,1,9,0,0,2,4,0,2
+2026-02-03,6535860,Charleston (WV),Mikolaj Daszkiewicz,L,4,1,0,1,0,0,0,5,0,0
+2026-02-03,6535860,Charleston (WV),Tymoteusz Zadeberny,OH,2,0,0,0,0,0,0,0,0,0
+2026-02-03,6535775,Roberts Wesleyan,Andrew Lam,OH,1,0,0,0,0,0,1,0,0,0
+2026-02-03,6535775,Roberts Wesleyan,Gavin Terp,MB,5,6,1,15,0,0,2,3,0,2
+2026-02-03,6535775,Roberts Wesleyan,Jordan Hoover,MB,5,9,4,18,0,2,4,1,2,3
+2026-02-03,6535775,Roberts Wesleyan,Calvin Lill,MB,1,0,0,0,0,0,1,0,0,0
+2026-02-03,6535775,Roberts Wesleyan,Landon Brouwer,S,5,0,0,2,56,4,3,10,1,2
+2026-02-03,6535775,Roberts Wesleyan,Paul Fillion,MB,5,18,8,35,0,0,4,3,1,2
+2026-02-03,6535775,Roberts Wesleyan,Ryan DeJohn,OH,5,16,9,49,1,0,4,9,0,2
+2026-02-03,6535775,Roberts Wesleyan,Jayce Moore,OH,5,15,8,37,0,0,3,6,0,0
+2026-02-03,6535775,Roberts Wesleyan,Patrick Bodecker,MB,2,0,0,0,0,0,0,0,0,0
+2026-02-03,6535775,Roberts Wesleyan,Moises Jimenez,OH,5,0,0,2,4,0,0,12,0,0
+2026-02-03,6535775,Roberts Wesleyan,Griffin Monrad,OPP,2,0,0,0,0,0,0,0,0,0
+2026-02-03,6535775,Daemen,Aidan White,OH,1,0,0,0,0,0,0,0,0,0
+2026-02-03,6535775,Daemen,Patrick Mullen,MB,5,24,2,48,1,1,1,7,0,2
+2026-02-03,6535775,Daemen,Billy Wieberg,OH,5,17,7,38,0,0,3,5,1,6
+2026-02-03,6535775,Daemen,Maverick O'Neil,MB,5,6,3,13,0,1,3,2,2,7
+2026-02-03,6535775,Daemen,Jake Basinski,OH,1,0,0,0,0,0,0,0,0,0
+2026-02-03,6535775,Daemen,Jonas Drum,OH,4,0,0,0,0,1,0,0,0,0
+2026-02-03,6535775,Daemen,Jariel Giraud,S,5,1,1,5,47,0,4,5,1,3
+2026-02-03,6535775,Daemen,Peter Leicht,OH,5,1,5,9,2,1,3,0,0,5
+2026-02-03,6535775,Daemen,Lucas Pynn,DB,5,0,0,0,0,0,0,0,0,0
+2026-02-03,6535775,Daemen,Johnaustin Bly,OH,5,7,8,21,3,1,2,13,0,1
+2026-02-03,6535775,Daemen,Eddie Kwarciak,OH,3,0,0,0,0,1,0,2,0,0
+2026-02-03,6535775,Daemen,Kyle Zelasko,DB,5,0,0,0,0,0,0,11,0,0
+2026-02-03,6535259,King (TN),Joao Pedro Ribeiro,S,3,1,0,3,26,0,1,3,1,1
+2026-02-03,6535259,King (TN),Javier Saldivar,L,3,0,0,0,2,0,0,9,0,0
+2026-02-03,6535259,King (TN),Braxton Chipley,OH,3,0,0,0,0,0,0,0,0,0
+2026-02-03,6535259,King (TN),Kellen Woolm,MB,3,5,0,9,0,0,3,1,1,3
+2026-02-03,6535259,King (TN),Alessandro Fermani,OH,2,7,3,15,0,0,3,6,0,1
+2026-02-03,6535259,King (TN),Carson Pliapol,OH,1,0,2,4,0,0,1,2,0,1
+2026-02-03,6535259,King (TN),Colton Bueter,OH,3,9,8,29,1,0,3,3,0,0
+2026-02-03,6535259,King (TN),Brett Lloyd,OPP,1,0,0,0,0,0,0,0,0,0
+2026-02-03,6535259,King (TN),Trent Benedict,MB,3,1,3,7,0,0,2,1,0,1
+2026-02-03,6535259,King (TN),Tristan Brassington,S,3,0,0,0,0,0,1,0,0,0
+2026-02-03,6535259,King (TN),Colin Dargan,OPP,1,0,0,0,0,0,1,0,0,0
+2026-02-03,6535259,King (TN),Dalton Claiborne,OH,3,7,6,22,0,0,1,5,1,1
+2026-02-03,6535259,Tusculum,Adam Svendsen,OH,3,5,3,13,0,0,2,4,0,2
+2026-02-03,6535259,Tusculum,Brody Morrison,S,1,0,0,0,3,0,0,0,0,0
+2026-02-03,6535259,Tusculum,Morgan Makovec,MB,3,6,0,8,0,0,4,0,0,5
+2026-02-03,6535259,Tusculum,Reef Mathis,OH,3,9,2,25,0,0,0,5,0,2
+2026-02-03,6535259,Tusculum,Aiden Roper,OH,3,7,5,19,0,0,3,6,2,3
+2026-02-03,6535259,Tusculum,Riley Wisniakowski,S,3,2,2,6,26,2,2,6,0,1
+2026-02-03,6535259,Tusculum,Ty Keeble,L,3,0,0,0,1,0,0,1,0,0
+2026-02-03,6535259,Tusculum,Caleb Hammann,MB,3,4,1,7,0,1,1,0,0,4
+2026-02-03,6535259,Tusculum,Cooper Sadleir,OH,1,1,0,3,0,0,1,0,0,2
+2026-02-03,6535259,Tusculum,Patrick Gresham,L,3,0,0,0,2,0,0,8,0,0
+2026-02-03,6535821,North Greenville,JT McGuire,OH,1,1,0,3,0,0,0,1,0,0
+2026-02-03,6535821,North Greenville,Nick Tangney,OH,1,4,1,5,0,0,0,0,0,0
+2026-02-03,6535821,North Greenville,Scottee McDaniel,L,1,0,0,1,0,0,0,3,0,0
+2026-02-03,6535821,North Greenville,Aiden Eslinger,MB,2,3,1,5,0,0,1,0,0,0
+2026-02-03,6535821,North Greenville,Andrew Copp,S,3,1,0,4,29,0,2,3,0,1
+2026-02-03,6535821,North Greenville,Ben Aliaga,MB,1,1,0,1,0,0,0,0,0,0
+2026-02-03,6535821,North Greenville,Ezekiel Priola,MB,1,0,0,0,0,0,1,0,0,1
+2026-02-03,6535821,North Greenville,Yoriano Velez Vega,OH,3,12,4,21,0,5,5,3,1,2
+2026-02-03,6535821,North Greenville,Thomas Roper,OH,3,8,5,18,0,1,4,2,1,1
+2026-02-03,6535821,North Greenville,Corey Long,OH,1,0,0,0,0,0,0,0,0,0
+2026-02-03,6535821,North Greenville,Ezekiel Register,S,2,0,0,0,5,0,1,0,0,0
+2026-02-03,6535821,North Greenville,Logan Keothavy,OH,3,5,0,10,2,2,3,3,1,0
+2026-02-03,6535821,North Greenville,Connor Kemp,L/DS,1,0,0,1,0,0,0,0,0,0
+2026-02-03,6535821,North Greenville,Jhavier Delgado,L,1,0,0,0,0,0,0,1,0,0
+2026-02-03,6535821,North Greenville,Landon Richter,MB,2,4,2,7,1,1,1,1,0,2
+2026-02-03,6535821,North Greenville,Jacob Koch,MB,2,1,0,2,0,0,1,0,0,1
+2026-02-03,6535821,Newberry,Jackson Abernathy,OH,1,1,0,1,0,0,0,0,0,0
+2026-02-03,6535821,Newberry,Alexander Arbez,OH,2,3,3,6,1,0,0,0,0,0
+2026-02-03,6535821,Newberry,Timothy Cox,OH,3,3,1,6,1,0,2,1,0,0
+2026-02-03,6535821,Newberry,Ethan Cooke,L/DS,3,0,0,0,1,0,0,0,0,0
+2026-02-03,6535821,Newberry,Tibulo Smith,S,1,1,0,1,0,0,0,0,0,0
+2026-02-03,6535821,Newberry,Austyn Turley,L/DS,3,0,0,0,0,0,0,2,0,0
+2026-02-03,6535821,Newberry,Presston Anderson,OH,3,4,3,11,1,0,1,3,0,0
+2026-02-03,6535821,Newberry,Ignacio Rodriguez,MB,3,3,0,6,0,0,2,0,1,0
+2026-02-03,6535821,Newberry,Lucas Nieves,OH,3,6,8,25,1,0,1,4,1,0
+2026-02-03,6535821,Newberry,Carson Kramer,MB,3,2,0,3,0,0,3,3,1,0
+2026-02-03,6535821,Newberry,Greyson Crumpton,S,3,1,0,4,17,1,0,3,1,0
+2026-02-03,6537754,Mo. Baptist,,,3,10,6,24,0,1,2,0,1,0
+2026-02-03,6537754,Mo. Baptist,,,3,9,2,22,0,0,2,4,0,1
+2026-02-03,6537754,Mo. Baptist,,,3,5,1,12,0,0,1,2,0,1
+2026-02-03,6537754,Mo. Baptist,,,3,0,0,0,26,0,0,3,0,1
+2026-02-03,6537754,Mo. Baptist,,,2,0,0,0,0,0,1,0,0,0
+2026-02-03,6537754,Mo. Baptist,,,3,4,2,9,0,0,0,1,0,1
+2026-02-03,6537754,Mo. Baptist,,,1,0,0,0,5,1,1,1,0,0
+2026-02-03,6537754,Mo. Baptist,,,2,3,1,9,0,2,3,2,0,0
+2026-02-03,6537754,Mo. Baptist,,,2,3,1,8,0,0,2,0,0,0
+2026-02-03,6537754,Mo. Baptist,,,3,0,0,1,2,0,0,5,0,0
+2026-02-03,6537754,Maryville (MO),,,3,8,2,13,1,1,2,5,1,1
+2026-02-03,6537754,Maryville (MO),,,3,1,1,3,1,0,0,0,0,0
+2026-02-03,6537754,Maryville (MO),,,1,1,0,1,0,1,0,0,0,0
+2026-02-03,6537754,Maryville (MO),,,1,0,0,1,0,0,0,1,0,0
+2026-02-03,6537754,Maryville (MO),,,3,7,3,13,0,1,1,7,0,1
+2026-02-03,6537754,Maryville (MO),,,3,1,0,2,40,0,1,1,0,2
+2026-02-03,6537754,Maryville (MO),,,3,9,1,15,0,0,0,0,1,1
+2026-02-03,6537754,Maryville (MO),,,3,4,1,6,1,0,0,3,0,3
+2026-02-03,6537754,Maryville (MO),,,3,16,6,29,0,0,0,4,0,0
+2026-02-03,6537754,Maryville (MO),,,1,0,0,0,0,0,0,1,0,0
+2026-02-03,6537754,Maryville (MO),,,3,0,0,0,1,0,0,6,0,0
+2026-02-04,6535141,Catawba,Ryan Ferguson,S,1,0,0,0,0,0,0,0,0,0
+2026-02-04,6535141,Catawba,Max Adkisson,L,4,0,0,0,2,0,0,11,0,0
+2026-02-04,6535141,Catawba,Kristian Smith,S,4,1,0,2,39,0,5,6,0,3
+2026-02-04,6535141,Catawba,John Clinton,OH,4,2,0,2,0,1,4,0,0,3
+2026-02-04,6535141,Catawba,Logan Neitzel,MB,2,2,1,6,0,0,1,0,0,0
+2026-02-04,6535141,Catawba,Anders Christianson,OH,4,6,5,21,0,0,4,4,0,1
+2026-02-04,6535141,Catawba,John Cordray,OH,4,12,4,44,1,0,1,6,0,0
+2026-02-04,6535141,Catawba,Justin Arrowood,OH,4,19,4,43,0,1,4,7,0,2
+2026-02-04,6535141,Catawba,Wyatt Eastin,MB,4,3,1,8,1,0,1,2,0,2
+2026-02-04,6535141,Belmont Abbey,Jibriel Elhaddad,MB,4,7,2,12,1,1,4,2,0,3
+2026-02-04,6535141,Belmont Abbey,Luke Zelnis,OH,1,0,0,0,0,0,1,0,0,0
+2026-02-04,6535141,Belmont Abbey,Leyton Ritchie,MB,3,5,1,9,0,1,2,1,1,2
+2026-02-04,6535141,Belmont Abbey,Jude Rotondo,OH,4,3,6,21,3,1,4,6,0,2
+2026-02-04,6535141,Belmont Abbey,Joseph Morris,S,4,3,3,8,47,0,6,9,0,4
+2026-02-04,6535141,Belmont Abbey,Maxwell Imig,MB,1,0,0,1,0,0,0,0,0,0
+2026-02-04,6535141,Belmont Abbey,Caden Day,OH,4,18,4,27,2,1,5,9,0,1
+2026-02-04,6535141,Belmont Abbey,Alejandro Leon,L,4,0,0,0,4,0,0,7,0,0
+2026-02-04,6535141,Belmont Abbey,Carson Pearce,L,3,0,0,0,0,0,0,2,0,0
+2026-02-04,6535141,Belmont Abbey,Michael Ratajesak,S,1,0,0,0,0,0,0,0,0,0
+2026-02-04,6535141,Belmont Abbey,Joseph Rinaldi,L,1,0,0,0,0,0,0,0,0,0
+2026-02-04,6535141,Belmont Abbey,Logan Erickson,OPP,4,23,4,40,0,2,1,11,0,0
+2026-02-04,6535141,Belmont Abbey,Aidan Acton,OH,2,0,0,0,0,0,1,0,0,0
+2026-02-04,6535610,Dominican (NY),,,3,4,1,10,0,1,2,0,0,1
+2026-02-04,6535610,Dominican (NY),,,1,0,0,0,0,0,0,0,0,0
+2026-02-04,6535610,Dominican (NY),,,3,10,4,26,0,0,4,7,0,3
+2026-02-04,6535610,Dominican (NY),,,3,1,0,1,37,0,1,4,0,0
+2026-02-04,6535610,Dominican (NY),,,3,0,0,0,2,0,0,9,0,0
+2026-02-04,6535610,Dominican (NY),,,1,0,0,0,0,0,0,0,0,0
+2026-02-04,6535610,Dominican (NY),,,3,4,1,7,0,1,1,4,1,2
+2026-02-04,6535610,Dominican (NY),,,3,16,0,23,0,1,2,4,0,0
+2026-02-04,6535610,Dominican (NY),,,3,6,6,16,0,1,2,6,0,0
+2026-02-04,6535610,Dominican (NY),,,3,0,0,0,0,0,0,0,0,0
+2026-02-04,6535610,Manhattan,,,3,0,0,5,0,0,0,1,0,1
+2026-02-04,6535610,Manhattan,,,3,10,5,27,2,0,2,3,1,0
+2026-02-04,6535610,Manhattan,,,3,5,1,6,0,0,0,1,0,1
+2026-02-04,6535610,Manhattan,,,3,7,5,21,0,1,4,7,0,1
+2026-02-04,6535610,Manhattan,,,3,0,0,0,27,1,1,5,0,1
+2026-02-04,6535610,Manhattan,,,3,0,0,1,0,0,0,6,0,0
+2026-02-04,6535610,Manhattan,,,1,0,0,0,0,1,1,0,0,0
+2026-02-04,6535610,Manhattan,,,1,2,4,6,0,0,1,1,0,1
+2026-02-04,6535610,Manhattan,,,3,6,2,22,0,1,1,3,0,1
+2026-02-04,6535631,Park (MO),,,3,0,0,0,34,0,1,5,0,0
+2026-02-04,6535631,Park (MO),,,3,0,0,0,1,0,0,6,0,0
+2026-02-04,6535631,Park (MO),,,3,0,0,0,0,0,2,2,0,0
+2026-02-04,6535631,Park (MO),,,3,15,1,23,2,1,2,2,0,0
+2026-02-04,6535631,Park (MO),,,3,0,0,0,0,1,0,1,0,0
+2026-02-04,6535631,Park (MO),,,3,5,4,16,3,2,5,2,2,0
+2026-02-04,6535631,Park (MO),,,1,0,0,0,1,0,0,0,0,0
+2026-02-04,6535631,Park (MO),,,3,3,0,5,0,0,0,0,0,1
+2026-02-04,6535631,Park (MO),,,3,0,0,0,4,0,0,0,1,0
+2026-02-04,6535631,Park (MO),,,3,20,3,28,0,1,1,6,1,1
+2026-02-04,6535631,Park (MO),,,3,5,1,9,0,0,0,1,2,0
+2026-02-04,6535631,Missouri S&T,,,3,6,1,10,0,0,1,0,1,1
+2026-02-04,6535631,Missouri S&T,,,3,4,3,11,0,0,0,0,0,0
+2026-02-04,6535631,Missouri S&T,,,3,0,0,1,30,0,0,3,0,1
+2026-02-04,6535631,Missouri S&T,,,3,8,2,23,0,0,3,5,1,0
+2026-02-04,6535631,Missouri S&T,,,2,0,0,0,0,0,1,0,0,0
+2026-02-04,6535631,Missouri S&T,,,3,4,1,8,0,1,1,3,0,0
+2026-02-04,6535631,Missouri S&T,,,3,0,0,0,0,0,0,5,0,0
+2026-02-04,6535631,Missouri S&T,,,3,11,4,23,1,1,3,4,0,0
+2026-02-04,6535217,Lindenwood,Amir Grant,MB,4,3,3,10,1,1,0,3,0,3
+2026-02-04,6535217,Lindenwood,Owen Walsh,MB,4,6,0,10,1,1,3,2,0,3
+2026-02-04,6535217,Lindenwood,Luke Kraft,OPP,4,11,9,34,1,2,2,6,0,3
+2026-02-04,6535217,Lindenwood,Brendan Louthain,OH,4,18,7,31,1,1,5,5,1,5
+2026-02-04,6535217,Lindenwood,Lincoln Geist,L,4,0,0,0,2,0,0,9,0,0
+2026-02-04,6535217,Lindenwood,Zach Solomon,S,4,1,0,3,45,0,3,10,0,0
+2026-02-04,6535217,Lindenwood,Caden Whiteside,OH,4,14,3,30,0,2,3,5,0,1
+2026-02-04,6535217,Lindenwood,Brendan Schoeberl,L,4,0,0,0,0,0,0,0,0,0
+2026-02-04,6535217,Loyola Chicago,Josh Schellinger,OH,4,12,5,23,2,0,5,7,0,2
+2026-02-04,6535217,Loyola Chicago,Brad Bell,MB,2,0,2,3,0,0,2,0,0,1
+2026-02-04,6535217,Loyola Chicago,Daniel Fabikovic,OH,4,6,5,19,0,1,1,7,0,0
+2026-02-04,6535217,Loyola Chicago,Aidan Klein,MB,4,10,0,15,0,1,4,0,0,3
+2026-02-04,6535217,Loyola Chicago,Lukas Anderson,OPP,4,0,0,0,0,0,1,0,0,0
+2026-02-04,6535217,Loyola Chicago,JJ Sowa,L,4,0,0,0,2,0,0,6,0,0
+2026-02-04,6535217,Loyola Chicago,Jake Read,OH,1,4,0,9,1,0,2,0,1,1
+2026-02-04,6535217,Loyola Chicago,Bryce Robbins,OH,2,0,0,0,0,0,0,0,0,0
+2026-02-04,6535217,Loyola Chicago,Oskar Berg Mikkelsen,MB,2,3,0,3,0,0,1,1,0,2
+2026-02-04,6535217,Loyola Chicago,Ayden DesLauriers,OH,4,0,0,0,0,0,1,1,0,0
+2026-02-04,6535217,Loyola Chicago,Aleksandar Sosa,OPP,4,17,7,46,0,2,5,3,0,1
+2026-02-04,6535217,Loyola Chicago,Alex Smits Van Oyen,S,4,0,0,0,45,0,1,3,0,2
+2026-02-04,6535877,McKendree,Rolen Lively,MB,3,4,4,9,0,0,1,2,1,7
+2026-02-04,6535877,McKendree,Nathan Flayter,S,3,5,0,11,34,1,6,10,0,1
+2026-02-04,6535877,McKendree,Bryce Wetjen,OH,3,11,4,23,1,2,5,7,0,3
+2026-02-04,6535877,McKendree,Sam Hoskin,OH,3,11,1,31,0,1,2,6,0,1
+2026-02-04,6535877,McKendree,Will Klimek,MB,3,2,1,7,0,0,2,1,0,1
+2026-02-04,6535877,McKendree,Yadiel Diaz,L/DS,3,0,0,0,3,0,0,6,0,0
+2026-02-04,6535877,McKendree,Jack Morikawa,S,3,0,0,0,1,0,0,0,0,0
+2026-02-04,6535877,McKendree,Boone Felts,OH,3,0,0,0,0,0,0,0,0,0
+2026-02-04,6535877,McKendree,Tyler Tripp,L,3,8,3,22,1,1,1,7,0,3
+2026-02-04,6535877,Lewis,Cameron Hoying,S,3,11,6,27,0,0,2,10,0,1
+2026-02-04,6535877,Lewis,Cole Sweitzer,OH,3,4,2,15,0,0,0,1,0,1
+2026-02-04,6535877,Lewis,Shawn Baggs,MB,3,2,3,6,0,0,1,2,0,1
+2026-02-04,6535877,Lewis,Diego Estrada,S,3,2,1,4,34,0,2,8,2,0
+2026-02-04,6535877,Lewis,Daniel Haber,OH,2,4,4,16,0,0,2,9,0,0
+2026-02-04,6535877,Lewis,Tyler Walenga,OH,3,0,0,0,0,0,0,0,0,0
+2026-02-04,6535877,Lewis,Nico Paula,L,3,0,0,0,1,0,0,9,0,0
+2026-02-04,6535877,Lewis,Josh Weyerhaeuser,OPP,3,2,0,3,0,0,0,0,0,1
+2026-02-04,6535877,Lewis,Deyan Todorov,OH,3,9,4,28,0,1,1,3,0,1
+2026-02-04,6535877,Lewis,Preston Fixemer,MB,3,5,2,10,0,0,1,0,0,0
+2026-02-04,6535885,Southern California,Cooper Keane,OH,5,2,4,8,1,1,0,0,0,1
+2026-02-04,6535885,Southern California,Thiago Zamprogno,MB,2,4,0,4,0,0,0,1,0,0
+2026-02-04,6535885,Southern California,Kahale Clini,OH,2,0,0,0,0,0,0,0,0,0
+2026-02-04,6535885,Southern California,Caleb Blanchette,S,5,0,0,0,45,0,2,7,0,0
+2026-02-04,6535885,Southern California,Parker Tomkinson,MB,3,5,1,8,0,0,0,5,1,0
+2026-02-04,6535885,Southern California,Ryan Sprague,S,1,0,0,0,0,0,1,1,0,0
+2026-02-04,6535885,Southern California,Christian Connell,OH,1,1,1,3,0,0,0,1,0,0
+2026-02-04,6535885,Southern California,Sterling Foley,OH,5,11,4,22,3,0,3,3,0,0
+2026-02-04,6535885,Southern California,Andrew Chapin,S,4,0,0,1,6,0,0,2,0,0
+2026-02-04,6535885,Southern California,Wesley Smith,MB,5,10,1,15,0,1,0,2,2,4
+2026-02-04,6535885,Southern California,Noah Roberts,OH,4,12,2,27,0,0,1,1,0,2
+2026-02-04,6535885,Southern California,Dillon Klein,OH,5,13,5,32,1,0,3,9,0,1
+2026-02-04,6535885,Southern California,Johnny Dykstra,L/DS,5,0,0,0,1,0,0,6,0,0
+2026-02-04,6535885,CSUN,Joao Favarim,MB,5,3,2,7,0,0,1,2,0,7
+2026-02-04,6535885,CSUN,Noah Douphner,OH,3,0,0,0,0,0,0,0,0,1
+2026-02-04,6535885,CSUN,Grayson Albers,OH,5,4,1,10,0,0,7,2,1,5
+2026-02-04,6535885,CSUN,Chris Karnezis,L,5,0,0,0,5,0,0,7,0,0
+2026-02-04,6535885,CSUN,Shane Nhem,OPP,1,0,0,0,0,0,0,0,0,1
+2026-02-04,6535885,CSUN,Owen Douphner,S,5,2,0,3,55,0,5,4,0,3
+2026-02-04,6535885,CSUN,Joao Avila,OH,5,8,4,17,3,1,4,10,0,4
+2026-02-04,6535885,CSUN,Jalen Phillips,OPP,5,20,7,43,1,1,7,4,0,3
+2026-02-04,6535885,CSUN,Jordan Lucas,OH,5,30,3,53,1,1,0,8,0,3
+2026-02-04,6535885,CSUN,Boaz Serson,OH,3,0,0,0,0,2,0,1,0,0
+2026-02-04,6535425,Vanguard,Cole Oliver,OH,4,7,7,26,0,1,4,3,0,1
+2026-02-04,6535425,Vanguard,Matthew Pimentel,MB,1,1,0,1,0,0,1,0,0,0
+2026-02-04,6535425,Vanguard,Brock Henderson,S,4,2,0,2,40,0,4,1,0,1
+2026-02-04,6535425,Vanguard,Logan Freemon,OPP,4,17,7,36,0,2,3,6,0,2
+2026-02-04,6535425,Vanguard,Grant Veldman,OH,4,13,2,25,0,3,5,6,0,0
+2026-02-04,6535425,Vanguard,Braddock Duckworth,MB,4,2,3,5,0,0,3,1,0,1
+2026-02-04,6535425,Vanguard,Koa Laboy,OH,3,1,4,6,0,0,0,2,0,0
+2026-02-04,6535425,Vanguard,Logan Finley,MB,4,1,2,6,0,0,0,1,0,2
+2026-02-04,6535425,Vanguard,Jenson Wright,L,4,0,0,0,0,0,0,0,0,0
+2026-02-04,6535425,Vanguard,Jacob Bayston,L,4,0,0,0,3,0,0,7,0,0
+2026-02-04,6535425,UC Irvine,Aidan Schulten,S,4,0,0,0,6,0,1,0,0,0
+2026-02-04,6535425,UC Irvine,Andreas Brinck,OH,2,0,0,0,1,0,0,1,0,0
+2026-02-04,6535425,UC Irvine,William D'Arcy,OPP,4,11,1,25,0,2,3,5,0,2
+2026-02-04,6535425,UC Irvine,Andon Kiriakou,OPP,4,7,3,13,0,1,2,8,0,1
+2026-02-04,6535425,UC Irvine,Micah Tumas,S,4,1,0,1,0,0,0,0,0,0
+2026-02-04,6535425,UC Irvine,Andrej Jokanovic,OH,4,12,4,25,1,2,4,7,1,1
+2026-02-04,6535425,UC Irvine,Micah Goss,MB,4,3,2,5,0,3,2,2,1,3
+2026-02-04,6535425,UC Irvine,Aidan Cuppett,OH,2,0,0,1,0,0,0,1,0,0
+2026-02-04,6535425,UC Irvine,Cameron Kosty,S,4,0,0,1,34,1,2,4,1,3
+2026-02-04,6535425,UC Irvine,Trevor Clark,MB,4,10,0,12,0,0,3,1,1,3
+2026-02-05,6535162,Newberry,Alexander Arbez,OH,2,2,3,12,0,0,0,3,0,0
+2026-02-05,6535162,Newberry,Timothy Cox,OH,3,6,2,18,2,0,3,2,0,0
+2026-02-05,6535162,Newberry,Ethan Cooke,L/DS,3,0,0,0,0,0,0,1,0,0
+2026-02-05,6535162,Newberry,Amir Hudgins,OH,2,0,1,5,0,0,0,0,0,0
+2026-02-05,6535162,Newberry,Tibulo Smith,S,2,0,0,1,1,0,0,0,0,0
+2026-02-05,6535162,Newberry,Austyn Turley,L/DS,3,0,0,0,0,0,0,4,0,0
+2026-02-05,6535162,Newberry,Presston Anderson,OH,3,7,2,18,1,0,0,4,1,0
+2026-02-05,6535162,Newberry,Ignacio Rodriguez,MB,3,3,1,7,0,0,0,3,0,0
+2026-02-05,6535162,Newberry,Lucas Nieves,OH,3,9,1,23,2,1,0,4,0,0
+2026-02-05,6535162,Newberry,Greyson Crumpton,S,3,1,2,7,22,0,0,6,0,1
+2026-02-05,6535162,Newberry,Noah Pavao,,1,0,0,0,0,0,3,0,0,1
+2026-02-05,6535162,Erskine,Jordan Tan,L,1,0,0,0,0,0,0,0,0,0
+2026-02-05,6535162,Erskine,Ethan Frank,,2,8,0,9,1,0,1,1,1,0
+2026-02-05,6535162,Erskine,Billy Miller,MB,1,2,2,6,0,0,1,0,0,0
+2026-02-05,6535162,Erskine,Ty Tumblin,OPP,2,5,2,10,0,0,0,3,0,0
+2026-02-05,6535162,Erskine,Colin Fahey,MB,3,11,2,18,2,0,3,2,2,0
+2026-02-05,6535162,Erskine,Jordan Stoll,OPP,2,5,2,9,0,0,1,5,0,0
+2026-02-05,6535162,Erskine,True Bauer,OH,2,9,3,13,0,0,1,2,1,0
+2026-02-05,6535162,Erskine,Tyler Kuehl,MB,2,1,0,3,0,0,0,1,0,0
+2026-02-05,6535162,Erskine,Mikey Widmyer,L,3,0,0,0,0,0,0,1,0,0
+2026-02-05,6535162,Erskine,Ricardo Rivera,S,2,2,0,3,29,2,2,6,0,0
+2026-02-05,6535162,Erskine,Gino Briglio,S,1,0,0,0,14,0,1,2,1,0
+2026-02-05,6535162,Erskine,Logyn Wells,OH,2,6,1,11,1,0,1,8,0,0
+2026-02-05,6535162,Erskine,Dorian Sepulveda Garcia,L,3,0,0,0,3,0,0,4,0,0
+2026-02-05,6535162,Erskine,Jacob Mullen,OH,3,4,1,14,0,0,2,8,0,0
+2026-02-05,6535693,UMES,Kenyon Haynes,S,3,2,0,4,31,0,2,5,0,1
+2026-02-05,6535693,UMES,Chase Valentine,MB,3,10,0,14,0,0,3,2,1,4
+2026-02-05,6535693,UMES,Andre Mills,OPP,3,11,4,23,1,2,0,6,0,1
+2026-02-05,6535693,UMES,Edward Isaiah Piloton Jr,L,3,0,0,1,4,0,0,3,0,0
+2026-02-05,6535693,UMES,Curtis Tom,S,1,0,0,0,4,0,0,0,0,1
+2026-02-05,6535693,UMES,Nikilas Blumenstock,MB,3,3,0,6,0,0,2,2,0,1
+2026-02-05,6535693,UMES,Joshua Hightower,OH,3,7,3,17,0,0,1,9,0,3
+2026-02-05,6535693,UMES,Jaxon Clark,OPP,1,0,0,0,0,0,1,0,0,0
+2026-02-05,6535693,UMES,Tristan Rowley,OH,3,13,4,23,1,0,2,3,0,2
+2026-02-05,6535693,UMES,Jarrett Key,L,3,0,0,0,1,0,0,7,0,0
+2026-02-05,6535693,Dominican (NY),Jaiden Wilcox,S,1,1,0,2,8,0,1,2,0,0
+2026-02-05,6535693,Dominican (NY),Luke Gavin-Ruple,MB,1,0,1,2,0,1,0,0,0,0
+2026-02-05,6535693,Dominican (NY),Carsen Gore,OPP,2,1,3,11,0,1,3,1,0,0
+2026-02-05,6535693,Dominican (NY),Phinehas Wiley,OH,3,11,2,25,1,0,1,3,0,0
+2026-02-05,6535693,Dominican (NY),Alejandro Miranda,L,3,0,0,0,0,0,0,1,0,0
+2026-02-05,6535693,Dominican (NY),Tommaso Falchi,MB,3,6,5,18,0,0,0,3,0,0
+2026-02-05,6535693,Dominican (NY),Hunter Paio,MB,3,5,1,11,0,0,2,0,0,0
+2026-02-05,6535693,Dominican (NY),Seth Terry,S,2,0,0,1,15,0,0,1,0,0
+2026-02-05,6535693,Dominican (NY),Ayden Shaw,OH,3,3,6,24,0,1,1,10,0,0
+2026-02-05,6535693,Dominican (NY),Jackson Shaw,OH,1,0,0,0,0,0,1,0,0,0
+2026-02-05,6535693,Dominican (NY),Dennis Ancheta,L,3,0,0,0,0,0,0,3,0,0
+2026-02-05,6535115,Northern Ky.,Trace Klausing,L,3,0,0,0,0,0,0,8,0,0
+2026-02-05,6535115,Northern Ky.,Nick Whitley,S,2,0,0,0,5,0,1,3,1,2
+2026-02-05,6535115,Northern Ky.,Adam Blair,MB,3,2,0,5,0,0,3,1,0,3
+2026-02-05,6535115,Northern Ky.,Leo Trespeces-Winck,OH,1,0,0,0,0,0,1,0,0,0
+2026-02-05,6535115,Northern Ky.,Grant Simer,OPP,1,0,0,0,0,0,0,0,0,0
+2026-02-05,6535115,Northern Ky.,Chase Alyea,MB,1,0,0,0,0,0,1,0,0,0
+2026-02-05,6535115,Northern Ky.,Matt Cosgrove,OH,3,9,6,26,0,0,0,4,0,2
+2026-02-05,6535115,Northern Ky.,Zach Jarboe,OH,1,0,1,1,0,0,0,0,0,0
+2026-02-05,6535115,Northern Ky.,Drew Palmer,OH,1,0,1,2,1,0,0,0,0,0
+2026-02-05,6535115,Northern Ky.,Ryan Peterson,MB,3,1,0,4,0,0,3,0,0,3
+2026-02-05,6535115,Northern Ky.,Kyle Saurer,S,2,3,0,4,11,0,1,3,0,2
+2026-02-05,6535115,Northern Ky.,Will McElveen,S,3,4,6,20,4,1,1,4,0,0
+2026-02-05,6535115,Northern Ky.,Griffin Wheatley,OH,3,7,4,16,2,0,3,3,0,1
+2026-02-05,6535115,Ohio St.,Jack O'Riordan,OH,3,4,4,12,0,0,4,3,0,2
+2026-02-05,6535115,Ohio St.,Tyler Tharpe,OPP,2,0,0,0,0,0,0,0,0,1
+2026-02-05,6535115,Ohio St.,Christian Teresi,S,1,0,0,0,1,0,1,0,0,0
+2026-02-05,6535115,Ohio St.,Owen Pickering,OH,3,8,2,20,1,1,4,2,0,0
+2026-02-05,6535115,Ohio St.,Drew Hudson,L,3,0,0,0,1,0,0,7,0,0
+2026-02-05,6535115,Ohio St.,Daniel Henwood Rodriguez,S,3,1,0,2,33,2,4,3,0,3
+2026-02-05,6535115,Ohio St.,Shane Wetzel,OPP,3,14,2,23,0,0,2,7,0,1
+2026-02-05,6535115,Ohio St.,Aaron Grimm,MB,3,4,1,12,0,0,2,1,0,4
+2026-02-05,6535115,Ohio St.,Eliel Salva-Torres,MB,3,8,2,13,0,1,3,1,0,2
+2026-02-05,6535115,Ohio St.,Brady Jones,MB,2,0,0,0,0,0,0,0,0,0
+2026-02-05,6535115,Ohio St.,Ian Nolte,OH,1,0,0,0,0,0,0,1,0,0
+2026-02-05,6535410,Ball St.,Braydon Savitski-Lynde,MB,3,4,3,13,2,1,2,1,1,4
+2026-02-05,6535410,Ball St.,Ryan Louis,OPP,3,9,5,22,0,2,1,3,2,1
+2026-02-05,6535410,Ball St.,Victor Scherer,L,3,0,0,0,1,0,0,2,0,0
+2026-02-05,6535410,Ball St.,Jacob Surette,MB,3,5,1,8,0,0,2,4,0,0
+2026-02-05,6535410,Ball St.,Adir Ben Shloosh,L,3,0,0,0,0,0,0,0,0,0
+2026-02-05,6535410,Ball St.,Griffin Satterfield,S,1,0,0,0,6,0,0,0,0,0
+2026-02-05,6535410,Ball St.,Wil Basilio,OH,3,4,1,16,0,1,1,7,0,4
+2026-02-05,6535410,Ball St.,Lucas Machado,S,3,2,0,3,26,1,2,5,0,0
+2026-02-05,6535410,Ball St.,Peter Zurawski,S,1,0,0,0,0,0,0,0,0,0
+2026-02-05,6535410,Ball St.,Tyler Windt,OH,1,0,0,0,0,0,0,1,0,0
+2026-02-05,6535410,Ball St.,Will Patterson,MB,1,1,0,1,0,1,1,1,0,0
+2026-02-05,6535410,Ball St.,Patrick Rogers,OH,3,13,2,21,1,2,3,6,0,0
+2026-02-05,6535410,Queens (NC),Chance Shampine,OH,3,10,2,23,0,0,2,9,0,2
+2026-02-05,6535410,Queens (NC),Carson Strawbridge,OH,2,2,1,8,1,0,2,2,0,0
+2026-02-05,6535410,Queens (NC),Connor Dell,OPP,3,0,0,0,0,0,0,0,0,0
+2026-02-05,6535410,Queens (NC),Reed Shuey,MB,3,7,1,11,0,0,2,0,1,1
+2026-02-05,6535410,Queens (NC),Roger Fredrickson,OH,1,0,0,0,0,0,0,0,0,0
+2026-02-05,6535410,Queens (NC),Jack Anderson,S,2,0,0,0,0,0,2,0,0,0
+2026-02-05,6535410,Queens (NC),Casey Maas,OH,3,4,3,11,0,0,2,2,0,1
+2026-02-05,6535410,Queens (NC),Kaden Saurer,OH,3,6,3,21,0,0,2,6,0,0
+2026-02-05,6535410,Queens (NC),Chris Peters,OH,3,0,0,0,0,0,0,0,0,0
+2026-02-05,6535410,Queens (NC),Britton Skousen,L/DS,3,0,0,1,0,0,0,3,0,0
+2026-02-05,6535410,Queens (NC),Nathan Vaupel,MB,3,7,2,11,0,0,1,0,2,2
+2026-02-05,6535410,Queens (NC),Charlie Podgorny,S,3,0,0,2,31,0,2,4,0,0
+2026-02-05,6535333,Cal Lutheran,Nathan Diaz,S,1,0,1,1,0,0,1,0,0,0
+2026-02-05,6535333,Cal Lutheran,Connor Crawford,OH,4,10,4,28,0,0,0,8,0,2
+2026-02-05,6535333,Cal Lutheran,Noah Smith-Slosar,MB,1,0,0,1,0,0,0,0,0,0
+2026-02-05,6535333,Cal Lutheran,Gavin Galanski,S,4,1,1,2,31,0,0,2,0,2
+2026-02-05,6535333,Cal Lutheran,Braden Gonzales,L,4,0,0,0,0,0,0,6,0,0
+2026-02-05,6535333,Cal Lutheran,Keaton Hendry,S,1,0,0,0,0,0,0,0,0,0
+2026-02-05,6535333,Cal Lutheran,Aidan Godfrey,OH,2,1,1,3,0,0,2,1,0,1
+2026-02-05,6535333,Cal Lutheran,Evan Ford,OH,1,0,0,2,0,0,0,0,0,0
+2026-02-05,6535333,Cal Lutheran,Tyler Linville,OH,4,9,7,21,0,1,2,5,0,1
+2026-02-05,6535333,Cal Lutheran,Mason Rowell,MB,4,3,1,6,1,0,1,0,0,4
+2026-02-05,6535333,Cal Lutheran,Matthew Wilcox,MB,4,0,3,5,0,0,1,1,1,3
+2026-02-05,6535333,Cal Lutheran,Garrett Ream,S,4,0,0,0,1,1,2,0,1,0
+2026-02-05,6535333,Cal Lutheran,Brendan Hom,OH,4,10,5,30,1,1,3,1,0,2
+2026-02-05,6535333,UC Santa Barbara,Ben Pearson,OH,4,10,6,18,0,1,2,9,0,2
+2026-02-05,6535333,UC Santa Barbara,Owen Loncar,OH,2,3,2,5,0,0,2,0,0,0
+2026-02-05,6535333,UC Santa Barbara,Cole Schobel,S,4,3,0,3,36,3,0,5,1,1
+2026-02-05,6535333,UC Santa Barbara,Dylan Pilkvist,MB,1,1,1,3,0,1,0,1,0,1
+2026-02-05,6535333,UC Santa Barbara,Mikey Denver,MB,3,4,0,5,1,0,0,2,0,2
+2026-02-05,6535333,UC Santa Barbara,Ethan Saint,OH,1,4,2,11,0,0,1,1,0,0
+2026-02-05,6535333,UC Santa Barbara,William Lawler,S,1,1,0,1,5,0,1,0,0,0
+2026-02-05,6535333,UC Santa Barbara,Jason Walmer,S,2,0,0,0,2,0,0,2,0,0
+2026-02-05,6535333,UC Santa Barbara,George Bruening,OH,4,9,7,23,0,0,3,1,0,2
+2026-02-05,6535333,UC Santa Barbara,Josh Aruya,MB,4,4,0,7,0,0,3,0,0,3
+2026-02-05,6535333,UC Santa Barbara,Joe Wallace,L/DS,3,0,0,0,0,0,0,6,0,0
+2026-02-05,6535333,UC Santa Barbara,Riggs Guy,OH,3,14,3,23,0,1,0,7,0,1
+2026-02-06,6535750,BYU,Connor Oldani,OH,3,9,3,19,0,0,2,2,0,2
+2026-02-06,6535750,BYU,Gavin Chambers,MB,3,3,2,6,1,1,0,0,0,4
+2026-02-06,6535750,BYU,Trent Moser,OH,3,13,4,23,0,1,3,6,0,3
+2026-02-06,6535750,BYU,Ian Little,OPP,3,1,0,1,0,2,0,0,0,0
+2026-02-06,6535750,BYU,Teilon-Jonathan Tufuga,OH,3,14,6,29,1,2,3,3,1,0
+2026-02-06,6535750,BYU,Tyler Herget,S,3,0,2,5,36,0,2,9,0,2
+2026-02-06,6535750,BYU,Jackson Fife,L,3,0,0,1,4,0,0,2,0,0
+2026-02-06,6535750,BYU,Max Philippe,MB,3,3,1,6,0,1,1,2,0,3
+2026-02-06,6535750,BYU,Cole Hauser,OH,3,0,0,0,0,0,2,0,0,0
+2026-02-06,6535750,Lincoln Memorial,Zachary Zian,L,3,0,0,0,0,0,0,2,0,0
+2026-02-06,6535750,Lincoln Memorial,George Stevens,OH,3,5,4,17,0,0,3,5,0,2
+2026-02-06,6535750,Lincoln Memorial,Axel van Baars,OH,3,3,7,15,2,2,1,4,0,3
+2026-02-06,6535750,Lincoln Memorial,Inbar Shachar,S,3,0,1,1,18,0,1,5,0,1
+2026-02-06,6535750,Lincoln Memorial,Johan Negron,OPP,3,9,3,20,0,2,0,2,0,3
+2026-02-06,6535750,Lincoln Memorial,Relja Milosavljevic,MB,3,2,1,6,2,0,1,1,0,3
+2026-02-06,6535750,Lincoln Memorial,Oisin Walsh,MB,3,3,1,6,0,0,0,0,0,5
+2026-02-06,6537672,Mount Olive,Jackson Lahey,S,5,1,1,6,46,2,3,7,0,3
+2026-02-06,6537672,Mount Olive,Lucca Sant'Anna,L,2,0,0,0,0,0,0,0,0,0
+2026-02-06,6537672,Mount Olive,Christos Savvidis,OPP,5,4,1,15,1,1,0,5,1,4
+2026-02-06,6537672,Mount Olive,Maksim Kazanov,MB,5,10,1,16,1,0,2,1,0,5
+2026-02-06,6537672,Mount Olive,Luca Colombo,L,5,0,0,0,4,0,0,14,0,0
+2026-02-06,6537672,Mount Olive,Lucas Olszewski,OPP,1,0,0,0,0,0,1,0,0,0
+2026-02-06,6537672,Mount Olive,Brooks Ignosci,OH,5,19,6,37,0,1,4,8,1,4
+2026-02-06,6537672,Mount Olive,Kory Grant,OPP,5,15,3,40,0,0,2,11,1,4
+2026-02-06,6537672,Mount Olive,Matthew Ekberg,OPP,5,7,3,15,0,0,2,2,1,7
+2026-02-06,6537672,Charleston (WV),Max Nissen,OH,5,20,11,45,1,0,2,11,0,1
+2026-02-06,6537672,Charleston (WV),Dimitris Manikas,MB,4,5,2,10,1,0,0,1,2,1
+2026-02-06,6537672,Charleston (WV),Marco Kost,OPP,4,0,0,0,0,1,2,1,0,0
+2026-02-06,6537672,Charleston (WV),Lucas Torres,OH,1,0,1,1,0,0,1,2,0,0
+2026-02-06,6537672,Charleston (WV),Pavlin Ivanov,MB,2,2,1,5,1,0,0,0,0,1
+2026-02-06,6537672,Charleston (WV),Joonatan Salpakari,OH,3,4,3,14,1,0,0,3,0,0
+2026-02-06,6537672,Charleston (WV),Tyler Roukey,L,4,0,0,0,0,0,0,11,0,0
+2026-02-06,6537672,Charleston (WV),Luke Atkinson,S,3,1,0,2,26,0,1,3,0,0
+2026-02-06,6537672,Charleston (WV),Braxton Francis,MB,5,10,2,20,0,1,3,1,0,1
+2026-02-06,6537672,Charleston (WV),Samuel Alo,OH,4,7,2,20,1,0,4,1,0,0
+2026-02-06,6537672,Charleston (WV),Mikolaj Daszkiewicz,L,5,0,0,0,0,0,0,1,0,0
+2026-02-06,6537672,Charleston (WV),Conrad Spidsø,OPP,5,25,7,50,1,1,4,13,0,2
+2026-02-06,6537672,Charleston (WV),Yotam Briger,S,4,0,0,0,35,0,1,2,0,0
+2026-02-06,6537672,Charleston (WV),Tymoteusz Zadeberny,OH,4,0,0,0,0,0,2,0,0,0
+2026-02-06,6535850,Roosevelt,Keawe Ayau,,2,5,3,10,0,0,2,6,0,1
+2026-02-06,6535850,Roosevelt,Simone Augugliaro,,3,10,1,19,2,0,1,5,0,0
+2026-02-06,6535850,Roosevelt,Martino Bertagnoli,S,1,1,0,1,5,0,0,0,0,0
+2026-02-06,6535850,Roosevelt,Erik Gonzalez,,1,1,0,1,0,0,0,0,0,0
+2026-02-06,6535850,Roosevelt,Andre Cippiciani,,4,13,2,30,0,0,2,7,0,1
+2026-02-06,6535850,Roosevelt,Kajetan Bieniek,OPP,2,8,5,19,0,0,4,3,0,0
+2026-02-06,6535850,Roosevelt,Braxton McGonigle,,1,0,1,1,0,0,1,0,0,0
+2026-02-06,6535850,Roosevelt,Simone Mondin,,3,0,0,1,4,0,0,12,0,0
+2026-02-06,6535850,Roosevelt,Adrian Gajewski,,4,1,0,3,35,0,5,10,0,1
+2026-02-06,6535850,Roosevelt,Yeban Youn,,1,1,0,1,1,0,0,3,0,0
+2026-02-06,6535850,Roosevelt,Ashton Stage,,4,6,2,10,0,0,2,0,0,1
+2026-02-06,6535850,Roosevelt,Christian Reddaway,,1,1,0,3,0,0,0,0,0,0
+2026-02-06,6535850,Roosevelt,Mark Zmojdzin,OH,2,3,2,9,2,0,2,3,0,0
+2026-02-06,6535850,Roosevelt,Jonathan Stovring,,4,6,0,10,2,0,1,2,0,2
+2026-02-06,6535850,Defiance,Trent Glass,,1,0,0,0,0,0,0,0,0,0
+2026-02-06,6535850,Defiance,Adam Sutton,,4,1,1,4,32,1,1,3,0,0
+2026-02-06,6535850,Defiance,Joshua Blair,,4,1,2,8,0,0,1,4,0,2
+2026-02-06,6535850,Defiance,Zack Baker,,4,1,0,1,1,0,2,0,0,0
+2026-02-06,6535850,Defiance,Vladimir Solovey,,1,0,0,0,1,0,0,0,0,0
+2026-02-06,6535850,Defiance,Matthew Schulte,,4,17,5,31,0,0,4,11,0,2
+2026-02-06,6535850,Defiance,Oneil Alvarez,,4,0,0,2,5,0,0,11,0,0
+2026-02-06,6535850,Defiance,Kaden Burgeson,,4,3,1,10,0,1,3,2,0,1
+2026-02-06,6535850,Defiance,Philippe Meny,,4,12,8,35,0,0,3,4,0,1
+2026-02-06,6535850,Defiance,Thaddeus Setla,,4,8,3,31,1,1,5,8,0,1
+2026-02-06,6535850,Defiance,UNKNOWN Team,,1,1,1,2,0,0,0,0,0,0
+2026-02-06,6537848,Viterbo,,,4,2,5,11,0,0,0,0,0,4
+2026-02-06,6537848,Viterbo,,,3,0,0,0,1,0,2,0,0,0
+2026-02-06,6537848,Viterbo,,,2,0,0,0,0,0,1,0,0,0
+2026-02-06,6537848,Viterbo,,,5,12,12,41,0,1,1,9,0,1
+2026-02-06,6537848,Viterbo,,,1,0,0,0,0,0,0,0,0,0
+2026-02-06,6537848,Viterbo,,,5,10,3,28,17,1,4,8,0,2
+2026-02-06,6537848,Viterbo,,,5,6,1,18,0,0,0,2,1,5
+2026-02-06,6537848,Viterbo,,,5,0,0,0,14,0,3,7,0,0
+2026-02-06,6537848,Viterbo,,,2,1,0,3,0,0,0,0,0,0
+2026-02-06,6537848,Viterbo,,,5,7,7,26,1,2,4,4,0,0
+2026-02-06,6537848,Viterbo,,,5,0,0,0,3,0,1,18,0,0
+2026-02-06,6537848,Viterbo,,,5,4,5,12,1,0,0,1,1,2
+2026-02-06,6537848,Viterbo,,,3,0,0,0,0,0,0,1,0,0
+2026-02-06,6537848,Jamestown,,,5,7,6,26,0,3,4,10,1,1
+2026-02-06,6537848,Jamestown,,,5,7,3,22,2,3,5,6,0,5
+2026-02-06,6537848,Jamestown,,,5,1,5,13,0,0,0,0,0,4
+2026-02-06,6537848,Jamestown,,,5,9,2,18,1,0,5,1,1,5
+2026-02-06,6537848,Jamestown,,,1,0,0,0,0,0,1,0,0,0
+2026-02-06,6537848,Jamestown,,,5,0,0,0,37,1,1,13,0,1
+2026-02-06,6537848,Jamestown,,,3,0,0,0,0,1,1,0,0,0
+2026-02-06,6537848,Jamestown,,,5,0,0,0,2,0,1,6,0,0
+2026-02-06,6537848,Jamestown,,,5,21,8,45,0,0,1,1,1,5
+2026-02-06,6537848,Jamestown,,,1,0,0,0,0,0,0,0,0,0
+2026-02-06,6537848,Jamestown,,,5,0,0,0,8,0,0,4,0,0
+2026-02-06,6537848,Jamestown,,,5,6,1,8,1,0,0,1,0,9
+2026-02-06,6537848,Jamestown,,,5,0,0,0,0,0,0,12,0,0
+2026-02-06,6535189,Barry,Tristan Blake,S,2,1,0,2,15,0,1,3,0,0
+2026-02-06,6535189,Barry,Philip Tein,OH,2,0,1,3,0,0,0,0,0,0
+2026-02-06,6535189,Barry,Zachary Jabr,OH,4,4,6,26,0,0,5,9,0,0
+2026-02-06,6535189,Barry,Bobby Clapp,L,4,0,0,1,1,0,0,5,0,0
+2026-02-06,6535189,Barry,William Phinizy,OH,4,9,7,28,1,1,2,8,0,2
+2026-02-06,6535189,Barry,Jeremy Ferreira,MB,4,4,0,7,0,0,4,1,0,3
+2026-02-06,6535189,Barry,Maddox Gifford,MB,4,5,2,13,1,0,2,1,0,3
+2026-02-06,6535189,Barry,Said Bennaji,S,3,1,1,2,14,1,1,9,0,0
+2026-02-06,6535189,Barry,Travis Potteiger,L,4,0,0,0,0,0,0,1,0,0
+2026-02-06,6535189,Barry,Jacob Strnisa,OH,4,11,7,40,2,2,4,9,0,4
+2026-02-06,6535189,Emmanuel (GA),Greg Bodus,MB,4,1,1,6,29,2,1,9,1,2
+2026-02-06,6535189,Emmanuel (GA),Elek Cumming,OH,3,2,7,15,0,0,0,4,0,0
+2026-02-06,6535189,Emmanuel (GA),Matthieu Bataille,MB,4,4,1,12,3,1,1,6,0,3
+2026-02-06,6535189,Emmanuel (GA),Robert Hege,MB,4,2,1,8,1,1,3,0,0,1
+2026-02-06,6535189,Emmanuel (GA),Josh Staehler,L/DS,4,0,0,0,1,0,0,12,0,0
+2026-02-06,6535189,Emmanuel (GA),Thijs Van der Wal,OH,4,10,5,27,0,1,2,6,0,1
+2026-02-06,6535189,Emmanuel (GA),Aidan Feeney,OH,4,15,4,32,1,3,2,11,0,1
+2026-02-06,6535189,Emmanuel (GA),Luke Wilson,OH,3,7,3,19,1,0,6,5,1,0
+2026-02-06,6535189,Emmanuel (GA),Bo Moore,S,4,0,0,0,0,0,0,0,0,0
+2026-02-06,6535260,Tusculum,Adam Svendsen,OH,1,3,5,11,0,0,0,0,0,2
+2026-02-06,6535260,Tusculum,Morgan Makovec,MB,4,4,1,10,0,2,2,0,1,4
+2026-02-06,6535260,Tusculum,Reef Mathis,OH,4,20,8,46,0,1,0,6,2,1
+2026-02-06,6535260,Tusculum,Aiden Roper,OH,4,5,0,15,0,0,2,4,1,4
+2026-02-06,6535260,Tusculum,Riley Wisniakowski,S,4,0,1,2,34,0,3,12,0,1
+2026-02-06,6535260,Tusculum,Kai Williams,L/DS,1,0,0,0,0,0,1,0,0,0
+2026-02-06,6535260,Tusculum,Ty Keeble,L,4,0,0,0,1,0,0,4,0,0
+2026-02-06,6535260,Tusculum,Caleb Hammann,MB,4,1,1,2,0,0,2,2,2,4
+2026-02-06,6535260,Tusculum,Cooper Sadleir,OH,4,6,3,14,1,0,4,1,0,0
+2026-02-06,6535260,Tusculum,Patrick Gresham,L,4,0,0,0,2,0,0,7,0,0
+2026-02-06,6535260,Lees-McRae,Austin Beaird,OH,4,13,16,37,0,0,1,4,0,2
+2026-02-06,6535260,Lees-McRae,Hayden Connor,L/DS,2,0,0,0,0,0,0,0,0,0
+2026-02-06,6535260,Lees-McRae,Ben Fincham,MB,4,5,1,10,0,2,4,1,0,2
+2026-02-06,6535260,Lees-McRae,Davide Nicolini,OH,4,17,4,34,1,1,4,9,0,5
+2026-02-06,6535260,Lees-McRae,Abdirahman Ahmed,S,4,2,4,8,42,2,8,7,0,2
+2026-02-06,6535260,Lees-McRae,Jadon Ciriacks,OH,4,3,3,17,1,2,4,1,0,0
+2026-02-06,6535260,Lees-McRae,Ben Ratliff-Becher,L/DS,4,0,0,0,2,0,0,10,0,0
+2026-02-06,6535260,Lees-McRae,Evan Harris,MB,4,7,1,15,0,0,2,0,0,6
+2026-02-06,6535369,Princeton,Nolan Kelly,S,4,1,1,5,32,1,1,8,0,4
+2026-02-06,6535369,Princeton,Owen Mellon,OH,4,11,6,34,0,1,3,7,0,3
+2026-02-06,6535369,Princeton,Mason Rice,OH,2,1,1,4,0,0,2,1,0,1
+2026-02-06,6535369,Princeton,Ryan Vena,MB,4,9,3,28,1,2,1,10,0,4
+2026-02-06,6535369,Princeton,Andrew Werner,OH,4,11,3,28,1,1,2,4,1,0
+2026-02-06,6535369,Princeton,Tristan Whitfield,MB,4,6,4,16,1,0,4,3,1,3
+2026-02-06,6535369,Princeton,Ethan Wells,MB,4,0,1,4,0,0,2,0,0,2
+2026-02-06,6535369,Princeton,Roan Alviar,L,4,0,0,0,1,0,0,7,0,0
+2026-02-06,6535369,NJIT,Daniel Latkowski,MB,4,10,2,14,0,1,4,1,0,4
+2026-02-06,6535369,NJIT,Adam Uryniuk,S,1,0,0,0,0,0,0,0,0,0
+2026-02-06,6535369,NJIT,Bruno Figueiredo,S,4,2,2,4,52,1,1,10,0,1
+2026-02-06,6535369,NJIT,Andre Aleixo,OH,4,8,4,32,1,1,4,9,0,0
+2026-02-06,6535369,NJIT,Harrison Girard,OH,3,0,0,0,0,0,2,0,0,0
+2026-02-06,6535369,NJIT,Alex Heins,MB,4,7,4,15,0,0,2,2,2,4
+2026-02-06,6535369,NJIT,Diego Lopez,OH,4,0,0,0,6,0,0,12,0,0
+2026-02-06,6535369,NJIT,Parker Moorhead,OH,1,0,3,7,0,0,0,0,0,0
+2026-02-06,6535369,NJIT,Mateusz Bobkowski,OPP,3,0,0,0,0,0,0,0,0,1
+2026-02-06,6535369,NJIT,Ron Tidhar,L,4,0,0,0,0,0,0,0,0,0
+2026-02-06,6535369,NJIT,Gustavo Chrcanovic,OH,4,4,6,18,0,2,4,11,0,2
+2026-02-06,6535369,NJIT,Wiktor Nowak,MB,4,29,10,56,1,1,2,4,1,5
+2026-02-06,6535611,George Mason,Stef Kins,L,4,0,0,0,0,0,0,5,0,0
+2026-02-06,6535611,George Mason,Jack Lopez,OH,3,2,4,11,1,0,4,4,0,2
+2026-02-06,6535611,George Mason,Derek Nagel,OPP,3,0,0,0,0,0,1,1,0,0
+2026-02-06,6535611,George Mason,Georgi Zahariev,S,4,2,0,2,45,1,3,7,1,3
+2026-02-06,6535611,George Mason,Jackson Herbert,OPP,2,4,1,10,0,0,3,8,0,1
+2026-02-06,6535611,George Mason,Alexander Lillie,MB,4,4,2,11,1,2,2,1,1,2
+2026-02-06,6535611,George Mason,David Hill,MB,1,0,0,0,0,0,1,0,0,0
+2026-02-06,6535611,George Mason,Robby Nardoni,L,4,0,0,1,2,0,0,10,0,0
+2026-02-06,6535611,George Mason,Robert Evangelista,OH,4,16,7,32,0,0,0,3,0,0
+2026-02-06,6535611,George Mason,Aidan Weltin,OH,4,21,5,47,0,3,1,5,1,0
+2026-02-06,6535611,George Mason,Elijah Lazor,MB,4,4,2,10,1,0,0,1,1,4
+2026-02-06,6535611,Manhattan,Jovan Marjanovic,MB,4,8,0,14,0,0,3,1,1,2
+2026-02-06,6535611,Manhattan,Drew Blonski,S,4,2,0,2,41,0,3,5,0,5
+2026-02-06,6535611,Manhattan,Kasen Owens,OH,4,11,4,29,1,2,3,9,0,3
+2026-02-06,6535611,Manhattan,Kai Patchell,OH,4,8,4,16,0,1,3,3,1,7
+2026-02-06,6535611,Manhattan,Logan Mainka,OH,4,0,0,0,0,0,0,0,0,0
+2026-02-06,6535611,Manhattan,Ali'itoa Morrissette,L,4,0,0,1,0,0,0,8,0,0
+2026-02-06,6535611,Manhattan,Blake Perkins,OPP,4,8,2,22,0,1,3,5,0,1
+2026-02-06,6535611,Manhattan,Wojtek Nowak,OH,4,13,6,34,2,2,2,9,0,1
+2026-02-06,6535611,Manhattan,Sam Morreale,OH,2,0,0,0,0,0,0,0,0,0
+2026-02-06,6535694,UMES,Kenyon Haynes,S,2,0,0,1,15,0,1,2,0,0
+2026-02-06,6535694,UMES,Chase Valentine,MB,4,8,2,13,0,2,2,5,1,3
+2026-02-06,6535694,UMES,Andre Mills,OPP,2,4,3,14,1,0,1,2,0,1
+2026-02-06,6535694,UMES,Edward Isaiah Piloton Jr,L,4,0,0,0,0,0,0,3,0,0
+2026-02-06,6535694,UMES,Curtis Tom,S,3,3,2,5,29,3,2,1,0,0
+2026-02-06,6535694,UMES,Marcellus Owens,OH,2,0,0,1,0,0,1,0,0,1
+2026-02-06,6535694,UMES,Nikilas Blumenstock,MB,3,3,0,6,0,0,0,0,1,0
+2026-02-06,6535694,UMES,Joshua Hightower,OH,4,15,3,28,1,2,1,5,0,0
+2026-02-06,6535694,UMES,Jordan Brockman,S,4,0,0,0,1,0,0,10,0,0
+2026-02-06,6535694,UMES,Jaxon Clark,OPP,3,6,2,15,0,1,2,3,0,2
+2026-02-06,6535694,UMES,Tristan Rowley,OH,4,15,1,29,3,5,3,5,0,3
+2026-02-06,6535694,Dominican (NY),Luke Gavin-Ruple,MB,3,2,3,7,0,0,2,0,1,1
+2026-02-06,6535694,Dominican (NY),Andrew Rose,S,1,0,0,0,0,0,1,0,0,1
+2026-02-06,6535694,Dominican (NY),Phinehas Wiley,OH,4,13,7,39,1,1,2,6,0,1
+2026-02-06,6535694,Dominican (NY),Alejandro Miranda,L,4,0,0,0,3,0,0,8,0,0
+2026-02-06,6535694,Dominican (NY),Tommaso Falchi,MB,4,10,0,14,0,2,2,3,0,1
+2026-02-06,6535694,Dominican (NY),Darius Brown,L,2,0,0,0,0,0,0,0,0,0
+2026-02-06,6535694,Dominican (NY),Seth Terry,S,4,2,0,5,35,0,0,9,0,0
+2026-02-06,6535694,Dominican (NY),Ayden Shaw,OH,4,4,4,15,1,0,2,6,1,2
+2026-02-06,6535694,Dominican (NY),Tobias Marandet,MB,2,0,1,1,0,0,1,1,0,1
+2026-02-06,6535694,Dominican (NY),Jackson Shaw,OH,4,12,3,27,1,2,2,7,1,0
+2026-02-06,6535694,Dominican (NY),Dennis Ancheta,L,4,0,0,0,0,0,0,0,0,0
+2026-02-06,6535781,LIU,Dominik Budny,MB,1,0,0,0,0,0,0,0,0,0
+2026-02-06,6535781,LIU,Ike Vernon,OH,2,3,2,6,0,0,1,1,0,1
+2026-02-06,6535781,LIU,Owen Holowecky,S,3,1,0,2,28,1,3,3,0,1
+2026-02-06,6535781,LIU,Agustin Espiga,OH,2,4,2,11,0,2,2,1,0,1
+2026-02-06,6535781,LIU,Drew McNellis,MB,3,4,0,6,0,1,2,3,0,3
+2026-02-06,6535781,LIU,Heston Cabinian,OH,3,9,4,15,1,0,0,1,1,1
+2026-02-06,6535781,LIU,Kale Spencer,OH,3,9,2,20,1,0,0,5,0,0
+2026-02-06,6535781,LIU,Graham Pease,OH,2,1,1,5,0,0,1,2,0,1
+2026-02-06,6535781,LIU,Kristof Kovessy,MB,3,5,0,6,0,0,1,1,2,2
+2026-02-06,6535781,LIU,Slater Fuhrman,L,3,0,0,0,1,0,0,11,0,0
+2026-02-06,6535781,American Int'l,Toreign Foster,OH,1,0,1,2,0,0,1,0,0,1
+2026-02-06,6535781,American Int'l,Jamilson Almeida,OH,3,6,5,15,0,0,0,0,0,2
+2026-02-06,6535781,American Int'l,Dymittry Terra,MB,3,2,3,9,0,0,3,0,0,6
+2026-02-06,6535781,American Int'l,Victor Alamo,OH,1,0,0,1,0,0,0,0,0,0
+2026-02-06,6535781,American Int'l,Fabian Lugo,L/DS,3,0,0,0,1,0,0,11,0,0
+2026-02-06,6535781,American Int'l,Emil Zhmaidziak,OH,2,1,4,12,0,0,0,1,0,1
+2026-02-06,6535781,American Int'l,Armani Anderson,OH,1,4,2,8,0,0,1,2,0,1
+2026-02-06,6535781,American Int'l,Willie Lopez Morales,OH,3,5,7,18,0,1,1,1,0,1
+2026-02-06,6535781,American Int'l,Robert Santana,OH,3,7,2,14,1,0,0,2,0,0
+2026-02-06,6535781,American Int'l,Rian Woods,S,2,0,1,1,13,0,1,2,0,3
+2026-02-06,6535781,American Int'l,Aidan Miller,S,2,1,0,1,10,0,2,3,0,1
+2026-02-06,6535781,American Int'l,JoJo Rosario,L/DS,2,0,0,0,0,0,0,1,0,0
+2026-02-06,6535218,Lindenwood,Amir Grant,MB,3,6,0,7,0,0,2,1,0,0
+2026-02-06,6535218,Lindenwood,Owen Walsh,MB,3,7,1,10,0,5,1,1,0,2
+2026-02-06,6535218,Lindenwood,Luke Kraft,OPP,3,12,1,16,0,2,2,2,0,1
+2026-02-06,6535218,Lindenwood,Brendan Louthain,OH,3,11,4,17,1,1,4,5,1,1
+2026-02-06,6535218,Lindenwood,Lincoln Geist,L,3,0,0,0,2,0,0,1,0,0
+2026-02-06,6535218,Lindenwood,Zach Solomon,S,3,0,0,0,39,5,4,7,0,0
+2026-02-06,6535218,Lindenwood,Caden Whiteside,OH,3,7,2,12,0,1,4,0,1,1
+2026-02-06,6535218,Lindenwood,Brendan Schoeberl,L,3,0,0,0,0,0,0,0,0,0
+2026-02-06,6535218,Lewis,Cameron Hoying,S,2,2,1,3,1,0,0,0,0,0
+2026-02-06,6535218,Lewis,Cole Sweitzer,OH,3,6,0,12,0,0,1,0,0,0
+2026-02-06,6535218,Lewis,Piotr Wymoczyl,MB,3,2,1,7,0,0,0,0,0,2
+2026-02-06,6535218,Lewis,Diego Estrada,S,3,0,0,1,17,1,2,2,1,2
+2026-02-06,6535218,Lewis,Daniel Haber,OH,3,8,4,16,1,0,1,3,0,0
+2026-02-06,6535218,Lewis,Tyler Walenga,OH,2,0,0,1,0,0,0,0,0,0
+2026-02-06,6535218,Lewis,Nico Paula,L,3,0,0,0,1,0,0,4,0,0
+2026-02-06,6535218,Lewis,Josh Weyerhaeuser,OPP,3,2,0,4,0,0,0,1,0,1
+2026-02-06,6535218,Lewis,Gauthier Brozak,OH,2,1,4,5,0,0,1,0,0,2
+2026-02-06,6535218,Lewis,Deyan Todorov,OH,1,1,1,4,0,1,1,0,0,0
+2026-02-06,6535218,Lewis,Tyler Vasquez,L,3,0,0,0,0,0,0,0,0,0
+2026-02-06,6535242,Purdue Fort Wayne,Hunter Hopkins,S,3,3,1,5,29,0,2,4,0,3
+2026-02-06,6535242,Purdue Fort Wayne,Andrew Mayer,L,3,0,0,0,3,0,0,5,0,0
+2026-02-06,6535242,Purdue Fort Wayne,Carlo Huisden,OH,3,12,5,32,2,1,2,6,0,5
+2026-02-06,6535242,Purdue Fort Wayne,Kaden Fosdick,MB,3,3,0,3,0,3,2,1,0,7
+2026-02-06,6535242,Purdue Fort Wayne,Casey Lyons,OPP,3,6,2,12,0,0,0,1,1,3
+2026-02-06,6535242,Purdue Fort Wayne,Logan Muir,OPP,3,5,3,11,0,1,3,3,0,2
+2026-02-06,6535242,Purdue Fort Wayne,Ethan Skalski,OPP,1,2,1,5,0,0,0,1,0,0
+2026-02-06,6535242,Purdue Fort Wayne,Owen Banner,OPP,3,7,1,12,2,1,2,5,0,1
+2026-02-06,6535242,Northern Ky.,Trace Klausing,L,2,0,0,0,1,0,0,2,0,0
+2026-02-06,6535242,Northern Ky.,Devlin Biggs,OH,2,4,1,13,1,0,2,1,0,2
+2026-02-06,6535242,Northern Ky.,Nick Whitley,S,2,1,0,3,6,0,0,3,0,1
+2026-02-06,6535242,Northern Ky.,Adam Blair,MB,3,5,0,7,0,0,2,1,0,0
+2026-02-06,6535242,Northern Ky.,Leo Trespeces-Winck,OH,1,0,0,0,0,0,0,0,0,0
+2026-02-06,6535242,Northern Ky.,Juanmarco Diaz,OH,3,6,3,20,2,0,0,7,0,0
+2026-02-06,6535242,Northern Ky.,Grant Simer,OPP,1,2,3,7,0,0,0,2,0,0
+2026-02-06,6535242,Northern Ky.,Chase Alyea,MB,3,0,3,4,0,0,2,0,0,2
+2026-02-06,6535242,Northern Ky.,Matt Cosgrove,OH,2,3,1,6,0,0,0,3,0,0
+2026-02-06,6535242,Northern Ky.,Zach Jarboe,OH,3,0,0,0,1,0,0,1,0,0
+2026-02-06,6535242,Northern Ky.,Drew Palmer,OH,1,1,1,2,0,0,0,1,0,0
+2026-02-06,6535242,Northern Ky.,Ryan Peterson,MB,2,0,2,6,0,0,1,2,1,1
+2026-02-06,6535242,Northern Ky.,Kyle Saurer,S,2,1,1,3,12,0,1,1,0,0
+2026-02-06,6535242,Northern Ky.,Will McElveen,S,1,0,4,6,0,0,1,0,0,0
+2026-02-06,6535242,Northern Ky.,Griffin Wheatley,OH,1,2,2,5,0,1,1,0,0,1
+2026-02-06,6535337,Barton,Sammy DeBilzan,S,5,2,0,5,34,2,1,11,0,1
+2026-02-06,6535337,Barton,Miguel Smurl,OH,3,0,0,0,0,0,0,0,0,0
+2026-02-06,6535337,Barton,Abel Davalos,OH,3,0,0,0,0,0,0,1,0,0
+2026-02-06,6535337,Barton,Ryan Geraci,MB,5,7,3,14,0,2,4,0,2,2
+2026-02-06,6535337,Barton,Ian Ford,S,2,1,1,2,12,1,1,3,0,0
+2026-02-06,6535337,Barton,Lawson Hink,OH,5,16,6,40,0,1,2,3,0,1
+2026-02-06,6535337,Barton,Miles Weaver,OH,3,1,0,3,0,1,2,0,0,0
+2026-02-06,6535337,Barton,Jose Ruiz,L,5,0,0,0,3,0,0,10,0,0
+2026-02-06,6535337,Barton,Luke Deppe,OH,5,11,7,26,0,0,4,6,0,1
+2026-02-06,6535337,Barton,Cooper Edwards,OH,5,0,0,0,0,0,0,1,0,0
+2026-02-06,6535337,Barton,Jacob Martinez,OH,5,12,8,36,0,1,2,12,0,0
+2026-02-06,6535337,Barton,Logan Patterson,MB,5,3,3,10,0,0,2,0,0,1
+2026-02-06,6535337,Fort Valley St.,Taviian Martin,MB,5,11,5,33,2,1,3,4,2,0
+2026-02-06,6535337,Fort Valley St.,Jeremy Jacob Gray,,5,3,0,9,1,0,2,3,0,0
+2026-02-06,6535337,Fort Valley St.,Keaton Long,,3,3,2,7,0,0,1,1,1,0
+2026-02-06,6535337,Fort Valley St.,Muhammad Mbaye,,4,4,2,8,0,0,3,2,0,2
+2026-02-06,6535337,Fort Valley St.,Jonathan Matthews,OH,1,0,0,0,0,0,0,0,0,0
+2026-02-06,6535337,Fort Valley St.,Jaeden Barnes,,1,0,0,0,0,0,0,1,0,0
+2026-02-06,6535337,Fort Valley St.,Constantine Ononye,,5,0,0,0,1,0,0,14,0,0
+2026-02-06,6535337,Fort Valley St.,Jamari Griffin,,4,4,2,7,0,0,1,0,0,0
+2026-02-06,6535337,Fort Valley St.,Jeremyah Gaston,,3,1,0,2,23,0,0,6,1,2
+2026-02-06,6535337,Fort Valley St.,Isaiah Fedd,OH,5,26,8,50,2,3,6,10,0,2
+2026-02-06,6535337,Fort Valley St.,Logan Eaton,,3,0,0,0,8,0,0,1,0,0
+2026-02-06,6535337,Fort Valley St.,De'vonte Payton,OPP,4,2,2,5,1,0,1,3,1,3
+2026-02-06,6535337,Fort Valley St.,Logan Rogers,,4,4,4,15,17,0,3,7,0,1
+2026-02-06,6535411,Ball St.,Braydon Savitski-Lynde,MB,3,6,2,10,1,0,0,0,1,3
+2026-02-06,6535411,Ball St.,Ryan Louis,OPP,3,7,1,15,1,1,2,1,0,2
+2026-02-06,6535411,Ball St.,Victor Scherer,L,3,0,0,0,1,0,0,5,0,0
+2026-02-06,6535411,Ball St.,Marty Canavan,OPP,1,1,0,4,0,0,0,0,0,0
+2026-02-06,6535411,Ball St.,Adir Ben Shloosh,L,3,0,0,0,0,0,0,0,0,0
+2026-02-06,6535411,Ball St.,Wil Basilio,OH,3,5,4,13,0,0,1,5,0,2
+2026-02-06,6535411,Ball St.,Lucas Machado,S,3,3,2,6,31,0,2,5,0,2
+2026-02-06,6535411,Ball St.,Tyler Windt,OH,1,0,0,0,0,0,1,0,0,0
+2026-02-06,6535411,Ball St.,Will Patterson,MB,3,6,0,12,1,1,0,1,0,2
+2026-02-06,6535411,Ball St.,Patrick Rogers,OH,3,11,3,26,1,4,2,7,0,0
+2026-02-06,6535411,Queens (NC),Chance Shampine,OH,3,3,7,18,0,1,3,5,0,0
+2026-02-06,6535411,Queens (NC),Caden Ledbetter,MB,1,0,0,1,0,0,0,0,0,0
+2026-02-06,6535411,Queens (NC),Carson Strawbridge,OH,1,1,0,3,0,0,0,0,0,0
+2026-02-06,6535411,Queens (NC),Connor Dell,OPP,1,1,1,2,0,0,0,0,0,0
+2026-02-06,6535411,Queens (NC),Reed Shuey,MB,3,6,0,11,0,0,1,1,0,1
+2026-02-06,6535411,Queens (NC),Roger Fredrickson,OH,1,0,0,0,0,0,0,0,0,0
+2026-02-06,6535411,Queens (NC),Jack Anderson,S,2,0,0,0,1,0,0,1,0,0
+2026-02-06,6535411,Queens (NC),Casey Maas,OH,3,6,2,15,2,0,1,5,1,0
+2026-02-06,6535411,Queens (NC),Kaden Saurer,OH,3,17,4,31,0,1,3,5,0,0
+2026-02-06,6535411,Queens (NC),Chris Peters,OH,3,0,0,0,1,0,0,2,0,0
+2026-02-06,6535411,Queens (NC),Caleb Williams,OPP,1,0,0,0,1,0,1,0,0,0
+2026-02-06,6535411,Queens (NC),Britton Skousen,L/DS,3,0,0,0,1,0,0,2,0,0
+2026-02-06,6535411,Queens (NC),Nathan Vaupel,MB,3,2,2,5,0,0,1,3,0,0
+2026-02-06,6535411,Queens (NC),Charlie Podgorny,S,3,2,0,3,29,0,3,5,0,1
+2026-02-06,6535441,Harvard,Quinn Bishop,OH,3,10,2,21,2,0,4,4,0,2
+2026-02-06,6535441,Harvard,Sawyer Nichols,OH,3,9,4,24,1,0,3,4,0,2
+2026-02-06,6535441,Harvard,Owen Woolbert,MB,3,8,0,14,0,1,2,1,0,3
+2026-02-06,6535441,Harvard,Zach Berty,OH,3,5,2,14,2,4,5,5,0,0
+2026-02-06,6535441,Harvard,Brian Thomas,MB,3,8,2,11,0,0,1,3,0,1
+2026-02-06,6535441,Harvard,Adrian Shevchuk,S,3,3,1,6,32,1,0,6,0,0
+2026-02-06,6535441,Harvard,Julian Hong,OH,1,0,0,0,0,0,0,0,0,0
+2026-02-06,6535441,Harvard,Eric Su,L,2,0,0,0,0,0,1,1,0,0
+2026-02-06,6535441,Harvard,Thomas Phung,L,3,0,0,0,3,0,0,4,0,0
+2026-02-06,6535441,Merrimack,Nick Tidik,MB,3,2,1,6,0,1,1,1,0,0
+2026-02-06,6535441,Merrimack,Kyle Standage,L,3,0,0,1,1,0,0,5,0,0
+2026-02-06,6535441,Merrimack,Reece Lindstrom,S,3,1,1,3,18,0,0,7,0,1
+2026-02-06,6535441,Merrimack,Max Tkachev,OH,3,7,4,22,0,0,2,2,1,0
+2026-02-06,6535441,Merrimack,Kyle Wagner,L,1,0,0,0,0,0,0,0,0,0
+2026-02-06,6535441,Merrimack,Blake Taschner,S,3,3,7,16,0,1,0,5,0,0
+2026-02-06,6535441,Merrimack,Dallas Birkenbeuel,OH,3,11,8,27,0,0,2,5,0,1
+2026-02-06,6535441,Merrimack,Jack Johnson,MB,3,1,1,5,0,0,0,1,0,2
+2026-02-06,6535525,Sacred Heart,Jack Krausz,OH,2,1,1,6,0,0,0,1,0,0
+2026-02-06,6535525,Sacred Heart,Ivo Dubs,OPP,3,9,5,22,0,0,2,1,0,2
+2026-02-06,6535525,Sacred Heart,Jaron Popp,OH,3,5,0,6,0,0,4,0,0,0
+2026-02-06,6535525,Sacred Heart,Aleksa Mandic,OH,3,8,1,18,1,0,4,7,0,1
+2026-02-06,6535525,Sacred Heart,Gian Paolo Pido,L,3,0,0,0,0,0,0,0,0,0
+2026-02-06,6535525,Sacred Heart,Harryzen Soares,L,3,0,0,0,0,0,0,6,0,0
+2026-02-06,6535525,Sacred Heart,Armaan Dosanjh,S,3,0,0,1,36,0,1,1,0,1
+2026-02-06,6535525,Sacred Heart,Carter Lyons,OPP,3,0,0,0,0,0,0,1,0,0
+2026-02-06,6535525,Sacred Heart,Austin Buchanan,S,3,4,2,8,0,0,5,2,0,4
+2026-02-06,6535525,Sacred Heart,Petr Beranek,OH,3,12,3,18,1,0,1,0,0,1
+2026-02-06,6535525,Sacred Heart,Brennan Hoelperl,S,3,0,0,0,0,0,1,0,0,0
+2026-02-06,6535525,St. Thomas Aquinas,Bas van Deventer,L,3,0,0,0,0,0,0,0,0,0
+2026-02-06,6535525,St. Thomas Aquinas,Alan Santiago,OH,3,3,2,11,1,0,0,3,0,1
+2026-02-06,6535525,St. Thomas Aquinas,David Weiss,MB,3,2,4,7,0,1,0,1,0,4
+2026-02-06,6535525,St. Thomas Aquinas,Santiago Valenca,OH,1,1,0,1,0,0,0,0,0,0
+2026-02-06,6535525,St. Thomas Aquinas,Joaquin La Jara,S,1,0,0,0,3,0,1,1,0,0
+2026-02-06,6535525,St. Thomas Aquinas,Ivaylo Todorov,L,3,0,0,0,2,0,0,3,0,0
+2026-02-06,6535525,St. Thomas Aquinas,Marcus Franck,S,3,0,0,2,28,0,2,5,0,0
+2026-02-06,6535525,St. Thomas Aquinas,Jakob Schwarz,OPP,3,10,5,24,0,2,3,2,0,2
+2026-02-06,6535525,St. Thomas Aquinas,Kyran Versteegen,OH,3,17,3,23,2,1,3,6,0,3
+2026-02-06,6535525,St. Thomas Aquinas,Luis Grath,MB,3,6,0,6,1,0,3,0,1,2
+2026-02-06,6535648,McKendree,Rolen Lively,MB,3,3,1,5,0,0,1,2,0,2
+2026-02-06,6535648,McKendree,Nathan Flayter,S,3,0,0,4,21,0,2,7,0,1
+2026-02-06,6535648,McKendree,Bryce Wetjen,OH,3,2,5,16,0,0,5,5,0,2
+2026-02-06,6535648,McKendree,Sam Hoskin,OH,3,10,3,24,2,0,3,5,0,1
+2026-02-06,6535648,McKendree,Will Klimek,MB,3,2,2,8,0,0,0,0,0,2
+2026-02-06,6535648,McKendree,Yadiel Diaz,L/DS,3,0,0,0,1,0,0,7,0,0
+2026-02-06,6535648,McKendree,Jack Morikawa,S,3,0,0,0,0,0,0,0,0,0
+2026-02-06,6535648,McKendree,Boone Felts,OH,3,0,0,0,0,0,1,0,0,0
+2026-02-06,6535648,McKendree,Tyler Tripp,L,3,11,4,29,0,0,3,1,0,1
+2026-02-06,6535648,Loyola Chicago,Josh Schellinger,OH,3,11,3,18,0,0,1,10,0,2
+2026-02-06,6535648,Loyola Chicago,Daniel Fabikovic,OH,3,8,1,18,1,0,1,9,0,1
+2026-02-06,6535648,Loyola Chicago,Aidan Klein,MB,3,12,2,17,0,0,3,0,0,2
+2026-02-06,6535648,Loyola Chicago,Lukas Anderson,OPP,3,0,0,0,0,1,2,0,0,0
+2026-02-06,6535648,Loyola Chicago,JJ Sowa,L,3,0,0,0,1,0,0,8,0,0
+2026-02-06,6535648,Loyola Chicago,Oskar Berg Mikkelsen,MB,3,0,1,2,1,1,1,0,1,1
+2026-02-06,6535648,Loyola Chicago,Ayden DesLauriers,OH,2,0,0,0,0,0,1,1,0,0
+2026-02-06,6535648,Loyola Chicago,Aleksandar Sosa,OPP,3,10,4,31,1,0,4,1,0,0
+2026-02-06,6535648,Loyola Chicago,Alex Smits Van Oyen,S,3,1,0,1,36,0,3,7,0,0
+2026-02-06,6535684,Rockhurst,Tyler Zippay,S,5,1,1,2,45,5,4,2,0,2
+2026-02-06,6535684,Rockhurst,Shay Spadaro,OH,5,19,8,39,1,1,4,4,0,6
+2026-02-06,6535684,Rockhurst,Will Sutphen,MB,1,0,0,0,0,0,0,0,0,0
+2026-02-06,6535684,Rockhurst,Nathan Jacques,S,3,0,0,1,7,0,0,1,0,0
+2026-02-06,6535684,Rockhurst,Ryan Collins,L,5,0,0,0,2,0,0,2,0,0
+2026-02-06,6535684,Rockhurst,Jackson Daugherty,L,5,0,0,0,0,0,0,3,0,0
+2026-02-06,6535684,Rockhurst,Daniel Mekonen,MB,1,0,1,1,0,0,0,0,0,0
+2026-02-06,6535684,Rockhurst,Bailey McCue,L,1,0,0,0,0,0,1,0,0,0
+2026-02-06,6535684,Rockhurst,Trent Massey,OH,5,5,3,13,1,0,0,8,0,2
+2026-02-06,6535684,Rockhurst,Quentin Huhman,OH,5,24,9,43,1,0,3,3,0,3
+2026-02-06,6535684,Rockhurst,Aron DeRoy,MB,5,10,1,15,0,0,0,4,0,5
+2026-02-06,6535684,Rockhurst,Wesley Yusk,MB,4,1,1,6,0,1,2,0,0,5
+2026-02-06,6535684,Park (MO),Rodrigo Macedo,,5,0,0,0,2,0,0,1,0,0
+2026-02-06,6535684,Park (MO),Murillo Silva,,5,24,6,36,1,2,4,6,2,1
+2026-02-06,6535684,Park (MO),Felipe Machado,,4,0,0,0,0,0,2,1,0,0
+2026-02-06,6535684,Park (MO),Adrian Figueroa,,5,19,7,39,0,0,2,6,1,2
+2026-02-06,6535684,Park (MO),Umberto Caleca,,4,1,0,1,15,0,0,3,0,1
+2026-02-06,6535684,Park (MO),Leonardo Maldonado,,4,5,2,12,2,1,0,1,1,1
+2026-02-06,6535684,Park (MO),Jovan Nikolic,,4,1,0,1,38,0,0,8,0,2
+2026-02-06,6535684,Park (MO),Vernon Castillo,,1,0,0,0,0,0,1,0,0,0
+2026-02-06,6535684,Park (MO),Ignacio Pedemonte,,5,0,0,0,0,0,0,0,0,0
+2026-02-06,6535684,Park (MO),Kaabeche Abdelmouaiz,,2,5,2,9,0,0,5,2,0,1
+2026-02-06,6535684,Park (MO),Moises Ortiz,,5,5,2,8,1,0,2,2,1,6
+2026-02-06,6535684,Park (MO),Mihailo Ivanovic,,5,7,1,12,3,2,1,2,1,2
+2026-02-06,6535740,Penn St.,Jaxon Herr,S,3,3,0,3,21,0,0,4,0,2
+2026-02-06,6535740,Penn St.,Ryan Merk,L,3,0,0,0,3,0,0,11,0,0
+2026-02-06,6535740,Penn St.,Tristan Hassell,OPP,3,3,0,5,0,0,0,1,0,1
+2026-02-06,6535740,Penn St.,Owen Rose,MB,3,3,2,8,0,0,5,4,1,3
+2026-02-06,6535740,Penn St.,Jaidyn Bethel,OH,3,6,2,13,0,1,4,7,0,1
+2026-02-06,6535740,Penn St.,Gaige Gabriel,MB,3,5,1,9,2,1,3,1,0,3
+2026-02-06,6535740,Penn St.,Sean Harvey,OH,3,9,5,24,1,0,0,6,1,2
+2026-02-06,6535740,Penn St.,Matthew Luoma,OH,3,7,4,18,1,0,0,5,0,2
+2026-02-06,6535740,Penn St.,Michael Schwob,S,3,0,0,0,5,0,1,1,0,0
+2026-02-06,6535740,Saint Francis,Brady Stump,OH,3,12,6,27,0,0,4,5,1,0
+2026-02-06,6535740,Saint Francis,Brayden Kuruzovich,S,2,0,0,0,4,0,1,2,0,0
+2026-02-06,6535740,Saint Francis,Derek Piatek,OH,1,0,0,0,0,0,1,0,0,0
+2026-02-06,6535740,Saint Francis,Cole Dorn,OH,3,3,7,24,0,0,3,7,1,1
+2026-02-06,6535740,Saint Francis,Nathan Zini,OPP,2,3,3,12,1,0,0,1,0,1
+2026-02-06,6535740,Saint Francis,Richard Kaminski,L,3,0,0,0,0,0,0,3,0,0
+2026-02-06,6535740,Saint Francis,Kyle Charles,S,3,1,0,1,19,0,3,1,0,1
+2026-02-06,6535740,Saint Francis,Sam Lane,MB,3,1,0,7,0,0,0,1,0,1
+2026-02-06,6535740,Saint Francis,Jack Wolgemuth,L,3,0,0,0,2,0,0,4,0,0
+2026-02-06,6535740,Saint Francis,Brayden Gall,MB,3,3,2,8,0,0,1,0,0,2
+2026-02-06,6535740,Saint Francis,Nicholas Lynch,MB,2,5,2,13,0,0,1,0,0,0
+2026-02-06,6535740,Saint Francis,Jackson Decker,OH,1,1,0,3,0,0,2,2,0,2
+2026-02-06,6535759,Central St. (OH),Prince Michael Trimuel,MB,3,1,1,3,0,0,1,0,0,3
+2026-02-06,6535759,Central St. (OH),Preston Smith,OH,5,10,3,24,1,0,2,8,0,0
+2026-02-06,6535759,Central St. (OH),Jayden Durrah,OH,1,0,0,0,0,0,1,0,0,0
+2026-02-06,6535759,Central St. (OH),Deegan Symes,OH,1,0,2,2,0,0,0,0,0,0
+2026-02-06,6535759,Central St. (OH),Amir Taylor,MB,4,7,3,11,0,0,2,2,0,2
+2026-02-06,6535759,Central St. (OH),Benjamin Latham,L,5,0,0,0,2,0,0,19,0,0
+2026-02-06,6535759,Central St. (OH),Jaedyn Harris,OH,5,14,8,37,2,2,6,2,1,2
+2026-02-06,6535759,Central St. (OH),Bradley Patrick,S,5,2,0,6,44,1,0,3,0,3
+2026-02-06,6535759,Central St. (OH),Toulmin Williams IV,MB,5,12,3,25,1,2,1,5,0,3
+2026-02-06,6535759,Central St. (OH),Adam Sheppard,S,3,0,0,0,2,0,0,0,0,0
+2026-02-06,6535759,Central St. (OH),Simon Falayi,MB,5,13,3,20,0,1,5,1,0,2
+2026-02-06,6535759,D'Youville,Dempsey Ptaszkiewicz,MB,5,6,1,14,1,0,1,5,4,3
+2026-02-06,6535759,D'Youville,Luk Markwardt,OH,3,4,5,16,2,1,4,1,1,0
+2026-02-06,6535759,D'Youville,Ty Parker,MB,5,10,2,17,0,1,5,0,1,2
+2026-02-06,6535759,D'Youville,Samuel Pizarro-amaya,OPP,3,7,1,12,0,0,4,5,0,1
+2026-02-06,6535759,D'Youville,Alex Lin,L,2,0,0,0,0,0,0,0,0,0
+2026-02-06,6535759,D'Youville,Andrew Haber,S,3,0,1,1,22,1,1,4,0,0
+2026-02-06,6535759,D'Youville,Skyler Tutor,OH,4,6,5,16,0,1,1,0,0,1
+2026-02-06,6535759,D'Youville,Cleveland Brown Jr,L,5,1,0,1,2,0,0,13,0,0
+2026-02-06,6535759,D'Youville,Ethan Robinson,OH,5,17,5,38,3,0,2,4,1,3
+2026-02-06,6535759,D'Youville,Deeraj Varma,OH,3,6,2,13,1,0,0,2,0,0
+2026-02-06,6535759,D'Youville,Peyton Planz,S,3,5,0,5,25,0,3,4,0,2
+2026-02-06,6535759,D'Youville,Andrew Vensko,S,1,0,0,0,1,0,0,1,0,0
+2026-02-06,6535569,Graceland (IA),,,2,0,1,2,0,0,0,0,0,0
+2026-02-06,6535569,Graceland (IA),,,5,0,0,0,2,0,0,8,0,0
+2026-02-06,6535569,Graceland (IA),,,5,7,2,28,0,0,0,8,0,1
+2026-02-06,6535569,Graceland (IA),,,5,0,0,0,20,2,1,11,0,0
+2026-02-06,6535569,Graceland (IA),,,5,0,0,1,9,1,1,7,0,0
+2026-02-06,6535569,Graceland (IA),,,4,4,3,12,1,0,0,1,0,2
+2026-02-06,6535569,Graceland (IA),,,5,12,5,32,0,0,0,0,0,2
+2026-02-06,6535569,Graceland (IA),,,4,0,0,0,1,0,0,4,0,0
+2026-02-06,6535569,Graceland (IA),,,4,0,0,1,0,0,3,0,0,0
+2026-02-06,6535569,Graceland (IA),,,1,0,0,0,0,0,0,0,0,0
+2026-02-06,6535569,Graceland (IA),,,3,2,3,13,1,0,0,2,2,2
+2026-02-06,6535569,Graceland (IA),,,5,3,3,9,0,1,0,2,0,3
+2026-02-06,6535569,Graceland (IA),,,5,3,3,11,0,0,0,0,0,4
+2026-02-06,6535569,Graceland (IA),,,2,3,2,12,0,0,0,2,1,0
+2026-02-06,6535569,Graceland (IA),,,4,0,0,1,0,0,1,2,0,0
+2026-02-06,6535569,Graceland (IA),,,2,1,0,1,0,0,2,0,0,0
+2026-02-06,6535569,Southwest Baptist,,,5,0,0,0,5,0,1,27,0,0
+2026-02-06,6535569,Southwest Baptist,,,3,2,4,14,0,0,0,1,0,1
+2026-02-06,6535569,Southwest Baptist,,,3,0,0,2,13,0,0,4,0,0
+2026-02-06,6535569,Southwest Baptist,,,5,2,3,10,0,1,2,7,0,0
+2026-02-06,6535569,Southwest Baptist,,,5,0,0,1,46,0,3,13,0,0
+2026-02-06,6535569,Southwest Baptist,,,5,20,9,46,0,1,6,3,0,0
+2026-02-06,6535569,Southwest Baptist,,,4,4,4,14,0,0,1,0,0,0
+2026-02-06,6535569,Southwest Baptist,,,5,29,8,50,0,3,5,0,1,2
+2026-02-06,6535569,Southwest Baptist,,,5,3,2,8,0,2,2,3,1,1
+2026-02-06,6535569,Southwest Baptist,,,5,6,3,13,0,0,4,1,1,2
+2026-02-06,6537755,Maryville (MO),Luke Martinez,MB,4,7,2,12,1,1,2,1,1,5
+2026-02-06,6537755,Maryville (MO),Tristan Benbow,MB,4,7,1,11,2,0,1,0,0,1
+2026-02-06,6537755,Maryville (MO),AJ Robateau,MB,2,6,0,7,0,0,1,1,0,1
+2026-02-06,6537755,Maryville (MO),Tyler Sobieralski,OH,1,1,1,2,0,0,0,0,0,0
+2026-02-06,6537755,Maryville (MO),Ethan Tran,OPP,5,1,0,5,20,0,2,4,0,2
+2026-02-06,6537755,Maryville (MO),Alex Engles,L/DS,1,0,0,2,0,0,0,1,0,0
+2026-02-06,6537755,Maryville (MO),Makai Nzioki,OPP,5,13,5,26,0,0,2,5,0,2
+2026-02-06,6537755,Maryville (MO),Zac Clark,L,4,0,0,0,0,0,0,9,0,0
+2026-02-06,6537755,Maryville (MO),Jayden Rookhuyzen,OH,5,5,5,21,2,1,1,4,0,3
+2026-02-06,6537755,Maryville (MO),Jake Usher,S,4,3,1,8,31,0,2,1,0,0
+2026-02-06,6537755,Maryville (MO),Makai Scott,OH,4,15,7,34,2,1,1,6,0,1
+2026-02-06,6537755,Maryville (MO),Peter Soczewka,OH,3,4,3,9,0,0,0,2,0,1
+2026-02-06,6537755,Cumberland (TN),Kaden Kuehler,,5,1,1,12,45,0,2,3,0,1
+2026-02-06,6537755,Cumberland (TN),Francesco Corradini,,5,3,0,8,0,2,1,3,0,4
+2026-02-06,6537755,Cumberland (TN),Nage Hendrickson,,5,10,9,32,0,1,3,5,0,5
+2026-02-06,6537755,Cumberland (TN),Frederick Amegbletor,,5,4,1,8,1,0,5,4,0,4
+2026-02-06,6537755,Cumberland (TN),Joao Infante,,5,22,6,40,1,1,3,5,0,2
+2026-02-06,6537755,Cumberland (TN),Zendai Richards,,5,12,4,28,0,0,1,2,2,0
+2026-02-06,6537755,Cumberland (TN),Alexander Heuer,,5,0,0,1,2,0,0,7,0,0
+2026-02-06,6537849,Dordt,,,3,0,0,0,17,0,2,0,0,0
+2026-02-06,6537849,Dordt,,,3,7,5,16,2,8,3,9,0,1
+2026-02-06,6537849,Dordt,,,3,7,2,19,1,0,1,2,0,3
+2026-02-06,6537849,Dordt,,,1,0,0,0,1,0,0,1,0,0
+2026-02-06,6537849,Dordt,,,3,9,0,11,0,0,0,0,2,3
+2026-02-06,6537849,Dordt,,,3,5,0,11,0,0,0,0,0,2
+2026-02-06,6537849,Dordt,,,3,0,0,0,1,1,2,4,0,0
+2026-02-06,6537849,Dordt,,,3,0,0,0,3,1,2,13,0,0
+2026-02-06,6537849,Dordt,,,3,7,1,11,0,0,0,0,0,0
+2026-02-06,6537849,Dordt,,,3,0,0,1,13,3,0,2,0,0
+2026-02-06,6537849,Dordt,,,3,5,1,13,0,0,0,3,0,1
+2026-02-06,6537849,Jamestown,,,3,5,2,13,0,0,0,5,1,2
+2026-02-06,6537849,Jamestown,,,3,1,1,5,0,0,0,1,0,2
+2026-02-06,6537849,Jamestown,,,2,0,0,3,0,0,0,0,0,0
+2026-02-06,6537849,Jamestown,,,3,3,4,11,1,1,0,4,0,2
+2026-02-06,6537849,Jamestown,,,3,0,1,1,9,1,0,4,0,0
+2026-02-06,6537849,Jamestown,,,2,0,0,0,0,2,1,1,0,0
+2026-02-06,6537849,Jamestown,,,3,0,0,0,0,0,0,2,0,0
+2026-02-06,6537849,Jamestown,,,3,4,7,27,0,0,2,0,1,0
+2026-02-06,6537849,Jamestown,,,2,0,1,4,1,0,1,0,0,0
+2026-02-06,6537849,Jamestown,,,2,0,0,0,3,0,0,2,0,0
+2026-02-06,6537849,Jamestown,,,1,0,0,0,0,0,0,0,0,0
+2026-02-06,6537849,Jamestown,,,3,0,0,2,0,1,1,0,0,2
+2026-02-06,6537849,Jamestown,,,1,0,0,1,0,0,0,0,0,0
+2026-02-06,6537849,Jamestown,,,2,0,0,0,0,0,0,0,0,0
+2026-02-06,6535657,Stanford,Evan Porter,L/DS,3,0,0,0,0,0,0,7,0,0
+2026-02-06,6535657,Stanford,Carson Kneisl,OH,3,0,0,1,0,0,1,0,0,0
+2026-02-06,6535657,Stanford,Theo Snoey,OH,3,12,3,24,0,0,4,4,0,1
+2026-02-06,6535657,Stanford,Jacob Little-Phillips,S,2,0,0,0,0,0,2,1,0,0
+2026-02-06,6535657,Stanford,Alex Rottman,OH,3,8,5,20,0,1,2,4,0,6
+2026-02-06,6535657,Stanford,Moses Wagner,OPP,3,11,2,19,0,0,1,4,0,4
+2026-02-06,6535657,Stanford,Ryan DuRoss,OH,3,0,0,0,0,0,2,0,0,0
+2026-02-06,6535657,Stanford,Kaumana Carreira,MB,3,2,0,5,1,0,1,0,1,6
+2026-02-06,6535657,Stanford,Luke Morrison,OPP,1,0,0,0,0,0,1,0,0,0
+2026-02-06,6535657,Stanford,Luke McFall,MB,3,8,0,12,0,0,4,0,0,3
+2026-02-06,6535657,Stanford,Theoren Brouillette,S,3,1,0,2,40,0,0,3,0,0
+2026-02-06,6535657,Jessup,Riley Petesch,OPP,2,0,0,0,0,0,0,0,0,0
+2026-02-06,6535657,Jessup,Rayphe Froese,OH,1,0,0,0,0,0,0,0,0,0
+2026-02-06,6535657,Jessup,Jan Lopuch,OH,3,11,8,32,1,1,4,5,0,2
+2026-02-06,6535657,Jessup,Logan Marks,L,3,0,0,0,2,0,0,8,0,0
+2026-02-06,6535657,Jessup,Clement Osahon Jr.,OPP,3,7,1,15,0,0,3,1,0,2
+2026-02-06,6535657,Jessup,Chase Schwab,MB,1,0,0,0,0,0,0,0,0,0
+2026-02-06,6535657,Jessup,Jacob Knudsen,OH,3,8,5,17,1,0,3,3,0,1
+2026-02-06,6535657,Jessup,Jonas Mueller,OH,3,7,3,13,0,0,0,4,0,0
+2026-02-06,6535657,Jessup,Owen Henning,MB,3,3,3,13,0,0,3,1,1,1
+2026-02-06,6535657,Jessup,Colin Marks,S,3,2,0,4,33,0,2,1,0,2
+2026-02-06,6535916,CSUN,Joao Favarim,MB,3,4,1,6,0,0,1,0,0,1
+2026-02-06,6535916,CSUN,Noah Douphner,OH,3,0,1,1,0,0,0,0,0,0
+2026-02-06,6535916,CSUN,Braden Pool-Harris,L,3,0,0,0,0,0,0,0,0,0
+2026-02-06,6535916,CSUN,Grayson Albers,OH,3,6,0,9,0,1,1,0,0,2
+2026-02-06,6535916,CSUN,Chris Karnezis,L,3,0,0,0,1,0,0,3,0,0
+2026-02-06,6535916,CSUN,Owen Douphner,S,3,1,1,4,24,0,3,1,0,2
+2026-02-06,6535916,CSUN,Malcolm King,MB,1,0,0,0,0,0,0,0,0,0
+2026-02-06,6535916,CSUN,Joao Avila,OH,3,0,3,6,0,1,3,1,0,1
+2026-02-06,6535916,CSUN,Jalen Phillips,OPP,3,11,6,24,2,1,5,1,0,0
+2026-02-06,6535916,CSUN,Hank Kaufman,OH,1,0,1,2,0,0,0,0,0,0
+2026-02-06,6535916,CSUN,Jordan Lucas,OH,3,7,3,12,1,0,0,2,0,0
+2026-02-06,6535916,CSUN,Boaz Serson,OH,1,0,0,0,0,0,1,0,0,0
+2026-02-06,6535916,Pepperdine,Andrej Polomac,S,3,2,1,4,28,3,1,6,0,1
+2026-02-06,6535916,Pepperdine,Jacob Reilly,L,3,0,0,0,2,0,0,2,0,0
+2026-02-06,6535916,Pepperdine,Cole Hartke,OH,3,14,2,18,0,2,1,2,1,3
+2026-02-06,6535916,Pepperdine,Ethan Watson,MB,3,1,0,1,0,0,0,0,0,5
+2026-02-06,6535916,Pepperdine,Ryan Barnett,OH,3,8,2,16,0,0,4,0,0,2
+2026-02-06,6535916,Pepperdine,Zach Chapin,L,2,0,0,0,0,1,0,1,0,0
+2026-02-06,6535916,Pepperdine,Aidan Tune,OH,2,0,0,0,1,1,0,0,0,0
+2026-02-06,6535916,Pepperdine,Jose Gomez,OH,3,7,3,12,1,2,2,1,0,1
+2026-02-06,6535916,Pepperdine,James Eadie,MB,3,3,0,4,0,1,1,2,0,2
+2026-02-06,6535544,Long Beach St.,Daniil Hershtynovich,OPP,5,10,5,28,0,1,7,6,0,2
+2026-02-06,6535544,Long Beach St.,Alex Kandev,OH,5,10,6,28,2,3,4,10,1,2
+2026-02-06,6535544,Long Beach St.,Connor Bloom,OH,1,0,0,1,0,0,0,0,0,0
+2026-02-06,6535544,Long Beach St.,Kellen Larson,L,5,0,0,0,2,0,0,7,0,0
+2026-02-06,6535544,Long Beach St.,Isaiah Preuitt,MB,2,0,0,1,0,0,0,0,0,0
+2026-02-06,6535544,Long Beach St.,Ben Braun,MB,4,1,0,4,0,0,0,1,0,2
+2026-02-06,6535544,Long Beach St.,Ryan Peluso,OPP,4,0,0,0,0,0,0,0,0,0
+2026-02-06,6535544,Long Beach St.,Jake Pazanti,S,5,3,2,7,34,2,4,3,0,3
+2026-02-06,6535544,Long Beach St.,Jackson Cryst,MB,5,6,1,9,0,2,6,0,0,4
+2026-02-06,6535544,Long Beach St.,Wojciech Gajek,OPP,2,2,2,5,0,0,1,2,0,0
+2026-02-06,6535544,Long Beach St.,Skyler Varga,OH,5,12,5,36,0,2,6,7,1,2
+2026-02-06,6535544,UCLA,Cameron Thorne,MB,5,5,1,8,0,0,1,1,0,0
+2026-02-06,6535544,UCLA,Christopher Hersh,MB,5,3,0,7,0,0,4,1,1,5
+2026-02-06,6535544,UCLA,David Decker,OPP,5,5,6,22,0,2,5,3,1,2
+2026-02-06,6535544,UCLA,Sean Kelly,OH,5,14,5,31,1,0,3,11,0,3
+2026-02-06,6535544,UCLA,Trent Taliaferro,S,4,0,0,0,0,0,3,0,0,0
+2026-02-06,6535544,UCLA,Andrew Rowan,S,5,2,0,2,45,1,4,6,0,1
+2026-02-06,6535544,UCLA,Spencer Graves,MB,4,0,0,0,0,0,0,0,0,0
+2026-02-06,6535544,UCLA,Chris Connelly,L,5,0,0,0,1,0,0,13,0,0
+2026-02-06,6535544,UCLA,Grayson Bradford,OH,1,0,2,3,0,0,1,0,0,0
+2026-02-06,6535544,UCLA,Zach Rama,OH,5,21,7,41,1,0,4,7,0,0
+2026-02-06,6537649,CUI,Troy Fleming,OH,4,0,1,1,0,0,0,3,0,0
+2026-02-06,6537649,CUI,Connor Orrock,S,4,0,0,0,0,0,1,0,0,1
+2026-02-06,6537649,CUI,Paul Schulteis,MB,4,7,0,13,2,2,3,4,0,3
+2026-02-06,6537649,CUI,Myles Henderson,OH,4,6,6,25,2,0,2,6,0,2
+2026-02-06,6537649,CUI,Matt Fisher,S,4,1,2,4,41,0,0,1,1,1
+2026-02-06,6537649,CUI,Joseph Nunez,L,4,0,0,0,0,0,0,1,0,0
+2026-02-06,6537649,CUI,Aidan Case,S,3,0,0,0,0,0,0,0,0,1
+2026-02-06,6537649,CUI,Logan Whitaker,OH,2,0,0,0,0,0,1,0,0,0
+2026-02-06,6537649,CUI,Nathan Habermas,MB,4,7,0,9,0,0,4,1,0,3
+2026-02-06,6537649,CUI,Kai Vogel,OH,4,15,6,34,0,2,3,8,0,1
+2026-02-06,6537649,CUI,Ties Cornelissen,OH,4,12,1,20,2,0,2,0,1,3
+2026-02-06,6537649,UC Irvine,Aidan Schulten,S,3,0,0,0,7,0,0,3,0,0
+2026-02-06,6537649,UC Irvine,William D'Arcy,OPP,4,12,9,27,0,2,2,3,0,2
+2026-02-06,6537649,UC Irvine,Andon Kiriakou,OPP,4,4,6,16,2,1,4,5,2,1
+2026-02-06,6537649,UC Irvine,Micah Tumas,S,3,0,0,1,0,0,0,0,0,0
+2026-02-06,6537649,UC Irvine,Andrej Jokanovic,OH,4,23,5,38,1,1,4,5,0,2
+2026-02-06,6537649,UC Irvine,Lucas Winn,MB,4,4,0,5,0,1,2,0,0,4
+2026-02-06,6537649,UC Irvine,Micah Goss,MB,4,9,1,15,0,6,3,2,0,1
+2026-02-06,6537649,UC Irvine,Aidan Cuppett,OH,4,0,0,0,3,0,0,8,0,0
+2026-02-06,6537649,UC Irvine,Cameron Kosty,S,4,4,0,9,40,0,4,4,0,1
+2026-02-06,6537649,UC Irvine,Kobe Brown,MB,1,0,0,0,0,0,1,0,0,0
+2026-02-07,6535571,Graceland (IA),,,4,8,0,15,0,0,0,2,0,4
+2026-02-07,6535571,Graceland (IA),,,4,0,0,1,20,0,5,4,0,0
+2026-02-07,6535571,Graceland (IA),,,4,0,1,2,14,0,0,8,0,0
+2026-02-07,6535571,Graceland (IA),,,2,2,2,9,1,0,0,0,0,1
+2026-02-07,6535571,Graceland (IA),,,4,5,3,17,0,0,0,0,0,4
+2026-02-07,6535571,Graceland (IA),,,4,0,0,1,0,0,0,1,0,0
+2026-02-07,6535571,Graceland (IA),,,1,0,0,0,0,0,2,0,0,0
+2026-02-07,6535571,Graceland (IA),,,4,0,0,1,0,2,1,2,0,0
+2026-02-07,6535571,Graceland (IA),,,4,6,3,13,0,0,1,2,0,9
+2026-02-07,6535571,Graceland (IA),,,4,0,0,2,2,0,0,4,0,0
+2026-02-07,6535571,Graceland (IA),,,4,11,2,21,0,0,0,0,0,1
+2026-02-07,6535571,Graceland (IA),,,3,5,5,16,0,0,1,3,0,2
+2026-02-07,6535571,Graceland (IA),,,4,2,0,3,1,0,1,0,1,4
+2026-02-07,6535571,Graceland (IA),,,3,0,0,0,0,0,0,1,0,0
+2026-02-07,6535571,Graceland (IA),,,1,0,0,0,0,0,0,0,0,1
+2026-02-07,6535571,Graceland (IA),,,1,0,0,0,0,0,1,0,0,0
+2026-02-07,6535571,Southwest Baptist,,,4,0,0,1,7,0,3,9,0,0
+2026-02-07,6535571,Southwest Baptist,,,4,12,7,29,0,2,4,8,0,0
+2026-02-07,6535571,Southwest Baptist,,,4,9,3,13,0,1,1,0,0,1
+2026-02-07,6535571,Southwest Baptist,,,4,17,11,37,0,2,3,8,0,1
+2026-02-07,6535571,Southwest Baptist,,,3,5,1,8,0,0,1,1,0,2
+2026-02-07,6535571,Southwest Baptist,,,4,1,0,2,45,1,2,6,0,1
+2026-02-07,6535571,Southwest Baptist,,,4,13,11,30,0,5,4,6,1,1
+2026-02-07,6588943,Morningside,,,4,7,3,18,0,0,0,1,1,1
+2026-02-07,6588943,Morningside,,,2,2,2,6,0,0,1,1,0,0
+2026-02-07,6588943,Morningside,,,4,0,0,0,17,1,0,5,0,0
+2026-02-07,6588943,Morningside,,,4,0,0,0,7,1,3,14,0,0
+2026-02-07,6588943,Morningside,,,3,0,0,0,18,0,0,4,0,0
+2026-02-07,6588943,Morningside,,,3,5,1,8,0,0,0,0,0,2
+2026-02-07,6588943,Morningside,,,4,8,1,14,1,0,0,1,0,1
+2026-02-07,6588943,Morningside,,,1,0,1,2,0,0,1,0,0,0
+2026-02-07,6588943,Morningside,,,2,2,0,8,0,0,2,0,0,0
+2026-02-07,6588943,Morningside,,,4,0,0,0,2,0,0,3,0,0
+2026-02-07,6588943,Morningside,,,3,7,1,13,0,0,0,2,0,0
+2026-02-07,6588943,Morningside,,,2,0,0,0,5,0,0,0,0,0
+2026-02-07,6588943,Morningside,,,1,0,0,0,0,0,0,2,0,0
+2026-02-07,6588943,Morningside,,,2,2,0,3,6,0,0,3,0,0
+2026-02-07,6588943,Morningside,,,4,15,2,21,1,3,2,11,0,0
+2026-02-07,6588943,Morningside,,,3,6,1,10,0,0,0,0,1,2
+2026-02-07,6588943,Morningside,,,4,1,3,5,0,3,2,3,0,0
+2026-02-07,6588943,Jamestown,,,4,8,4,26,1,0,4,4,1,2
+2026-02-07,6588943,Jamestown,,,2,5,2,13,0,0,1,1,0,0
+2026-02-07,6588943,Jamestown,,,4,11,3,31,0,1,3,3,0,1
+2026-02-07,6588943,Jamestown,,,4,5,1,11,0,0,0,1,0,2
+2026-02-07,6588943,Jamestown,,,3,7,3,15,0,0,1,6,0,1
+2026-02-07,6588943,Jamestown,,,4,1,0,1,27,1,2,4,0,0
+2026-02-07,6588943,Jamestown,,,1,0,0,0,0,0,0,0,0,0
+2026-02-07,6588943,Jamestown,,,3,0,0,0,0,0,0,4,0,0
+2026-02-07,6588943,Jamestown,,,1,2,3,9,0,0,0,0,0,0
+2026-02-07,6588943,Jamestown,,,3,0,1,2,13,0,1,2,0,0
+2026-02-07,6588943,Jamestown,,,3,4,1,10,0,0,0,1,0,1
+2026-02-07,6588943,Jamestown,,,3,1,2,6,1,0,0,0,0,1
+2026-02-07,6588943,Jamestown,,,2,0,0,0,0,0,1,3,0,0
+2026-02-07,6535480,Thomas More,Braden Hicks,OPP,4,2,2,8,2,0,5,0,0,1
+2026-02-07,6535480,Thomas More,Dominic Rossi,OH,4,14,9,44,2,1,3,9,0,1
+2026-02-07,6535480,Thomas More,Will Busken,MB,1,0,1,1,0,0,0,0,0,0
+2026-02-07,6535480,Thomas More,Noah Smith-Trondle,S,4,2,0,4,28,1,2,6,2,1
+2026-02-07,6535480,Thomas More,Blake Kibler,OH,4,12,3,24,1,0,0,7,0,1
+2026-02-07,6535480,Thomas More,Tanner Stinnett,DB,4,1,0,1,1,0,0,5,0,0
+2026-02-07,6535480,Thomas More,Will Strasser,OH,4,5,5,13,0,1,3,1,0,2
+2026-02-07,6535480,Thomas More,Maciej Kopacz,OH,4,3,5,14,1,1,2,8,0,0
+2026-02-07,6535480,D'Youville,Dempsey Ptaszkiewicz,MB,4,11,0,17,0,2,4,1,0,2
+2026-02-07,6535480,D'Youville,Ty Parker,MB,4,10,1,13,0,0,2,3,0,1
+2026-02-07,6535480,D'Youville,Samuel Pizarro-amaya,OPP,2,2,1,6,0,0,0,3,0,1
+2026-02-07,6535480,D'Youville,Alex Lin,L,4,0,0,0,0,0,0,0,0,0
+2026-02-07,6535480,D'Youville,Andrew Haber,S,1,0,0,0,8,0,1,0,0,0
+2026-02-07,6535480,D'Youville,Owen Solis,OH,2,0,0,0,0,0,0,2,0,0
+2026-02-07,6535480,D'Youville,Skyler Tutor,OH,4,10,5,21,0,0,3,6,1,1
+2026-02-07,6535480,D'Youville,Cleveland Brown Jr,L,4,0,0,1,3,0,0,8,0,0
+2026-02-07,6535480,D'Youville,Ethan Robinson,OH,4,14,6,29,1,0,0,7,3,0
+2026-02-07,6535480,D'Youville,Deeraj Varma,OH,3,3,5,15,0,0,3,0,0,0
+2026-02-07,6535480,D'Youville,Isaiah Tinsley,OH,2,2,2,11,1,0,3,3,0,0
+2026-02-07,6535480,D'Youville,Peyton Planz,S,4,0,2,3,30,1,1,5,0,1
+2026-02-07,6535480,D'Youville,Andrew Vensko,S,1,0,0,0,7,0,1,0,0,0
+2026-02-07,6537700,Mount Olive,Jackson Lahey,S,4,2,1,5,43,0,2,4,0,5
+2026-02-07,6537700,Mount Olive,Lucca Sant'Anna,L,4,0,0,0,0,0,0,0,0,0
+2026-02-07,6537700,Mount Olive,Christos Savvidis,OPP,4,5,2,13,1,0,2,4,0,4
+2026-02-07,6537700,Mount Olive,Maksim Kazanov,MB,4,6,1,12,1,0,1,6,0,8
+2026-02-07,6537700,Mount Olive,Luca Colombo,L,4,0,0,0,1,0,0,6,0,0
+2026-02-07,6537700,Mount Olive,Lucas Olszewski,OPP,1,0,0,0,0,0,1,1,0,0
+2026-02-07,6537700,Mount Olive,Brooks Ignosci,OH,4,10,5,28,0,0,3,2,1,1
+2026-02-07,6537700,Mount Olive,Kory Grant,OPP,4,22,3,38,1,2,2,8,0,5
+2026-02-07,6537700,Mount Olive,Matthew Ekberg,OPP,4,9,1,17,0,1,2,2,1,4
+2026-02-07,6537700,Fort Valley St.,Taviian Martin,MB,4,10,4,21,0,2,2,5,1,1
+2026-02-07,6537700,Fort Valley St.,Jeremy Jacob Gray,,3,4,2,10,3,0,0,2,0,0
+2026-02-07,6537700,Fort Valley St.,Keaton Long,,2,0,1,2,0,0,0,0,0,0
+2026-02-07,6537700,Fort Valley St.,Muhammad Mbaye,,4,6,4,13,0,0,2,1,0,3
+2026-02-07,6537700,Fort Valley St.,Jonathan Matthews,OH,1,0,0,0,0,0,0,0,0,0
+2026-02-07,6537700,Fort Valley St.,Jaeden Barnes,,4,0,0,0,0,0,0,1,0,0
+2026-02-07,6537700,Fort Valley St.,Constantine Ononye,,4,0,0,1,0,0,0,2,0,0
+2026-02-07,6537700,Fort Valley St.,Jamari Griffin,,4,6,6,15,1,0,2,4,0,1
+2026-02-07,6537700,Fort Valley St.,Jeremyah Gaston,,3,2,1,5,27,0,1,8,0,0
+2026-02-07,6537700,Fort Valley St.,Isaiah Fedd,OH,4,20,6,34,0,3,5,7,0,2
+2026-02-07,6537700,Fort Valley St.,Cooper Engbrecht,,2,0,0,0,0,0,0,0,0,0
+2026-02-07,6537700,Fort Valley St.,Logan Eaton,,3,0,0,0,3,0,2,2,0,0
+2026-02-07,6537700,Fort Valley St.,De'vonte Payton,OPP,2,0,0,1,1,0,1,0,0,0
+2026-02-07,6537700,Fort Valley St.,Logan Rogers,,4,6,3,18,12,0,1,8,0,1
+2026-02-07,6535436,Geneva,Daniel Spear,OH,3,3,1,9,0,1,2,1,0,3
+2026-02-07,6535436,Geneva,Christian Parks,DB,3,0,0,1,0,0,0,5,0,0
+2026-02-07,6535436,Geneva,Alex Smith,DB,1,0,0,0,0,0,0,0,0,0
+2026-02-07,6535436,Geneva,Evan Puhl,MB,3,6,3,12,1,2,2,1,1,1
+2026-02-07,6535436,Geneva,Andrew Ubinger,OH,3,5,2,10,15,1,0,4,0,2
+2026-02-07,6535436,Geneva,Owen Kelley,OH,3,6,4,16,0,0,2,6,0,1
+2026-02-07,6535436,Geneva,Joshua Stowe,OH,3,7,4,19,0,0,2,3,0,0
+2026-02-07,6535436,Geneva,Aaron Villi,S,3,3,4,11,10,0,1,2,0,1
+2026-02-07,6535436,Roberts Wesleyan,Andrew Lam,OH,2,0,1,1,1,0,0,0,0,0
+2026-02-07,6535436,Roberts Wesleyan,Liam O'Keefe,DB,3,0,0,0,2,0,0,9,0,0
+2026-02-07,6535436,Roberts Wesleyan,Nate Worden,MB,2,0,0,0,0,0,0,0,0,0
+2026-02-07,6535436,Roberts Wesleyan,Connor Latta,OH,3,9,3,19,0,0,3,0,1,0
+2026-02-07,6535436,Roberts Wesleyan,Michael Cummings,OH,3,3,1,4,0,0,2,1,0,1
+2026-02-07,6535436,Roberts Wesleyan,Noah Liousfi,MB,3,6,1,9,0,1,3,1,1,3
+2026-02-07,6535436,Roberts Wesleyan,Kaidan Krchniak,OH,3,7,4,20,1,0,2,5,0,1
+2026-02-07,6535436,Roberts Wesleyan,Patrick Bodecker,MB,2,6,4,14,0,2,1,4,0,1
+2026-02-07,6535436,Roberts Wesleyan,Andrew Howe,S,3,1,0,3,35,1,3,5,1,1
+2026-02-07,6535436,Roberts Wesleyan,Moises Jimenez,OH,3,0,0,0,0,0,0,0,0,0
+2026-02-07,6535436,Roberts Wesleyan,Griffin Monrad,OPP,2,8,1,14,0,3,2,1,1,1
+2026-02-07,6535190,Barry,Zachary Jabr,OH,3,12,2,31,0,0,1,3,0,0
+2026-02-07,6535190,Barry,Bobby Clapp,L,3,0,0,0,3,0,0,6,0,0
+2026-02-07,6535190,Barry,William Phinizy,OH,3,5,2,15,2,2,5,13,0,2
+2026-02-07,6535190,Barry,Joao Piazza,S,3,1,0,2,30,0,1,12,0,2
+2026-02-07,6535190,Barry,Jeremy Ferreira,MB,3,0,2,8,0,0,4,1,0,1
+2026-02-07,6535190,Barry,Maddox Gifford,MB,3,2,0,10,0,1,1,0,1,5
+2026-02-07,6535190,Barry,Jacob Strnisa,OH,3,15,1,24,0,2,2,5,0,3
+2026-02-07,6535190,Emmanuel (GA),Greg Bodus,MB,3,1,0,4,11,0,3,5,0,0
+2026-02-07,6535190,Emmanuel (GA),Elek Cumming,OH,3,3,4,15,0,1,0,3,0,0
+2026-02-07,6535190,Emmanuel (GA),Matthieu Bataille,MB,3,2,2,10,1,0,2,1,0,2
+2026-02-07,6535190,Emmanuel (GA),Robert Hege,MB,3,0,0,4,0,0,0,2,1,0
+2026-02-07,6535190,Emmanuel (GA),Josh Staehler,L/DS,3,0,0,0,1,0,0,9,0,0
+2026-02-07,6535190,Emmanuel (GA),Thijs Van der Wal,OH,3,4,3,18,2,0,1,5,0,1
+2026-02-07,6535190,Emmanuel (GA),Aidan Feeney,OH,3,2,8,21,0,1,0,4,0,0
+2026-02-07,6535190,Emmanuel (GA),Truman Tran,S,1,0,0,0,0,0,1,0,0,0
+2026-02-07,6535190,Emmanuel (GA),Luke Wilson,OH,2,6,0,13,1,0,2,5,0,1
+2026-02-07,6535825,Roberts Wesleyan,Landon Brouwer,S,3,1,0,2,38,0,2,3,0,4
+2026-02-07,6535825,Roberts Wesleyan,Paul Fillion,MB,3,9,3,17,2,0,1,4,0,4
+2026-02-07,6535825,Roberts Wesleyan,Ryan DeJohn,OH,3,18,5,30,0,0,1,6,0,0
+2026-02-07,6535825,Roberts Wesleyan,Jayce Moore,OH,3,1,3,7,1,0,2,3,0,1
+2026-02-07,6535825,Roberts Wesleyan,Moises Jimenez,OH,3,0,0,0,0,0,0,4,0,0
+2026-02-07,6535825,Roberts Wesleyan,Connor Latta,OH,2,4,2,8,0,0,0,1,0,1
+2026-02-07,6535825,Roberts Wesleyan,Gavin Terp,MB,3,4,0,9,0,0,0,3,0,2
+2026-02-07,6535825,Roberts Wesleyan,Jordan Hoover,MB,3,8,1,14,1,0,3,1,1,7
+2026-02-07,6535825,Roberts Wesleyan,Griffin Monrad,OPP,1,0,0,0,0,0,1,0,0,0
+2026-02-07,6535825,Lancaster Bible,Kevin Bryant,MB,3,5,3,13,0,0,0,1,0,4
+2026-02-07,6535825,Lancaster Bible,Nicholas Marion,OH,3,0,0,0,0,0,0,6,0,0
+2026-02-07,6535825,Lancaster Bible,Zeke Clark,OH,3,9,5,18,0,1,2,3,1,1
+2026-02-07,6535825,Lancaster Bible,Braden Escover,,3,9,4,22,4,0,2,1,0,1
+2026-02-07,6535825,Lancaster Bible,Timothy Fletcher,,3,5,1,7,29,0,1,3,0,4
+2026-02-07,6535825,Lancaster Bible,Carson Hoover,OH,3,5,6,17,3,1,3,5,0,1
+2026-02-07,6535825,Lancaster Bible,Devin Galloway,,3,3,1,6,0,1,0,2,0,3
+2026-02-07,6535825,Lancaster Bible,Matt Degan,,2,0,0,0,0,0,1,1,0,0
+2026-02-07,6537802,St. Mary-Woods,Jeremy Lapeze,,3,0,0,0,0,0,0,9,0,0
+2026-02-07,6537802,St. Mary-Woods,Yammiel Martinez,,3,6,1,8,1,1,1,0,1,0
+2026-02-07,6537802,St. Mary-Woods,Charlie Harr,,2,2,1,4,0,0,2,3,0,1
+2026-02-07,6537802,St. Mary-Woods,Jacob Wisniewski,,3,0,0,0,13,0,1,1,0,0
+2026-02-07,6537802,St. Mary-Woods,Bentley Meyer,,3,5,2,14,0,1,2,3,0,0
+2026-02-07,6537802,St. Mary-Woods,Lauvai Pine,,1,1,0,1,0,0,0,0,0,0
+2026-02-07,6537802,St. Mary-Woods,Tyler Duranceau,,2,8,2,14,0,2,3,4,1,0
+2026-02-07,6537802,St. Mary-Woods,Christian Green,,1,3,1,6,0,0,0,0,1,0
+2026-02-07,6537802,St. Mary-Woods,Dom Smith,,3,0,0,2,16,0,3,3,0,0
+2026-02-07,6537802,St. Mary-Woods,Sutton Reed,,3,4,0,6,0,0,0,1,0,0
+2026-02-07,6537802,St. Mary-Woods,Francesco Tedeschi,,1,3,0,4,0,1,0,0,0,0
+2026-02-07,6537802,St. Mary-Woods,Daniel Musa,,3,4,3,13,2,1,0,4,3,1
+2026-02-07,6537802,Kentucky St.,Jackson Moffitt,OH,3,3,2,10,21,2,2,3,0,0
+2026-02-07,6537802,Kentucky St.,D'Angelo Coleman,OH,3,0,0,0,0,0,1,1,0,0
+2026-02-07,6537802,Kentucky St.,Jamir Patterson,DB,3,7,1,14,0,1,0,1,0,0
+2026-02-07,6537802,Kentucky St.,Jacob Herman,MB,3,2,2,6,2,0,3,1,2,0
+2026-02-07,6537802,Kentucky St.,Charles Ababio,OPP,3,10,6,26,0,0,3,6,1,0
+2026-02-07,6537802,Kentucky St.,Jeramiah Miko Wilmond,MB,3,4,1,5,0,0,1,0,0,0
+2026-02-07,6537802,Kentucky St.,Isaiah Guthrie-Stringer,,3,1,2,6,0,0,2,2,0,0
+2026-02-07,6537802,Kentucky St.,Ignance Ntagara,S,3,2,2,8,0,0,1,1,0,0
+2026-02-07,6537802,Kentucky St.,Jamal Gray,L,3,0,0,2,1,0,0,7,0,0
+2026-02-07,6535294,Lees-McRae,Austin Beaird,OH,4,11,2,20,0,1,5,2,0,1
+2026-02-07,6535294,Lees-McRae,Hayden Connor,L/DS,4,0,0,0,0,0,0,0,0,0
+2026-02-07,6535294,Lees-McRae,Ben Fincham,MB,3,3,0,7,1,2,4,1,0,3
+2026-02-07,6535294,Lees-McRae,Davide Nicolini,OH,4,14,2,25,1,5,5,4,0,3
+2026-02-07,6535294,Lees-McRae,Abdirahman Ahmed,S,4,2,1,10,31,3,6,5,0,3
+2026-02-07,6535294,Lees-McRae,Jadon Ciriacks,OH,4,9,1,20,1,2,2,3,0,0
+2026-02-07,6535294,Lees-McRae,Vincent Pradarelli,MB,1,0,1,2,0,0,0,0,0,1
+2026-02-07,6535294,Lees-McRae,Ben Ratliff-Becher,L/DS,4,0,0,3,1,0,0,8,0,0
+2026-02-07,6535294,Lees-McRae,Evan Harris,MB,4,7,2,11,0,0,1,0,0,3
+2026-02-07,6535294,Lees-McRae,Cody Hurt,S,1,0,0,0,0,0,0,0,0,0
+2026-02-07,6535294,Benedict,Denzel Pepper,MB,4,3,0,4,0,1,1,0,0,1
+2026-02-07,6535294,Benedict,Matthew Dimapan,S,3,2,0,5,7,0,0,2,0,0
+2026-02-07,6535294,Benedict,Mallik Foreman,OH,4,8,4,23,0,1,2,9,0,0
+2026-02-07,6535294,Benedict,Kaden Hoyte,OH,3,0,0,4,20,1,1,3,0,1
+2026-02-07,6535294,Benedict,Ajani Davis,L/DS,1,0,0,0,0,0,0,0,0,0
+2026-02-07,6535294,Benedict,Cameron Long,L/DS,4,0,0,0,1,0,0,6,0,0
+2026-02-07,6535294,Benedict,Roy Berry,OH,2,0,0,0,0,0,1,1,0,0
+2026-02-07,6535294,Benedict,Camron Petillo,OH,4,11,8,26,0,0,4,1,0,1
+2026-02-07,6535294,Benedict,Jared Brown,MB,4,8,4,16,1,0,0,4,0,1
+2026-02-07,6535294,Benedict,Hakan Godoy,MB,4,2,4,9,0,0,1,2,1,2
+2026-02-07,6535685,Rockhurst,Tyler Zippay,S,2,0,0,1,22,1,2,4,0,1
+2026-02-07,6535685,Rockhurst,Shay Spadaro,OH,3,8,3,23,2,1,5,5,0,3
+2026-02-07,6535685,Rockhurst,Will Sutphen,MB,2,5,0,8,0,0,0,5,0,3
+2026-02-07,6535685,Rockhurst,Nathan Jacques,S,1,1,0,2,10,2,1,1,0,2
+2026-02-07,6535685,Rockhurst,Ryan Collins,L,3,0,0,0,0,0,0,0,0,0
+2026-02-07,6535685,Rockhurst,Jackson Daugherty,L,3,0,0,1,0,0,0,2,0,0
+2026-02-07,6535685,Rockhurst,Tyler Bittel,MB,2,2,2,4,0,0,0,0,0,2
+2026-02-07,6535685,Rockhurst,Bailey McCue,L,1,0,0,0,0,0,0,1,0,0
+2026-02-07,6535685,Rockhurst,Nate Barton,OPP,1,0,1,2,0,0,1,0,0,0
+2026-02-07,6535685,Rockhurst,Trent Massey,OH,1,1,1,4,0,0,0,1,0,2
+2026-02-07,6535685,Rockhurst,Quentin Huhman,OH,3,7,1,14,1,2,2,7,0,4
+2026-02-07,6535685,Rockhurst,Aron DeRoy,MB,3,6,0,6,0,0,0,0,0,5
+2026-02-07,6535685,Rockhurst,Wesley Yusk,MB,3,7,0,10,1,2,2,0,0,7
+2026-02-07,6535685,Ottawa (KS),Andrew Ely,MB,1,0,0,0,0,0,0,0,0,0
+2026-02-07,6535685,Ottawa (KS),Kalena Launiu,S,2,0,0,3,12,0,0,1,0,0
+2026-02-07,6535685,Ottawa (KS),Macort Pickup,OH,3,7,5,13,0,0,1,7,0,1
+2026-02-07,6535685,Ottawa (KS),Horia Filipisan,S,3,0,0,0,1,0,0,0,0,0
+2026-02-07,6535685,Ottawa (KS),Marko Zolnjan,OH,3,5,7,20,0,0,2,5,0,0
+2026-02-07,6535685,Ottawa (KS),Kadeem Morris,MB,3,6,2,10,0,0,1,1,0,0
+2026-02-07,6535685,Ottawa (KS),Petar Lazic,RS,3,9,8,28,0,0,1,6,0,0
+2026-02-07,6535685,Ottawa (KS),Damitrae Ellis,MB,3,3,1,6,0,0,1,1,0,0
+2026-02-07,6535685,Ottawa (KS),Derrick Hajka,OH,3,0,0,0,1,0,0,4,0,0
+2026-02-07,6535685,Ottawa (KS),Quentin Le Dortz,S,2,0,0,2,16,0,0,1,0,0
+2026-02-07,6535685,Ottawa (KS),Mozaic Mulipola,OH,1,0,0,0,0,0,0,0,0,1
+2026-02-07,6535442,Lincoln Memorial,Zachary Zian,L,3,0,0,0,0,0,0,5,0,0
+2026-02-07,6535442,Lincoln Memorial,Jakub Wiaderny,L,3,0,0,0,0,0,0,0,0,0
+2026-02-07,6535442,Lincoln Memorial,George Stevens,OH,3,3,4,11,0,0,1,3,0,2
+2026-02-07,6535442,Lincoln Memorial,Axel van Baars,OH,3,9,3,19,1,0,1,3,0,2
+2026-02-07,6535442,Lincoln Memorial,Colton Mendez,OH,1,2,0,2,0,0,0,1,0,0
+2026-02-07,6535442,Lincoln Memorial,Inbar Shachar,S,3,3,1,4,27,0,2,5,1,1
+2026-02-07,6535442,Lincoln Memorial,Johan Negron,OPP,3,8,4,21,0,1,1,7,0,4
+2026-02-07,6535442,Lincoln Memorial,Relja Milosavljevic,MB,3,5,0,7,2,3,4,1,0,6
+2026-02-07,6535442,Lincoln Memorial,Oisin Walsh,MB,3,3,1,10,0,0,2,0,2,1
+2026-02-07,6535442,Merrimack,Kyle Standage,L,3,0,0,0,0,0,0,6,0,0
+2026-02-07,6535442,Merrimack,Reece Lindstrom,S,3,0,0,4,27,0,2,5,0,2
+2026-02-07,6535442,Merrimack,Nick Tidik,MB,3,4,2,8,0,1,3,0,0,0
+2026-02-07,6535442,Merrimack,Max Tkachev,OH,3,11,5,28,0,4,4,2,0,1
+2026-02-07,6535442,Merrimack,Kyle Wagner,L,1,0,0,0,0,0,0,0,0,0
+2026-02-07,6535442,Merrimack,Blake Taschner,S,3,4,2,12,1,0,4,1,0,0
+2026-02-07,6535442,Merrimack,Dallas Birkenbeuel,OH,3,8,11,31,0,0,3,6,0,1
+2026-02-07,6535442,Merrimack,Jack Johnson,MB,3,2,1,5,0,0,1,1,0,4
+2026-02-07,6537850,Arizona Christian,,,3,0,0,0,2,0,0,0,0,1
+2026-02-07,6537850,Arizona Christian,,,3,7,3,16,0,0,2,3,0,0
+2026-02-07,6537850,Arizona Christian,,,3,6,1,12,0,0,0,1,1,3
+2026-02-07,6537850,Arizona Christian,,,3,9,2,16,1,2,3,6,0,1
+2026-02-07,6537850,Arizona Christian,,,3,0,1,3,33,0,1,8,0,2
+2026-02-07,6537850,Arizona Christian,,,3,0,0,0,5,0,0,11,0,0
+2026-02-07,6537850,Arizona Christian,,,1,0,0,0,0,0,0,0,0,0
+2026-02-07,6537850,Arizona Christian,,,3,11,7,27,0,0,2,3,0,1
+2026-02-07,6537850,Arizona Christian,,,3,10,2,16,0,0,1,3,0,2
+2026-02-07,6537850,Arizona Christian,,,2,0,0,0,0,1,2,1,0,0
+2026-02-07,6537850,Jamestown,,,3,11,5,28,1,1,2,3,0,1
+2026-02-07,6537850,Jamestown,,,2,7,3,11,0,0,0,3,0,2
+2026-02-07,6537850,Jamestown,,,2,4,2,11,0,0,2,3,1,1
+2026-02-07,6537850,Jamestown,,,3,0,0,0,11,0,0,2,0,0
+2026-02-07,6537850,Jamestown,,,2,1,1,9,0,0,0,1,1,0
+2026-02-07,6537850,Jamestown,,,3,4,0,9,0,0,4,1,0,1
+2026-02-07,6537850,Jamestown,,,2,0,0,0,0,0,0,0,0,2
+2026-02-07,6537850,Jamestown,,,3,4,1,7,0,0,1,0,0,2
+2026-02-07,6537850,Jamestown,,,3,6,3,18,0,0,4,3,0,1
+2026-02-07,6537850,Jamestown,,,3,0,0,1,23,0,1,6,0,0
+2026-02-07,6537850,Jamestown,,,3,0,0,0,0,0,1,0,0,0
+2026-02-07,6537850,Jamestown,,,3,0,0,0,0,0,0,3,0,0
+2026-02-07,6535235,Spalding,Alex Gove,DB,4,0,0,0,1,0,3,1,0,0
+2026-02-07,6535235,Spalding,Khoa Nguyen-Truong,MB,2,2,1,7,1,0,1,1,0,0
+2026-02-07,6535235,Spalding,Aakash Malvankar,OH,4,8,6,26,0,0,2,10,1,0
+2026-02-07,6535235,Spalding,Yashua Beals,MB,3,4,1,7,0,0,2,2,0,1
+2026-02-07,6535235,Spalding,Tye-Anthony Curtis,OPP,4,20,4,32,0,0,1,6,0,0
+2026-02-07,6535235,Spalding,Alex Brey,DB,4,0,0,0,3,0,0,5,0,0
+2026-02-07,6535235,Spalding,Max Atherton,OH,4,14,8,28,0,0,4,9,1,1
+2026-02-07,6535235,Spalding,Brayden Overberg,S,4,1,1,6,40,4,1,6,2,1
+2026-02-07,6535235,Spalding,Will Peterson,OH,4,1,1,6,0,0,2,2,0,1
+2026-02-07,6535235,Kentucky St.,Charles Ababio,OPP,4,6,9,29,2,0,4,8,1,1
+2026-02-07,6535235,Kentucky St.,Jeramiah Miko Wilmond,MB,4,0,0,3,1,0,0,1,0,0
+2026-02-07,6535235,Kentucky St.,Isaiah Guthrie-Stringer,,4,0,1,2,0,1,2,4,0,0
+2026-02-07,6535235,Kentucky St.,Ignance Ntagara,S,3,0,0,1,0,0,0,1,0,0
+2026-02-07,6535235,Kentucky St.,Jamal Gray,L,4,9,8,28,0,3,1,8,0,0
+2026-02-07,6535235,Kentucky St.,Jackson Moffitt,OH,4,6,3,12,24,1,2,7,1,0
+2026-02-07,6535235,Kentucky St.,D'Angelo Coleman,OH,4,0,0,0,2,0,0,4,0,0
+2026-02-07,6535235,Kentucky St.,Jamir Patterson,DB,4,17,7,39,0,0,2,1,1,0
+2026-02-07,6535235,Kentucky St.,Jacob Herman,MB,4,2,0,3,0,0,0,2,1,1
+2026-02-07,6535612,George Mason,Stef Kins,L,4,0,0,0,0,0,0,3,0,0
+2026-02-07,6535612,George Mason,Jack Lopez,OH,4,11,2,19,0,0,2,5,0,2
+2026-02-07,6535612,George Mason,Derek Nagel,OPP,1,0,0,0,0,0,1,0,0,0
+2026-02-07,6535612,George Mason,Georgi Zahariev,S,3,2,1,3,34,1,3,5,0,0
+2026-02-07,6535612,George Mason,Alexander Lillie,MB,4,10,3,15,0,0,4,0,1,5
+2026-02-07,6535612,George Mason,Sebastian Sanchez,OH,2,5,3,10,0,0,1,2,0,1
+2026-02-07,6535612,George Mason,Gabe Metcalf,S,1,0,0,0,9,0,0,3,0,0
+2026-02-07,6535612,George Mason,Robby Nardoni,L,4,0,0,1,4,0,0,5,0,0
+2026-02-07,6535612,George Mason,Robert Evangelista,OH,4,8,6,19,0,1,4,6,1,6
+2026-02-07,6535612,George Mason,Aidan Weltin,OH,3,12,3,27,0,1,2,3,0,2
+2026-02-07,6535612,George Mason,Elijah Lazor,MB,4,3,0,7,1,0,2,2,0,5
+2026-02-07,6535612,Manhattan,Xander Horst,MB,2,1,0,5,0,0,1,0,0,2
+2026-02-07,6535612,Manhattan,Jovan Marjanovic,MB,1,2,0,2,0,1,0,1,0,1
+2026-02-07,6535612,Manhattan,Chase Marston,OPP,2,3,4,10,0,0,2,0,0,1
+2026-02-07,6535612,Manhattan,Drew Blonski,S,4,2,1,5,33,2,6,6,0,1
+2026-02-07,6535612,Manhattan,Kasen Owens,OH,2,4,2,14,1,1,1,2,0,0
+2026-02-07,6535612,Manhattan,Kai Patchell,OH,4,5,5,19,0,2,2,2,0,1
+2026-02-07,6535612,Manhattan,Max Larcheid,MB,4,6,1,9,0,0,2,0,0,3
+2026-02-07,6535612,Manhattan,Logan Mainka,OH,4,0,0,0,0,0,0,0,0,0
+2026-02-07,6535612,Manhattan,Ali'itoa Morrissette,L,4,0,0,0,1,0,0,4,0,0
+2026-02-07,6535612,Manhattan,Collin Carroll,OH,4,6,3,14,0,0,1,5,0,3
+2026-02-07,6535612,Manhattan,Sam Morreale,OH,4,11,8,31,1,1,2,5,0,0
+2026-02-07,6535261,Belmont Abbey,Zach Puentes,OH,5,17,2,37,0,1,7,8,0,3
+2026-02-07,6535261,Belmont Abbey,TJ Neville,OPP,3,7,7,17,1,1,1,2,0,1
+2026-02-07,6535261,Belmont Abbey,Leyton Ritchie,MB,5,5,2,13,1,3,4,1,0,5
+2026-02-07,6535261,Belmont Abbey,Jude Rotondo,OH,3,4,1,9,0,1,4,4,0,1
+2026-02-07,6535261,Belmont Abbey,Aidan McMahon,S,2,0,0,0,0,0,2,0,0,0
+2026-02-07,6535261,Belmont Abbey,Joseph Morris,S,5,7,2,12,52,1,6,5,2,1
+2026-02-07,6535261,Belmont Abbey,Caden Day,OH,4,13,9,31,2,0,4,5,0,0
+2026-02-07,6535261,Belmont Abbey,Alejandro Leon,L,5,0,0,0,3,0,0,11,0,0
+2026-02-07,6535261,Belmont Abbey,Carson Pearce,L,5,0,0,0,0,0,0,0,0,0
+2026-02-07,6535261,Belmont Abbey,Jibriel Elhaddad,MB,5,9,4,16,2,0,1,3,0,2
+2026-02-07,6535261,Belmont Abbey,Logan Erickson,OPP,3,4,4,14,0,1,3,3,0,1
+2026-02-07,6535261,Belmont Abbey,Aidan Acton,OH,3,2,0,2,0,0,1,1,0,0
+2026-02-07,6535261,Tusculum,Morgan Makovec,MB,5,8,1,18,0,1,6,2,0,3
+2026-02-07,6535261,Tusculum,Reef Mathis,OH,5,21,3,45,1,0,1,4,1,2
+2026-02-07,6535261,Tusculum,Aiden Roper,OH,5,4,7,22,0,0,0,14,0,2
+2026-02-07,6535261,Tusculum,Riley Wisniakowski,S,5,1,0,4,36,1,3,7,1,0
+2026-02-07,6535261,Tusculum,Ty Keeble,L,5,0,0,0,4,0,0,9,0,0
+2026-02-07,6535261,Tusculum,Caleb Hammann,MB,5,1,1,5,0,0,0,0,0,6
+2026-02-07,6535261,Tusculum,Donovan Nye,OH,5,0,0,0,0,0,1,0,0,0
+2026-02-07,6535261,Tusculum,Cooper Sadleir,OH,5,7,7,25,0,0,1,8,0,5
+2026-02-07,6535261,Tusculum,Patrick Gresham,L,3,0,0,0,0,0,0,2,0,0
+2026-02-07,6535391,Daemen,Patrick Mullen,MB,3,13,1,24,0,1,4,5,0,2
+2026-02-07,6535391,Daemen,Billy Wieberg,OH,3,8,3,21,0,1,2,5,0,3
+2026-02-07,6535391,Daemen,Maverick O'Neil,MB,3,4,0,4,1,0,1,2,0,6
+2026-02-07,6535391,Daemen,Jonas Drum,OH,2,0,0,0,0,0,2,0,0,0
+2026-02-07,6535391,Daemen,Jariel Giraud,S,3,2,0,5,29,0,3,3,0,3
+2026-02-07,6535391,Daemen,Peter Leicht,OH,3,5,1,10,1,0,2,1,0,3
+2026-02-07,6535391,Daemen,Lucas Pynn,DB,3,0,0,0,0,0,0,2,0,0
+2026-02-07,6535391,Daemen,Johnaustin Bly,OH,3,5,2,10,2,1,3,7,0,1
+2026-02-07,6535391,Daemen,Eddie Kwarciak,OH,1,0,0,0,0,0,1,0,0,0
+2026-02-07,6535391,Daemen,Kyle Zelasko,DB,3,0,0,0,2,0,0,0,0,0
+2026-02-07,6535391,Northern Ky.,Trace Klausing,L,3,0,0,0,0,0,0,2,0,0
+2026-02-07,6535391,Northern Ky.,Devlin Biggs,OH,1,2,3,10,0,1,2,0,0,1
+2026-02-07,6535391,Northern Ky.,Nick Whitley,S,1,0,0,0,9,0,1,3,0,0
+2026-02-07,6535391,Northern Ky.,Adam Blair,MB,3,5,3,9,0,0,0,5,0,0
+2026-02-07,6535391,Northern Ky.,Leo Trespeces-Winck,OH,1,0,0,0,0,0,0,0,0,0
+2026-02-07,6535391,Northern Ky.,Juanmarco Diaz,OH,1,2,4,9,1,0,0,2,0,0
+2026-02-07,6535391,Northern Ky.,Grant Simer,OPP,1,3,1,6,0,1,1,0,0,1
+2026-02-07,6535391,Northern Ky.,Chase Alyea,MB,1,1,1,2,0,0,0,0,0,1
+2026-02-07,6535391,Northern Ky.,Matt Cosgrove,OH,2,5,3,12,0,0,3,0,0,0
+2026-02-07,6535391,Northern Ky.,Zach Jarboe,OH,3,0,0,0,1,0,0,2,0,0
+2026-02-07,6535391,Northern Ky.,Drew Palmer,OH,2,1,1,4,1,0,0,3,0,0
+2026-02-07,6535391,Northern Ky.,Ryan Peterson,MB,2,1,0,2,0,0,2,1,0,1
+2026-02-07,6535391,Northern Ky.,Kyle Saurer,S,1,1,0,4,5,0,0,1,0,0
+2026-02-07,6535391,Northern Ky.,Will McElveen,S,2,3,3,8,6,0,2,3,0,1
+2026-02-07,6535391,Northern Ky.,Griffin Wheatley,OH,2,3,1,12,1,0,2,3,0,1
+2026-02-07,6535835,Saint Francis,Brady Stump,OH,3,11,3,20,0,1,4,2,0,2
+2026-02-07,6535835,Saint Francis,Brayden Kuruzovich,S,1,0,0,0,0,0,1,0,0,0
+2026-02-07,6535835,Saint Francis,Cole Dorn,OH,3,10,3,22,0,1,2,3,0,0
+2026-02-07,6535835,Saint Francis,Nathan Zini,OPP,1,0,1,1,0,0,0,0,0,0
+2026-02-07,6535835,Saint Francis,Richard Kaminski,L,3,0,0,0,2,0,0,3,0,0
+2026-02-07,6535835,Saint Francis,Kyle Charles,S,3,0,1,3,32,1,4,1,0,0
+2026-02-07,6535835,Saint Francis,Sam Lane,MB,3,5,0,10,0,0,0,0,0,1
+2026-02-07,6535835,Saint Francis,Jack Wolgemuth,L,3,0,0,0,1,0,0,4,0,0
+2026-02-07,6535835,Saint Francis,Brayden Gall,MB,3,2,2,7,0,0,0,0,1,2
+2026-02-07,6535835,Saint Francis,Nicholas Lynch,MB,3,8,10,25,0,0,4,6,0,0
+2026-02-07,6535835,Saint Francis,Jackson Decker,OH,1,0,1,3,0,0,1,1,0,1
+2026-02-07,6535835,Penn St.,Jaxon Herr,S,2,0,0,1,11,0,0,4,0,0
+2026-02-07,6535835,Penn St.,Ryan Merk,L,3,0,0,0,3,0,0,5,0,0
+2026-02-07,6535835,Penn St.,Tristan Hassell,OPP,3,7,2,18,0,0,3,2,1,2
+2026-02-07,6535835,Penn St.,Owen Rose,MB,3,2,1,3,0,1,1,0,0,3
+2026-02-07,6535835,Penn St.,Jaidyn Bethel,OH,3,6,0,11,1,0,1,2,1,2
+2026-02-07,6535835,Penn St.,Gaige Gabriel,MB,3,4,1,9,2,0,2,2,0,1
+2026-02-07,6535835,Penn St.,Sean Harvey,OH,3,11,2,20,1,1,0,3,1,0
+2026-02-07,6535835,Penn St.,Matthew Luoma,OH,2,3,1,8,0,0,0,2,0,0
+2026-02-07,6535835,Penn St.,Michael Schwob,S,3,2,0,2,15,1,1,5,0,1
+2026-02-07,6535142,Catawba,Mason Archer,L,4,3,1,6,31,1,2,3,2,0
+2026-02-07,6535142,Catawba,Ryan Ferguson,S,1,0,0,0,1,0,0,0,0,0
+2026-02-07,6535142,Catawba,Max Adkisson,L,4,0,0,0,1,0,0,10,0,0
+2026-02-07,6535142,Catawba,Cam Reeder,OPP,1,0,0,0,0,0,0,0,0,0
+2026-02-07,6535142,Catawba,Jacob Brown,MB,2,5,1,8,0,0,4,0,0,5
+2026-02-07,6535142,Catawba,Logan Neitzel,MB,2,1,2,5,0,0,1,1,0,2
+2026-02-07,6535142,Catawba,Anders Christianson,OH,4,9,5,23,0,0,3,5,0,2
+2026-02-07,6535142,Catawba,Leo Trainum,OH,2,0,0,0,0,0,0,0,0,0
+2026-02-07,6535142,Catawba,Miles Ginesi,L,1,0,0,0,0,0,1,0,0,0
+2026-02-07,6535142,Catawba,Justin Arrowood,OH,4,14,9,41,3,2,4,7,0,4
+2026-02-07,6535142,Catawba,Kekona Ulu,OH,4,6,7,20,3,0,5,6,0,1
+2026-02-07,6535142,Catawba,Wyatt Eastin,MB,4,3,0,8,0,1,1,0,0,0
+2026-02-07,6535142,Charleston (WV),Max Nissen,OH,4,6,4,21,1,1,1,4,0,1
+2026-02-07,6535142,Charleston (WV),Dimitris Manikas,MB,4,3,1,7,1,0,1,1,1,4
+2026-02-07,6535142,Charleston (WV),Marco Kost,OPP,3,0,0,0,0,0,1,0,0,0
+2026-02-07,6535142,Charleston (WV),Lucas Torres,OH,4,17,5,33,1,2,6,6,1,3
+2026-02-07,6535142,Charleston (WV),Tyler Roukey,L,4,0,0,0,2,0,0,4,0,0
+2026-02-07,6535142,Charleston (WV),Braxton Francis,MB,4,8,0,9,0,0,6,3,0,5
+2026-02-07,6535142,Charleston (WV),Samuel Alo,OH,1,2,0,2,0,1,3,1,0,1
+2026-02-07,6535142,Charleston (WV),Mikolaj Daszkiewicz,L,1,0,0,0,0,0,0,0,0,0
+2026-02-07,6535142,Charleston (WV),Conrad Spidsø,OPP,4,11,8,30,1,1,5,6,1,4
+2026-02-07,6535142,Charleston (WV),Yotam Briger,S,4,0,0,1,40,1,2,11,1,4
+2026-02-07,6535142,Charleston (WV),Tymoteusz Zadeberny,OH,4,0,0,1,0,0,0,2,0,0
+2026-02-07,6535505,FDU,Jackson Pool,MB,2,1,0,3,0,0,0,0,0,3
+2026-02-07,6535505,FDU,Panagiotis Kourmouzos,MB,1,4,0,4,1,0,1,0,0,0
+2026-02-07,6535505,FDU,Eli Nelson,OH,1,2,0,3,0,1,0,4,0,0
+2026-02-07,6535505,FDU,Andrew Michael,MB,2,1,0,1,1,1,0,0,0,2
+2026-02-07,6535505,FDU,Brandon Pho,S,2,0,1,2,14,0,1,7,0,3
+2026-02-07,6535505,FDU,Laydon Biro,OH,2,7,3,15,0,1,2,1,0,1
+2026-02-07,6535505,FDU,Troy Markle,S,1,1,0,3,9,0,0,2,0,1
+2026-02-07,6535505,FDU,Joao Petrucci da Silva,OH,2,2,3,10,1,2,0,0,0,1
+2026-02-07,6535505,FDU,Randy Delgado,L,2,0,0,0,2,0,0,8,0,0
+2026-02-07,6535505,FDU,Vinil Shah,OH,2,8,1,15,0,0,1,3,0,0
+2026-02-07,6535505,FDU,Diego Diaz,L,3,0,0,0,1,0,0,5,0,0
+2026-02-07,6535505,FDU,Timothy Smith,OH,1,1,4,6,1,2,0,1,0,0
+2026-02-07,6535505,FDU,Michael Ogorzalek,MB,1,0,2,3,1,0,0,0,0,1
+2026-02-07,6535505,FDU,Donald Smith,OPP,1,5,1,11,0,0,0,2,0,0
+2026-02-07,6535505,American Int'l,Toreign Foster,OH,3,5,1,11,1,0,3,1,0,2
+2026-02-07,6535505,American Int'l,Jamilson Almeida,OH,3,10,8,29,1,0,2,8,0,0
+2026-02-07,6535505,American Int'l,Dymittry Terra,MB,3,7,2,12,0,0,1,0,1,1
+2026-02-07,6535505,American Int'l,Fabian Lugo,L/DS,3,0,0,0,3,0,0,8,0,0
+2026-02-07,6535505,American Int'l,Emil Zhmaidziak,OH,3,9,5,24,1,0,3,2,0,1
+2026-02-07,6535505,American Int'l,Willie Lopez Morales,OH,1,0,0,0,0,0,1,0,0,0
+2026-02-07,6535505,American Int'l,Ray Peralta,OH,2,0,0,0,0,0,1,1,0,0
+2026-02-07,6535505,American Int'l,Robert Santana,OH,3,6,2,16,2,0,3,4,1,1
+2026-02-07,6535505,American Int'l,Rian Woods,S,2,1,1,3,22,0,1,2,0,1
+2026-02-07,6535505,American Int'l,Aidan Miller,S,3,0,0,0,6,0,1,1,0,0
+2026-02-07,6535505,American Int'l,JoJo Rosario,L/DS,2,0,0,0,0,0,0,0,0,0
+2026-02-07,6535797,Harvard,Quinn Bishop,OH,3,3,3,11,2,1,2,4,0,2
+2026-02-07,6535797,Harvard,Owen Woolbert,MB,3,3,2,11,1,1,0,4,1,2
+2026-02-07,6535797,Harvard,Zach Berty,OH,3,10,2,16,1,2,4,2,0,0
+2026-02-07,6535797,Harvard,Brian Thomas,MB,3,6,1,7,0,0,0,0,0,2
+2026-02-07,6535797,Harvard,Sawyer Nichols,OH,3,15,7,32,1,0,1,1,0,3
+2026-02-07,6535797,Harvard,Adrian Shevchuk,S,3,2,0,3,32,3,2,9,0,0
+2026-02-07,6535797,Harvard,Eric Su,L,2,0,0,0,0,0,0,0,0,0
+2026-02-07,6535797,Harvard,Thomas Phung,L,3,0,0,0,0,0,0,7,0,0
+2026-02-07,6535797,BYU,Connor Oldani,OH,3,14,2,28,1,1,3,3,0,4
+2026-02-07,6535797,BYU,Gavin Chambers,MB,3,4,2,7,0,1,1,0,1,6
+2026-02-07,6535797,BYU,Trent Moser,OH,3,13,2,20,0,1,3,4,0,2
+2026-02-07,6535797,BYU,Ian Little,OPP,3,1,1,3,0,0,0,0,0,1
+2026-02-07,6535797,BYU,Teilon-Jonathan Tufuga,OH,3,12,0,15,0,3,1,4,0,2
+2026-02-07,6535797,BYU,Tyler Herget,S,3,0,0,1,39,0,1,2,0,1
+2026-02-07,6535797,BYU,Trevor Herget,OH,1,2,0,4,0,0,0,0,0,0
+2026-02-07,6535797,BYU,Jackson Fife,L,3,0,0,0,3,0,0,6,0,0
+2026-02-07,6535797,BYU,Kyle Zediker,S,1,0,0,1,3,0,1,0,0,0
+2026-02-07,6535797,BYU,Max Philippe,MB,3,2,0,6,0,0,3,3,0,2
+2026-02-07,6535797,BYU,Cole Hauser,OH,3,1,0,1,0,0,2,0,0,0
+2026-02-07,6535338,Southern California,Cooper Keane,OH,1,0,0,0,0,0,0,0,0,0
+2026-02-07,6535338,Southern California,Kahale Clini,OH,3,3,3,6,1,1,3,5,0,0
+2026-02-07,6535338,Southern California,Caleb Blanchette,S,3,1,0,2,27,0,0,3,0,4
+2026-02-07,6535338,Southern California,Parker Tomkinson,MB,3,4,1,6,0,0,1,0,2,6
+2026-02-07,6535338,Southern California,Sterling Foley,OH,1,2,0,4,0,0,1,2,0,2
+2026-02-07,6535338,Southern California,Andrew Chapin,S,2,0,0,0,0,0,1,0,0,0
+2026-02-07,6535338,Southern California,Wesley Smith,MB,3,3,1,7,1,0,0,0,1,4
+2026-02-07,6535338,Southern California,Kale Cochran,OH,1,0,0,0,0,0,0,0,0,0
+2026-02-07,6535338,Southern California,Noah Roberts,OH,3,10,2,20,1,1,1,5,0,2
+2026-02-07,6535338,Southern California,Dillon Klein,OH,3,12,5,24,1,1,5,4,0,3
+2026-02-07,6535338,Southern California,Johnny Dykstra,L/DS,3,0,0,0,2,0,0,3,0,0
+2026-02-07,6535338,UC Santa Barbara,Ben Pearson,OH,3,8,4,21,0,2,3,3,0,0
+2026-02-07,6535338,UC Santa Barbara,Owen Loncar,OH,2,1,1,4,0,0,2,2,0,0
+2026-02-07,6535338,UC Santa Barbara,Cole Schobel,S,3,1,1,7,30,1,2,3,0,1
+2026-02-07,6535338,UC Santa Barbara,Dylan Pilkvist,MB,3,1,2,3,0,0,0,2,0,2
+2026-02-07,6535338,UC Santa Barbara,Ethan Saint,OH,1,0,0,1,0,0,0,0,0,0
+2026-02-07,6535338,UC Santa Barbara,Jason Walmer,S,3,0,0,0,1,0,0,3,0,0
+2026-02-07,6535338,UC Santa Barbara,George Bruening,OH,3,7,6,15,0,0,2,0,0,2
+2026-02-07,6535338,UC Santa Barbara,Josh Aruya,MB,3,4,3,12,0,0,2,0,0,1
+2026-02-07,6535338,UC Santa Barbara,Joe Wallace,L/DS,3,0,0,0,0,0,0,0,0,0
+2026-02-07,6535338,UC Santa Barbara,Riggs Guy,OH,3,11,7,27,0,0,2,5,0,0
+2026-02-07,6535459,UC Santa Cruz,Riley Norman,OH,3,3,0,8,1,0,3,6,1,0
+2026-02-07,6535459,UC Santa Cruz,Jordan Adejumo,OH,1,0,0,0,0,0,0,0,0,0
+2026-02-07,6535459,UC Santa Cruz,Evan Erickson,MB,3,5,2,12,0,3,1,0,1,1
+2026-02-07,6535459,UC Santa Cruz,Andres Espinoza,L,3,0,0,0,1,0,0,2,0,0
+2026-02-07,6535459,UC Santa Cruz,Cebrian Carter,OH,1,0,0,0,0,0,0,0,0,0
+2026-02-07,6535459,UC Santa Cruz,Johndiego White,S,1,0,0,0,0,0,0,0,0,0
+2026-02-07,6535459,UC Santa Cruz,Marcus Donchuanchom,L,3,0,0,1,2,0,0,1,0,0
+2026-02-07,6535459,UC Santa Cruz,James Audette,S,1,0,0,0,0,1,0,1,0,0
+2026-02-07,6535459,UC Santa Cruz,Noy Fisher,OPP,3,5,0,5,0,2,3,2,0,0
+2026-02-07,6535459,UC Santa Cruz,Drake Harris,OH,1,0,0,4,0,0,0,0,0,0
+2026-02-07,6535459,UC Santa Cruz,Ryan Williams,OPP,1,0,0,0,0,0,0,0,0,0
+2026-02-07,6535459,UC Santa Cruz,AJ Contreras,OH,2,6,3,17,0,0,3,4,0,0
+2026-02-07,6535459,UC Santa Cruz,Caio Valente,S,3,0,0,1,7,0,0,4,0,0
+2026-02-07,6535459,UC Santa Cruz,Logan Taylor,S,3,0,0,1,14,1,1,3,0,0
+2026-02-07,6535459,UC Santa Cruz,Isaac Fuentes,MB,1,0,0,0,0,0,0,0,0,0
+2026-02-07,6535459,UC Santa Cruz,Nick Nayak,OPP,3,3,2,12,0,0,0,0,1,2
+2026-02-07,6535459,UC Santa Cruz,Kyle Ownbey,S,3,5,0,7,1,1,1,1,0,1
+2026-02-07,6535459,Menlo,Kai Van Haaren,OH,2,3,0,7,0,0,1,0,0,0
+2026-02-07,6535459,Menlo,Alexandre Ferdani,OH,1,1,2,3,1,0,0,2,0,0
+2026-02-07,6535459,Menlo,Xavier Cordova,S,3,6,5,18,2,0,4,8,0,0
+2026-02-07,6535459,Menlo,Danny Smithers,L,3,0,0,0,0,0,1,5,0,0
+2026-02-07,6535459,Menlo,Joshua Friedman,S,3,1,0,7,20,0,3,1,0,0
+2026-02-07,6535459,Menlo,Garrett Hockman,MB,2,2,1,3,2,0,2,1,0,0
+2026-02-07,6535459,Menlo,Mathias Durfee,OPP,2,1,3,11,0,0,1,0,0,0
+2026-02-07,6535459,Menlo,Mark Ensalaco,OPP,3,8,3,19,1,2,5,3,0,0
+2026-02-07,6535459,Menlo,Gabriel Ocasio Lopez,S,1,0,0,0,0,0,0,0,0,0
+2026-02-07,6535459,Menlo,Vojtech Simunek,MB,3,6,2,10,0,0,0,2,0,0
+2026-02-07,6535459,Menlo,Max Jarrett,MB,1,1,1,3,0,0,0,1,2,0
+2026-02-07,6535658,Stanford,Evan Porter,L/DS,3,0,0,0,2,0,0,12,0,0
+2026-02-07,6535658,Stanford,Carson Kneisl,OH,3,3,0,6,0,0,0,1,0,0
+2026-02-07,6535658,Stanford,Erik Ask,OH,3,15,3,23,0,0,3,1,0,1
+2026-02-07,6535658,Stanford,Jacob Little-Phillips,S,3,1,0,3,27,3,4,7,0,2
+2026-02-07,6535658,Stanford,Ryan DuRoss,OH,3,1,0,1,0,1,2,0,0,0
+2026-02-07,6535658,Stanford,David Wolff,OH,3,4,0,9,3,0,1,1,0,3
+2026-02-07,6535658,Stanford,Ryan Gant,S,3,0,0,0,5,0,1,1,0,0
+2026-02-07,6535658,Stanford,Kaumana Carreira,MB,3,1,1,6,0,0,1,0,0,2
+2026-02-07,6535658,Stanford,Luke Morrison,OPP,3,9,2,17,1,2,1,5,0,0
+2026-02-07,6535658,Stanford,Luke McFall,MB,3,4,1,8,0,0,2,2,1,3
+2026-02-07,6535658,UC Merced,George Buljan,L,3,0,0,0,1,0,0,0,0,0
+2026-02-07,6535658,UC Merced,Max Niederberger,MB,3,5,1,12,0,0,0,1,0,1
+2026-02-07,6535658,UC Merced,Kaleb Cole,OPP,3,6,8,24,2,0,2,2,0,0
+2026-02-07,6535658,UC Merced,Donovan Guglielmana,OH,3,1,3,5,0,0,2,4,0,0
+2026-02-07,6535658,UC Merced,Toby Miller,S,3,3,1,8,17,1,2,3,0,1
+2026-02-07,6535658,UC Merced,Achilles Huang,,3,0,0,0,0,1,2,0,0,0
+2026-02-07,6535658,UC Merced,Jozef Lingenfelter,OH,2,0,2,7,1,0,0,1,0,0
+2026-02-07,6535658,UC Merced,Pomaikainokeakua Kahaulelio,L,3,0,0,0,0,0,0,5,0,0
+2026-02-07,6535658,UC Merced,Mason Stokes,OH,3,4,4,13,0,1,1,2,0,0
+2026-02-07,6535658,UC Merced,Daniel Del Grande,MB,3,3,1,10,1,0,1,1,1,0
+2026-02-07,6535433,Vanguard,Cole Oliver,OH,3,7,2,13,1,1,5,3,0,1
+2026-02-07,6535433,Vanguard,Matthew Pimentel,MB,1,0,0,0,0,0,0,0,0,0
+2026-02-07,6535433,Vanguard,Brock Henderson,S,3,2,1,3,16,1,3,1,0,0
+2026-02-07,6535433,Vanguard,Logan Freemon,OPP,3,3,4,18,1,0,2,3,0,1
+2026-02-07,6535433,Vanguard,Grant Veldman,OH,3,4,1,12,1,0,2,5,0,0
+2026-02-07,6535433,Vanguard,Braddock Duckworth,MB,3,4,2,8,0,0,0,0,0,1
+2026-02-07,6535433,Vanguard,Koa Laboy,OH,1,0,0,2,0,0,0,0,0,0
+2026-02-07,6535433,Vanguard,Logan Finley,MB,3,3,4,7,0,1,3,0,0,1
+2026-02-07,6535433,Vanguard,Caleb Peters,S,1,0,0,0,2,0,0,0,0,0
+2026-02-07,6535433,Vanguard,Jacob Bayston,L,3,0,0,0,0,0,0,3,0,0
+2026-02-07,6535433,UCLA,Cameron Thorne,MB,2,4,1,5,0,0,3,2,1,1
+2026-02-07,6535433,UCLA,Luca Curci,OH,1,0,0,0,0,0,0,0,0,0
+2026-02-07,6535433,UCLA,Jaidin Russell,OPP,1,3,0,3,0,0,1,1,0,3
+2026-02-07,6535433,UCLA,Christopher Hersh,MB,3,1,0,4,0,1,0,3,0,3
+2026-02-07,6535433,UCLA,David Decker,OPP,3,11,4,21,0,1,3,1,0,1
+2026-02-07,6535433,UCLA,Sean Kelly,OH,3,8,5,17,1,2,2,4,0,6
+2026-02-07,6535433,UCLA,Trent Taliaferro,S,2,0,0,0,2,0,1,1,0,0
+2026-02-07,6535433,UCLA,Andrew Rowan,S,3,0,0,0,31,1,6,1,0,1
+2026-02-07,6535433,UCLA,Spencer Graves,MB,1,0,0,0,0,0,0,0,0,1
+2026-02-07,6535433,UCLA,Chris Connelly,L,3,0,0,0,1,0,0,7,0,0
+2026-02-07,6535433,UCLA,Grayson Bradford,OH,1,2,0,3,0,0,0,0,0,0
+2026-02-07,6535433,UCLA,Zach Rama,OH,3,12,1,17,1,0,1,4,0,1
+2026-02-08,6535243,Purdue Fort Wayne,Hunter Hopkins,S,5,0,1,3,52,0,1,7,1,2
+2026-02-08,6535243,Purdue Fort Wayne,Andrew Mayer,L,5,0,0,0,1,0,0,2,0,0
+2026-02-08,6535243,Purdue Fort Wayne,Joaquin Jones,S,1,0,0,0,1,0,0,0,0,0
+2026-02-08,6535243,Purdue Fort Wayne,Carlo Huisden,OH,5,14,1,25,3,0,4,7,0,2
+2026-02-08,6535243,Purdue Fort Wayne,Vincent Spadoni,OH,2,6,3,10,0,1,1,3,0,1
+2026-02-08,6535243,Purdue Fort Wayne,Kaden Fosdick,MB,3,3,1,6,0,2,4,0,0,5
+2026-02-08,6535243,Purdue Fort Wayne,Raul Papaleo Jr.,L,5,0,0,0,0,0,0,6,0,0
+2026-02-08,6535243,Purdue Fort Wayne,Haven Wankerl,MB,5,5,3,14,0,1,4,1,0,0
+2026-02-08,6535243,Purdue Fort Wayne,Casey Lyons,OPP,2,4,2,10,0,0,0,0,0,3
+2026-02-08,6535243,Purdue Fort Wayne,Logan Muir,OPP,5,18,2,30,1,4,8,2,0,5
+2026-02-08,6535243,Purdue Fort Wayne,Ethan Skalski,OPP,4,10,2,17,0,0,1,4,0,0
+2026-02-08,6535243,Purdue Fort Wayne,Jean Paul Gonzalez,OH,1,0,0,0,0,0,0,0,0,0
+2026-02-08,6535243,Daemen,Aidan White,OH,5,1,0,5,0,0,0,0,0,0
+2026-02-08,6535243,Daemen,Patrick Mullen,MB,5,15,8,35,2,0,4,5,0,0
+2026-02-08,6535243,Daemen,Billy Wieberg,OH,5,15,3,26,2,3,4,2,1,2
+2026-02-08,6535243,Daemen,Maverick O'Neil,MB,5,7,2,12,0,0,3,0,1,2
+2026-02-08,6535243,Daemen,Jonas Drum,OH,5,0,0,0,0,0,0,1,0,0
+2026-02-08,6535243,Daemen,Jariel Giraud,S,5,0,0,3,42,0,3,13,0,2
+2026-02-08,6535243,Daemen,Peter Leicht,OH,5,8,2,11,0,0,1,1,1,2
+2026-02-08,6535243,Daemen,Lucas Pynn,DB,5,0,0,0,0,0,0,1,0,0
+2026-02-08,6535243,Daemen,Johnaustin Bly,OH,5,9,6,25,4,1,4,5,0,1
+2026-02-08,6535243,Daemen,Eddie Kwarciak,OH,4,0,0,0,0,0,0,1,0,0
+2026-02-08,6535243,Daemen,Kyle Zelasko,DB,5,0,0,0,1,0,0,3,0,0
+2026-02-08,6535116,Ohio St.,Jack O'Riordan,OH,3,7,4,19,0,2,1,2,1,1
+2026-02-08,6535116,Ohio St.,Tyler Tharpe,OPP,2,6,3,11,0,0,3,0,0,3
+2026-02-08,6535116,Ohio St.,Christian Teresi,S,1,3,3,6,5,3,2,1,0,0
+2026-02-08,6535116,Ohio St.,Daniel Hurley,OH,2,0,0,0,0,0,0,1,0,0
+2026-02-08,6535116,Ohio St.,Drew Hudson,L,3,0,0,0,1,0,0,5,0,0
+2026-02-08,6535116,Ohio St.,Daniel Henwood Rodriguez,S,3,2,1,3,29,1,5,1,0,2
+2026-02-08,6535116,Ohio St.,Stanislaw Chacinski,OH,3,0,0,0,0,1,1,0,0,0
+2026-02-08,6535116,Ohio St.,Eliel Salva-Torres,MB,3,5,0,6,0,0,1,1,1,2
+2026-02-08,6535116,Ohio St.,Brady Jones,MB,3,8,3,15,0,1,2,0,0,5
+2026-02-08,6535116,Ohio St.,Ian Nolte,OH,3,6,0,9,1,0,5,3,0,3
+2026-02-08,6535116,Central St. (OH),Preston Smith,OH,3,3,3,11,2,0,2,1,0,0
+2026-02-08,6535116,Central St. (OH),Deegan Symes,OH,1,0,0,0,0,0,1,0,0,0
+2026-02-08,6535116,Central St. (OH),Amir Taylor,MB,3,2,2,5,0,0,3,0,0,0
+2026-02-08,6535116,Central St. (OH),Benjamin Latham,L,3,0,0,0,0,0,0,5,0,0
+2026-02-08,6535116,Central St. (OH),Jaedyn Harris,OH,3,11,4,20,0,0,2,1,0,1
+2026-02-08,6535116,Central St. (OH),Toulmin Williams IV,MB,3,2,3,11,1,0,2,5,0,1
+2026-02-08,6535116,Central St. (OH),Adam Sheppard,S,1,0,0,0,0,0,0,0,0,0
+2026-02-08,6535116,Central St. (OH),Simon Falayi,MB,3,3,2,8,0,0,2,0,0,2
+2026-02-08,6535116,Central St. (OH),Bradley Patrick,S,3,0,1,1,17,0,1,1,0,0
