@@ -8,7 +8,7 @@ from .data import ROOT
 W, H, M = 1080, 1350, 84
 PER_SLIDE, MAX_SLIDES = 3, 20                       # Instagram allows 20 slides in a post
 BG, INK, MUTE, LINE = "#0A0F0D", "#FFFFFF", "#9CA8A2", "#22312A"
-GOOD, BAD = "#00FF66", "#FF6B4A"
+SOFT, FAINT = "#C5CEC9", "#74817A"                 # stat names, stat labels
 TOP, BOTTOM, LOGO = 222, 1246, 112
 NAMES = {"CUI": "Concordia Irvine", "FDU": "Fairleigh Dickinson", "UMES": "Md. Eastern Shore",
          "Southern California": "USC"}
@@ -105,45 +105,27 @@ def _bar(im, p_away, left, right, y, h):
 LABELS = (("kills", "Kills"), ("assists", "Assists"), ("digs", "Digs"), ("blocks", "Blocks"), ("aces", "Aces"))
 
 
-def _leaders(im, d, g, known, y):
-    """Five columns: who led the match in each stat, with a small team logo."""
+def _leaders(d, g, y):
+    """A quiet line under the bar: who led the match in each stat."""
     col = (W - 2 * M) / 5
     for i, (key, label) in enumerate(LABELS):
         rows = g["leaders"].get(key) or []
         cx = M + col * (i + .5)
         value = str(rows[0]["value"]) if rows else "0"
-        fv, fl = font(44, "ExtraBold"), font(30, "Medium")
-        wv, wl = d.textlength(value, font=fv), d.textlength(label, font=fl)
-        x = cx - (wv + 10 + wl) / 2
-        d.text((x, y), value, font=fv, fill=GOOD, anchor="lm")
-        d.text((x + wv + 10, y + 3), label, font=fl, fill=MUTE, anchor="lm")
-        rows = [r for r in rows if r["player"].strip()]     # some box scores leave a name out
-        if not rows:
-            continue
-        if len(rows) == 1:
-            who = rows[0]["player"].split(" ", 1)[-1]
-            f = fit(d, who, 32, col - 48, "SemiBold")
-            w = d.textlength(who, font=f)
-            _logo(im, rows[0]["team"], known, round(cx - (w + 36) / 2), y + 40, 28)
-            d.text((cx - (w + 36) / 2 + 36, y + 40), who, font=f, fill=INK, anchor="lm")
-        else:
-            names = [r["player"].split()[-1] for r in rows]
-            who = ", ".join(names) if len(rows) == 2 else f"{len(rows)} tied"
-            if d.textlength(who, font=font(26, "SemiBold")) > col - 10:
-                who = f"{len(rows)} tied"
-            d.text((cx, y + 40), who, font=fit(d, who, 32, col - 10, "SemiBold"), fill=INK, anchor="mm")
+        names = [r["player"].split(" ", 1)[-1] for r in rows if r["player"].strip()]
+        who = names[0] if len(names) == 1 else f"{len(names)} tied" if names else ""
+        text = f"{who} {value}".strip()
+        d.text((cx, y), label, font=font(26, "Medium"), fill=FAINT, anchor="mm")
+        d.text((cx, y + 34), text, font=fit(d, text, 32, col - 14, "SemiBold"), fill=SOFT, anchor="mm")
 
 
 def _match(im, d, g, known, palette, y, h, result):
     """Away team on the left, home team on the right, one bar between them."""
     home_fav = g["p_home"] >= 0.5
     where = "neutral site" if g["neutral"] else f"at {name(g['home'])}"
-    if result:
-        d.text((W / 2, y + 30), "Picked it" if g["hit"] else "Missed", font=font(36),
-               fill=GOOD if g["hit"] else BAD, anchor="mm")
-    else:
+    if not result:
         d.text((W / 2, y + 40), f"{g['time'] or 'Time TBA'}, {where}", font=font(36, "Medium"), fill=MUTE, anchor="mm")
-    cy, size = (y + 100, 96) if result else (y + 134, LOGO)
+    cy, size = (y + 82, 108) if result else (y + 134, LOGO)
     room = W / 2 - M - size - 24 - (84 if result else 14)
     for team, sets, fav, left in ((g["away"], g.get("away_sets"), not home_fav, True),
                                   (g["home"], g.get("home_sets"), home_fav, False)):
@@ -156,12 +138,12 @@ def _match(im, d, g, known, palette, y, h, result):
     if result:
         d.text((W / 2, cy), "-", font=font(60, "Medium"), fill=MUTE, anchor="mm")
     a, b = colors.pair(g["away"], g["home"], palette, known)
-    _bar(im, 1 - g["p_home"], a, b, y + (162 if result else 218), 64 if result else 80)
+    _bar(im, 1 - g["p_home"], a, b, y + (152 if result else 218), 68 if result else 80)
     if result:
         if any(g.get("leaders", {}).values()):
-            _leaders(im, d, g, known, y + 260)
+            _leaders(d, g, y + 262)
         else:
-            d.text((W / 2, y + 278), "Stat leaders not available", font=font(32, "Medium"), fill=MUTE, anchor="mm")
+            d.text((W / 2, y + 278), "Stat leaders not available", font=font(28, "Medium"), fill=FAINT, anchor="mm")
 
 
 def pages(cfg, title, day, games, result=False):
