@@ -1,4 +1,4 @@
-"""The every-other-week spreadsheet post: all teams with ranking points and season stats."""
+"""The monthly spreadsheet post: all teams with ranking points and season stats."""
 import json, math, re
 from collections import defaultdict
 from datetime import date, datetime, timedelta
@@ -16,9 +16,9 @@ def full(t):
 
 
 def due(day, cfg):
-    """True on the first date in config.json and every 14 days after it, until mid May."""
+    """True on the first date in config.json and every four weeks after it, until mid May."""
     first = date.fromisoformat(cfg["sheet_first"])
-    return day >= first and (day - first).days % 14 == 0 and day <= date(first.year, 5, 15)
+    return day >= first and (day - first).days % 28 == 0 and day <= date(first.year, 5, 15)
 
 
 def records(results, day):

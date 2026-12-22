@@ -287,7 +287,7 @@ def watch_final(day, names):
 
 
 def sheet_preview(day):
-    """The spreadsheet post for a past day, compared with two weeks before. Saved in the preview folder."""
+    """The spreadsheet post for a past day, compared with four weeks before. Saved in the preview folder."""
     d, res = date.fromisoformat(day), data.all_results()
     sh, _ = players.shares()
 
@@ -296,7 +296,7 @@ def sheet_preview(day):
                         {k: set(v) for k, v in sh.items() if k[0] == d.year})
         m.start_season(d.year)
         return m
-    old = upto(d - timedelta(days=14))
+    old = upto(d - timedelta(days=28))
     before = sorted((t for t in old.r if t in old.known), key=lambda t: -old.r[t])
     keep = sheet.HISTORY.read_bytes() if sheet.HISTORY.exists() else None
     print(sheet.make(d, upto(d), res, ROOT / "preview", CFG["hashtags"], {t: i for i, t in enumerate(before, 1)}))
