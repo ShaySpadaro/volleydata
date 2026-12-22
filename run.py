@@ -8,7 +8,7 @@
 """
 import json, os, sys
 from datetime import date, timedelta
-from picks import cards, colors, data, instagram, logos, model, players, sheet, teamstats
+from picks import cards, colors, data, instagram, logos, model, players, potw, sheet, teamstats
 from picks.data import D, ROOT, read_csv, write_csv
 
 CFG = json.loads((ROOT / "config.json").read_text())
@@ -135,6 +135,12 @@ def make():
             print(f"spreadsheet post made, {len(notes)} record notes")
         except Exception as e:                          # never let this stop today's picks
             print(f"spreadsheet post problem, carrying on: {e!r}")
+    if potw.due(today):                                 # made again by the backup run if late stats came in
+        try:
+            top = potw.make(today, m, results, folder, CFG["hashtags"])
+            print("player of the week: " + (top[0]["player"] if top else "not enough matches"))
+        except Exception as e:
+            print(f"player of the week problem, carrying on: {e!r}")
     if any(p["date"] == today.isoformat() for p in picks):
         print("today's picks are already locked")
     else:
@@ -189,6 +195,8 @@ def instagram_check():
 
 def preview(day):
     """Real matches and stats from a past day, picked using only what was known before it."""
+    if day.startswith("potw "):
+        return potw_preview(date.fromisoformat(day[5:]))
     d = date.fromisoformat(day)
     shares, _ = players.shares()
     m = model.build(data.all_results(), day, {k: v for k, v in shares.items() if k[0] < d.year},
@@ -207,6 +215,21 @@ def preview(day):
     grade(picks, games)
     results_post(day, picks, folder, rows)
     print(f"preview of {day}: {len(picks)} matches, {record(picks)}, leaders for {len({r['gid'] for r in rows})}")
+
+
+def potw_preview(d):
+    """Player of the week for a past Monday, from box scores loaded again."""
+    res, rows = data.all_results(), []
+    for r in res:
+        if (d - timedelta(days=7)).isoformat() <= r["date"] < d.isoformat() and r.get("gid"):
+            try:
+                rows += players.player_rows(players._raw(r["gid"]), r["date"], r["gid"])
+            except RuntimeError:
+                pass
+    write_csv(ROOT / "data" / "potw_preview.csv", rows, players.PLAYER_COLS)
+    m = model.build(res, d.isoformat())
+    for q in potw.make(d, m, res, ROOT / "preview", CFG["hashtags"], rows) or []:
+        print(q["player"], q["team"], q["pos"], round(q["score"], 1), {k: q[k] for k in players.PLAYER_NUMS})
 
 
 def sheet_preview(day):

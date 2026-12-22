@@ -71,6 +71,24 @@ TEAM_STATS = (("kills", "kills"), ("errors", "attackErrors"), ("attacks", "attac
 TEAM_COLS = ["date", "gid", "team", "sets"] + [n for n, _ in TEAM_STATS]
 
 
+PLAYER_NUMS = ["sets", "kills", "errors", "attacks", "assists", "aces", "serve_errors", "digs", "solos", "block_assists"]
+PLAYER_COLS = ["date", "gid", "team", "player", "pos"] + PLAYER_NUMS
+
+
+def player_rows(b, day, gid):
+    """Every player's full stat line for one match. Both teams must have stats."""
+    names, fields, out = {str(t["teamId"]): t["nameShort"] for t in b["teams"]}, dict(TEAM_STATS, sets="gamesPlayed"), []
+    if sum(bool(t.get("playerStats")) for t in b["teamBoxscore"]) < 2:
+        return []
+    for t in b["teamBoxscore"]:
+        for p in t["playerStats"]:
+            if p.get("participated") is not False:
+                out.append(dict(date=day, gid=gid, team=names.get(str(t["teamId"]), ""), pos=p.get("position") or "",
+                                player=f"{p.get('firstName') or ''} {p.get('lastName') or ''}".strip(),
+                                **{n: int(_num(p.get(fields[n]))) for n in PLAYER_NUMS}))
+    return out
+
+
 def team_totals(b, day, gid):
     """One row of team totals per side, or nothing if either side's stats are missing."""
     names = {str(t["teamId"]): t["nameShort"] for t in b["teams"]}
@@ -118,6 +136,7 @@ def update_boxes(results, today):
     """Load box scores not loaded yet. Old matches with no box score are given up on."""
     path, log = D / "boxes.csv", D / "boxes_done.json"
     rows, lead, totals = read_csv(path), read_csv(D / "leaders.csv"), read_csv(D / "team_box.csv")
+    lines = read_csv(D / "player_box.csv")
     done = set(json.loads(log.read_text())) if log.exists() else set()
     todo = [r for r in results if r.get("gid") and r["gid"] not in done]
     fresh = (today - timedelta(days=5)).isoformat()
@@ -127,6 +146,7 @@ def update_boxes(results, today):
             raw = _raw(r["gid"])
             box = _players(raw)
             totals += team_totals(raw, r["date"], r["gid"])
+            lines += player_rows(raw, r["date"], r["gid"])
             rows += [dict(date=r["date"], gid=r["gid"], team=t, player=p, value=v) for t, p, v, _ in box]
             lead += [dict(date=r["date"], gid=r["gid"], **x) for x in leaders(box)]
             done.add(r["gid"])
@@ -143,6 +163,7 @@ def update_boxes(results, today):
     write_csv(path, rows, BOX_COLS)
     write_csv(D / "leaders.csv", lead, LEADER_COLS)
     write_csv(D / "team_box.csv", totals, TEAM_COLS)
+    write_csv(D / "player_box.csv", lines, PLAYER_COLS)
     log.write_text(json.dumps(sorted(done)))
     print(f"box scores: {got} new, {len(todo) - got} not available")
 
