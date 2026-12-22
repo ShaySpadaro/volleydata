@@ -2,7 +2,7 @@
 from collections import defaultdict
 from datetime import timedelta
 from PIL import Image, ImageDraw, ImageFilter, ImageOps
-from . import cards as c, headshots, logos, players
+from . import cards as c, headshots, logos, players, positions
 from .data import D, ROOT, read_csv, write_csv
 from .sheet import full
 
@@ -175,7 +175,10 @@ COLS = ["player", "team", "position", "record", "kills", "hitting", "aces", "blo
 
 def _ranked(day, m, results, rows):
     listed = {r["team"] for r in read_csv(D / f"teams_{day.year}.csv")}
-    return pick(day, rows or read_csv(D / "player_box.csv"), results, m, listed)
+    ranked, known = pick(day, rows or read_csv(D / "player_box.csv"), results, m, listed), positions.table(day.year)
+    for p in ranked:                                    # the school's roster beats the NCAA's box scores
+        p["pos"] = known.get((p["team"], players.key(p["player"])), p["pos"])
+    return ranked
 
 
 def candidates(day, m, results, folder, rows=None):
@@ -183,7 +186,13 @@ def candidates(day, m, results, folder, rows=None):
     ranked = _ranked(day, m, results, rows)
     if len(ranked) < 10:
         return []
-    headshots.save_all(day.year, list(dict.fromkeys((p["team"], p["player"]) for p in ten(ranked) + ranked[:EXTRA])))
+    people = list(dict.fromkeys((p["team"], p["player"]) for p in ten(ranked) + ranked[:EXTRA]))
+    try:
+        positions.update(day.year, people, day)
+        ranked = _ranked(day, m, results, rows)
+    except Exception as e:                              # the NCAA's positions still work
+        print(f"  roster positions problem, carrying on: {e!r}")
+    headshots.save_all(day.year, people)
     out = []
     for p in ten(ranked):
         w = sum(x["us"] > x["them"] for x in p["matches"])
