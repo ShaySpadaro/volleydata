@@ -129,6 +129,8 @@ def leaders(box):
         top = max((b[3][name] for b in box), default=0)
         if top > 0:
             out += [dict(stat=name, value=int(top), team=b[0], player=b[1]) for b in box if b[3][name] == top]
+    if any(not r["player"].strip() for r in out):       # the NCAA sometimes sends stats without names
+        return []
     return out
 
 

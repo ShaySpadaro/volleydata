@@ -66,21 +66,55 @@ def make_picks(day, games, m, stamp, now_epoch=None):
     return sorted(out, key=lambda g: -g["level"])       # best matchups first, so people start swiping
 
 
+def picks_caption(day, games):
+    """Opens with the best close match, or the best match of the day if nothing is close."""
+    close = [g for g in games if 0.45 <= g["p_home"] <= 0.55]
+    fair = [g for g in games if 0.1 <= g["p_home"] <= 0.9]
+    g = (close or fair or games)[0]                     # games come in with the best matchup first
+    home, away, p = sheet.full(g["home"]), sheet.full(g["away"]), g["p_home"]
+    if close:
+        hook = f"{away} {'vs' if g['neutral'] else 'at'} {home} is basically a coin flip. Who you got?"
+    else:
+        fav, dog = (home, away) if p >= 0.5 else (away, home)
+        hook = f"I've got {fav} at {cards.pct(max(p, 1 - p))} to beat {dog}. Too high or too low?"
+    n = len(games)
+    return f"{hook}\n\n" + (f"Win chances for {'both' if n == 2 else f'all {n}'} matches on {cards.nice_date(day)}." if n > 1 else
+                            f"The only match on {cards.nice_date(day)}.") + f"\n\n{CFG['hashtags']}"
+
+
+def results_caption(day, games):
+    """Opens with the biggest upset, or the record if every pick was right."""
+    w, l = record(games)
+    missed = [g for g in games if not g["hit"]]
+    if missed:
+        g = max(missed, key=lambda g: abs(g["p_home"] - 0.5))
+        won_home = g["home_sets"] > g["away_sets"]
+        win, lose = (g["home"], g["away"]) if won_home else (g["away"], g["home"])
+        p = g["p_home"] if won_home else 1 - g["p_home"]
+        hook = (f"I gave {sheet.full(win)} a {cards.pct(p)} chance against {sheet.full(lose)}. They won anyway." if p < 0.4
+                else f"{sheet.full(win)} over {sheet.full(lose)} got me.")
+    elif w > 1:
+        hook = f"{w} for {w}. Don't get used to it."
+    else:
+        g = games[0]
+        a, b = (g["home"], g["away"]) if g["home_sets"] > g["away_sets"] else (g["away"], g["home"])
+        hook = f"One match, one right: {sheet.full(a)} over {sheet.full(b)}."
+    ask = "How did you do?" if not missed else "Which result surprised you most?" if len(games) > 1 else "Did you see it coming?"
+    return f"{hook}\n\n{w}-{l} on {cards.nice_date(day)}. {ask}\n\n{CFG['hashtags']}"
+
+
 def picks_post(day, games, folder):
     cards.save(cards.pages(CFG, "", day, games), folder, "picks")
-    (folder / "picks_caption.txt").write_text(
-        f"Win chances for {cards.nice_date(day)}.\n\n{CFG['hashtags']}", encoding="utf-8")
+    (folder / "picks_caption.txt").write_text(picks_caption(day, games), encoding="utf-8")
 
 
 def results_post(day, games, folder, rows=None):
-    w, l = record(games)
     lead = {}
     for r in rows or read_csv(D / "leaders.csv"):
         lead.setdefault(r["gid"], {}).setdefault(r["stat"], []).append(r)
     games = [{**g, "leaders": lead.get(g["gid"], {}) if g["gid"] else {}} for g in games]
     cards.save(cards.pages(CFG, "Results from", day, games, result=True), folder, "results")
-    (folder / "results_caption.txt").write_text(
-        f"Results for {cards.nice_date(day)}: {w}-{l}.\n\n{CFG['hashtags']}", encoding="utf-8")
+    (folder / "results_caption.txt").write_text(results_caption(day, games), encoding="utf-8")
 
 
 def save_rankings(m):
