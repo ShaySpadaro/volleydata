@@ -46,7 +46,7 @@ def _box(gid):
                     if p.get("participated") is False:
                         continue
                     v = _num(p.get("points")) + .2 * _num(p.get("assists")) + .3 * _num(p.get("digs"))
-                    out.append((names[str(t["teamId"])], f"{p['firstName']} {p['lastName']}", round(v, 2),
+                    out.append((names[str(t["teamId"])], f"{p.get('firstName') or ''} {p.get('lastName') or ''}".strip(), round(v, 2),
                                 {name: _num(p.get(field)) for name, field in STATS}))
             if out:
                 return out

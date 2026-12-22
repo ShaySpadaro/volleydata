@@ -117,6 +117,7 @@ def _leaders(im, d, g, known, y):
         x = cx - (wv + 10 + wl) / 2
         d.text((x, y), value, font=fv, fill=GOOD, anchor="lm")
         d.text((x + wv + 10, y + 3), label, font=fl, fill=MUTE, anchor="lm")
+        rows = [r for r in rows if r["player"].strip()]     # some box scores leave a name out
         if not rows:
             continue
         if len(rows) == 1:

@@ -108,8 +108,11 @@ def make():
                 print(f"player data problem, carrying on: {e!r}")
     y = [p for p in picks if p["date"] == yday.isoformat() and p["hit"] is not None]
     if y and not (ROOT / "posts" / yday.isoformat() / "results_caption.txt").exists():
-        results_post(yday.isoformat(), y, ROOT / "posts" / yday.isoformat())
-        print(f"results for {yday}: {record(y)}")
+        try:
+            results_post(yday.isoformat(), y, ROOT / "posts" / yday.isoformat())
+            print(f"results for {yday}: {record(y)}")
+        except Exception as e:                          # never let this stop today's picks
+            print(f"results post problem, carrying on: {e!r}")
     shares, _ = players.shares()
     lineups = {}
     for r in read_csv(D / "boxes.csv"):
