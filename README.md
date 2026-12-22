@@ -2,12 +2,12 @@
 
 Daily win percentages for every NCAA D1 and D2 men's volleyball match, plus the results the next day.
 
-## What it does each morning (about 8:17 am Eastern)
+## What it does each morning (about 9 am in Slovenia, 3 am Eastern)
 1. Pulls yesterday's scores and box scores, and grades yesterday's picks.
 2. Rechecks team roster pages (each one weekly), then updates every team's rating.
 3. Makes a win % for each of today's matches and locks it in `data/picks.csv`.
 4. Draws the slides and writes the captions in `posts/<date>/`.
-5. Posts both carousels to Instagram, if the two keys below are set. Without them, post by hand from the folder.
+5. Stops there. Posts are checked and put on Instagram by hand.
 
 ## The model
 An Elo rating for each team. A 3-0 win moves it more than a 3-2 win, home teams get a boost, and ratings
@@ -34,7 +34,9 @@ or leave it: for those teams the bot learns the roster from their first two box 
 2. Edit `config.json` with your page name and handle.
 3. Actions tab > Daily picks > Run workflow. The first run also loads the whole 2026 season, with box scores, so give it 15 to 30 minutes.
 
-### Automatic posting
+### Automatic posting (off)
+The code for this is still here (`python run.py publish`), but the daily run does not use it. To turn it on:
+
 1. The Instagram account must be a public Creator or Business account.
 2. At developers.facebook.com/apps, create an app with the use case "Manage messaging & content on Instagram" and
    connect it to a business portfolio.

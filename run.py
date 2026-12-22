@@ -108,7 +108,11 @@ def make():
             except Exception as e:                      # picks still go out without player data
                 print(f"player data problem, carrying on: {e!r}")
     y = [p for p in picks if p["date"] == yday.isoformat() and p["hit"] is not None]
-    if y and not (ROOT / "posts" / yday.isoformat() / "results_caption.txt").exists():
+    log = D / "last_run.json"
+    last = json.loads(log.read_text()) if log.exists() else {}
+    have = {x["gid"] for x in read_csv(D / "leaders.csv")}
+    got = [yday.isoformat(), len(y), sum(p["gid"] in have for p in y)]
+    if y and last.get("results") != got:            # made again if late scores or stats came in
         try:
             results_post(yday.isoformat(), y, ROOT / "posts" / yday.isoformat())
             print(f"results for {yday}: {record(y)}")
@@ -130,6 +134,11 @@ def make():
             picks += new
         print(f"{len(new)} picks for {today}")
     save_picks(picks)
+    log.write_text(json.dumps(dict(
+        ran_at=now.isoformat(timespec="minutes"), date=today.isoformat(), results=got,
+        picks_today=sum(p["date"] == today.isoformat() for p in picks),
+        yesterday_without_result=[f"{p['away']} at {p['home']}" for p in picks
+                                  if p["date"] == yday.isoformat() and p["hit"] is None]), indent=1))
 
 
 def publish():
@@ -198,6 +207,7 @@ def check():
         d = start + timedelta(days=i)
         counts[d] = len(data.games_on(d))
         print(f"{d:%a %b} {d.day}: {counts[d]} matches")
+    (D / "upcoming.json").write_text(json.dumps({d.isoformat(): n for d, n in counts.items()}, indent=1))
     if not any(counts.values()):
         print("SCHEDULE IS EMPTY for this week. If it is still empty the day before opening night, "
               "fill in data/manual_games.csv.")

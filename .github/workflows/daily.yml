@@ -1,8 +1,8 @@
 name: Daily picks
 on:
   schedule:
-    - cron: "17 13 * * *"   # 8:17 am Eastern in winter (9:17 in summer time), 2:17 pm in Slovenia
-    - cron: "47 15 * * *"   # backup run; does nothing if the first one worked
+    - cron: "7 8 * * *"     # 9:07 am in Slovenia, after the last West Coast and Hawaii matches
+    - cron: "49 8 * * *"    # backup run; adds any late scores, never changes a pick
   workflow_dispatch:
     inputs:
       preview:
@@ -36,24 +36,12 @@ jobs:
           if [ -d preview ]; then git add preview; fi
           git diff --cached --quiet || git commit -m "Picks $(date -u +%F)"
           git push
-          echo "POST_SHA=$(git rev-parse HEAD)" >> "$GITHUB_ENV"
       - name: Is the schedule loaded?
         continue-on-error: true
         run: python run.py check
-      - name: Check the Instagram key
-        continue-on-error: true
-        env:
-          IG_TOKEN: ${{ secrets.IG_TOKEN }}
-          IG_USER_ID: ${{ secrets.IG_USER_ID }}
-        run: python run.py instagram
-      - name: Post to Instagram
-        env:
-          IG_TOKEN: ${{ secrets.IG_TOKEN }}
-          IG_USER_ID: ${{ secrets.IG_USER_ID }}
-        run: python run.py publish
-      - name: Save post log
+      - name: Save schedule check
         if: always()
         run: |
           git add data
-          git diff --cached --quiet || git commit -m "Post log"
+          git diff --cached --quiet || git commit -m "Schedule check"
           git push
