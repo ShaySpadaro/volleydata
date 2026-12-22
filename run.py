@@ -10,7 +10,7 @@ from picks.data import D, ROOT, read_csv, write_csv
 
 CFG = json.loads((ROOT / "config.json").read_text())
 PICKS, POSTED = D / "picks.csv", D / "posted.json"
-COLS = ["date", "time", "away", "home", "neutral", "p_home", "made_at", "home_sets", "away_sets", "hit"]
+COLS = ["date", "time", "away", "home", "neutral", "p_home", "made_at", "home_sets", "away_sets", "hit", "gid"]
 
 
 def load_picks():
@@ -42,7 +42,9 @@ def grade(picks, results):
     for p in picks:
         got = final.get((p["date"], frozenset((p["home"], p["away"]))))
         if p["hit"] is None and got:
-            r = got.pop(0)
+            r = next((g for g in got if p["gid"] and g.get("gid") == p["gid"]), got[0])
+            got.remove(r)
+            p["gid"] = r.get("gid") or p["gid"]
             hs, as_ = int(r["home_sets"]), int(r["away_sets"])
             if r["home"] != p["home"]:
                 hs, as_ = as_, hs
@@ -54,7 +56,7 @@ def make_picks(day, games, m, stamp, now_epoch=None):
     for g in games:
         started = not g["pre"] or (now_epoch and g["epoch"] and g["epoch"] <= now_epoch)
         if not started:
-            out.append(dict(date=day.isoformat(), time=g["time"], away=g["away"], home=g["home"],
+            out.append(dict(date=day.isoformat(), gid=g.get("gid", ""), time=g["time"], away=g["away"], home=g["home"],
                             neutral=g["neutral"], p_home=m.predict(g["home"], g["away"], g["neutral"]),
                             made_at=stamp, home_sets=None, away_sets=None, hit=None,
                             level=min(m.r.get(g["home"], 1000), m.r.get(g["away"], 1000))))
@@ -69,6 +71,10 @@ def picks_post(day, games, folder):
 
 def results_post(day, games, folder):
     w, l = record(games)
+    lead = {}
+    for r in read_csv(D / "leaders.csv"):
+        lead.setdefault(r["gid"], {}).setdefault(r["stat"], []).append(r)
+    games = [{**g, "leaders": lead.get(g["gid"], {}) if g["gid"] else {}} for g in games]
     cards.save(cards.pages(CFG, "Results from", day, games, result=True), folder, "results")
     (folder / "results_caption.txt").write_text(
         f"Results for {cards.nice_date(day)}: {w}-{l}.\n\n{CFG['hashtags']}", encoding="utf-8")

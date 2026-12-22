@@ -1,21 +1,25 @@
-"""Team logos from the NCAA site, saved as PNGs in data/logos."""
+"""Team logos from the NCAA site, in the versions made for dark backgrounds.
+
+data/logos has the regular ones (used to find school colors), data/logos_dark the ones on the posts."""
 import io, time, urllib.request
 from datetime import date, timedelta
 from PIL import Image, ImageChops, ImageStat
 from . import data
 from .data import D, read_csv, write_csv
 
-NAMES, FOLDER = D / "logo_names.csv", D / "logos"
+NAMES, FOLDER, DARK = D / "logo_names.csv", D / "logos", D / "logos_dark"
 SOURCES = ("https://www.ncaa.com/sites/default/files/images/logos/schools/bgl/{}.svg",
            "https://ncaa-api.henrygd.me/logo/{}.svg")
+DARK_SOURCES = ("https://www.ncaa.com/sites/default/files/images/logos/schools/bgd/{}.svg",
+                "https://ncaa-api.henrygd.me/logo/{}.svg?dark=true")
 
 
 def slugs():
     return {r["team"]: r["slug"] for r in read_csv(NAMES)}
 
 
-def path(team, known):
-    p = FOLDER / f"{known.get(team, '')}.png"
+def path(team, known, dark=False):
+    p = (DARK if dark else FOLDER) / f"{known.get(team, '')}.png"
     return p if known.get(team) and p.exists() else None
 
 
@@ -28,9 +32,9 @@ def _is_blank(im):
     return max(diff) < 4
 
 
-def _download(slug):
+def _download(slug, sources=SOURCES):
     import cairosvg
-    for src in SOURCES:
+    for src in sources:
         try:
             req = urllib.request.Request(src.format(slug), headers={"User-Agent": "Mozilla/5.0 (volleydata bot)"})
             with urllib.request.urlopen(req, timeout=25) as r:
@@ -60,6 +64,7 @@ def update(games):
             if g.get(side + "_slug"):
                 known[g[side]] = g[side + "_slug"]
     FOLDER.mkdir(exist_ok=True)
+    DARK.mkdir(exist_ok=True)
     missing = []
     for team, slug in sorted(known.items()):
         p = FOLDER / f"{slug}.png"
@@ -69,6 +74,12 @@ def update(games):
                 im.save(p)
             else:
                 missing.append(team)
+            time.sleep(0.2)
+        q = DARK / f"{slug}.png"
+        if p.exists() and not q.exists():
+            im = _download(slug, DARK_SOURCES)
+            if im:
+                im.save(q)
             time.sleep(0.2)
     write_csv(NAMES, [dict(team=t, slug=s) for t, s in sorted(known.items())], ["team", "slug"])
     print(f"logos: {len(known) - len(missing)} of {len(known)} teams" + (f", none for {', '.join(missing)}" if missing else ""))

@@ -7,6 +7,8 @@ from .data import D, read_csv, write_csv
 
 BOX_HASH = "4320484382257c2a7ac3be318db2dee09a7fb74029448825c285d5dbdda365ae"
 BOX_COLS = ["date", "gid", "team", "player", "value"]
+STATS = (("kills", "kills"), ("assists", "assists"), ("digs", "digs"), ("blocks", "totalBlocks"), ("aces", "serviceAces"))
+LEADER_COLS = ["date", "gid", "stat", "value", "team", "player"]
 ROSTER_COLS = ["season", "team", "player", "checked"]
 
 
@@ -27,7 +29,7 @@ def _num(v):
 
 
 def _box(gid):
-    """[(team, player, value)] for everyone who played."""
+    """[(team, player, value, stats)] for everyone who played."""
     q = urllib.parse.urlencode({
         "extensions": json.dumps({"persistedQuery": {"version": 1, "sha256Hash": BOX_HASH}}),
         "variables": json.dumps({"contestId": gid, "staticTestEnv": None})})
@@ -44,7 +46,8 @@ def _box(gid):
                     if p.get("participated") is False:
                         continue
                     v = _num(p.get("points")) + .2 * _num(p.get("assists")) + .3 * _num(p.get("digs"))
-                    out.append((names[str(t["teamId"])], f"{p['firstName']} {p['lastName']}", round(v, 2)))
+                    out.append((names[str(t["teamId"])], f"{p['firstName']} {p['lastName']}", round(v, 2),
+                                {name: _num(p.get(field)) for name, field in STATS}))
             if out:
                 return out
             err = ValueError("empty box score")
@@ -53,17 +56,29 @@ def _box(gid):
     raise RuntimeError(str(err))
 
 
+def leaders(box):
+    """Who led the match in each stat. Ties are all kept."""
+    out = []
+    for name, _ in STATS:
+        top = max((b[3][name] for b in box), default=0)
+        if top > 0:
+            out += [dict(stat=name, value=int(top), team=b[0], player=b[1]) for b in box if b[3][name] == top]
+    return out
+
+
 def update_boxes(results, today):
     """Load box scores not loaded yet. Old matches with no box score are given up on."""
     path, log = D / "boxes.csv", D / "boxes_done.json"
-    rows = read_csv(path)
+    rows, lead = read_csv(path), read_csv(D / "leaders.csv")
     done = set(json.loads(log.read_text())) if log.exists() else set()
     todo = [r for r in results if r.get("gid") and r["gid"] not in done]
     fresh = (today - timedelta(days=5)).isoformat()
     got, row_of_fails = 0, []
     for r in todo:
         try:
-            rows += [dict(date=r["date"], gid=r["gid"], team=t, player=p, value=v) for t, p, v in _box(r["gid"])]
+            box = _box(r["gid"])
+            rows += [dict(date=r["date"], gid=r["gid"], team=t, player=p, value=v) for t, p, v, _ in box]
+            lead += [dict(date=r["date"], gid=r["gid"], **x) for x in leaders(box)]
             done.add(r["gid"])
             got += 1
             done.update(row_of_fails)      # the site works, so those really have no box score
@@ -76,6 +91,7 @@ def update_boxes(results, today):
                 break
         time.sleep(0.35)
     write_csv(path, rows, BOX_COLS)
+    write_csv(D / "leaders.csv", lead, LEADER_COLS)
     log.write_text(json.dumps(sorted(done)))
     print(f"box scores: {got} new, {len(todo) - got} not available")
 
