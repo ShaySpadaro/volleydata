@@ -30,21 +30,9 @@ picks worse, so it is left out.
 or leave it: for those teams the bot learns the roster from their first two box scores.
 
 ## Setup
-1. Put these files in a **public** GitHub repo (Instagram has to be able to load the images).
+1. Put these files in a GitHub repo.
 2. Edit `config.json` with your page name and handle.
 3. Actions tab > Daily picks > Run workflow. The first run also loads the whole 2026 season, with box scores, so give it 15 to 30 minutes.
-
-### Automatic posting (off)
-The code for this is still here (`python run.py publish`), but the daily run does not use it. To turn it on:
-
-1. The Instagram account must be a public Creator or Business account.
-2. At developers.facebook.com/apps, create an app with the use case "Manage messaging & content on Instagram" and
-   connect it to a business portfolio.
-3. Use cases > Customize > API setup with Unified login. Create a configuration from the template. It must include
-   `instagram_basic` and `instagram_content_publish`. Pick "never" for expiration if it is offered.
-4. Add the Instagram account as an Instagram Tester and accept the invite on instagram.com.
-5. Generate a token and save it in this repo: Settings > Secrets and variables > Actions, named `IG_TOKEN`.
-   Never put it in a file or a chat. If the log says the account ID was not found, add it as `IG_USER_ID`.
 
 ## When the NCAA feed is missing a match
 Add a row to `data/manual_games.csv` using the NCAA's short team names (see `data/history.csv`). Example:
