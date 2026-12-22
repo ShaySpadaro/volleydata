@@ -160,8 +160,8 @@ def reasons(p):
     if main["p"] <= .3:
         out.append(("dog", f"{us} needs a big night from him to beat {opp}."))
     if 1 < p["place"] <= 10:
-        out.append(("leader", "One of the top ten in the country in kills a match."))
-    out.append(("average", f"He's averaging {p['avg']:.1f} kills a match."))
+        out.append(("leader", "One of the top ten in the country in kills per match."))
+    out.append(("average", f"He's averaging {p['avg']:.1f} kills per match."))
     return out
 
 
