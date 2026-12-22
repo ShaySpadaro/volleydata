@@ -113,10 +113,13 @@ def _leaders(d, g, y):
         cx = M + col * (i + .5)
         value = str(rows[0]["value"]) if rows else "0"
         names = [r["player"].split(" ", 1)[-1] for r in rows if r["player"].strip()]
-        who = names[0] if len(names) == 1 else f"{len(names)} tied" if names else ""
-        text = f"{who} at {value}" if len(names) > 1 else f"{who} {value}".strip()
         d.text((cx, y), label, font=font(26, "Medium"), fill=FAINT, anchor="mm")
-        d.text((cx, y + 34), text, font=fit(d, text, 32, col - 14, "SemiBold"), fill=SOFT, anchor="mm")
+        if len(names) > 2:
+            lines = [f"{len(names)} tied at {value}"]
+        else:                                               # a two-way tie gets both names, one above the other
+            lines = [f"{n} {value}" for n in names] or [value]
+        for k, text in enumerate(lines):
+            d.text((cx, y + 33 + 31 * k), text, font=fit(d, text, 31, col - 14, "SemiBold"), fill=SOFT, anchor="mm")
 
 
 def _match(im, d, g, known, palette, y, h, result):
@@ -141,7 +144,7 @@ def _match(im, d, g, known, palette, y, h, result):
     _bar(im, 1 - g["p_home"], a, b, y + (152 if result else 218), 68 if result else 80)
     if result:
         if any(g.get("leaders", {}).values()):
-            _leaders(d, g, y + 262)
+            _leaders(d, g, y + 250)
         else:
             d.text((W / 2, y + 278), "Stat leaders not available", font=font(28, "Medium"), fill=FAINT, anchor="mm")
 
