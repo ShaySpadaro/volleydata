@@ -9,7 +9,7 @@ W, H, M = 1080, 1350, 72
 PER_SLIDE, MAX_SLIDES = 3, 20                       # Instagram allows 20 slides in a post
 BG, INK, MUTE, LINE = "#FFFFFF", "#111827", "#6B7280", "#E5E7EB"
 GOOD, BAD = "#0F766E", "#C2410C"
-TOP, BOTTOM, LOGO = 196, 1236, 116
+TOP, BOTTOM, LOGO = 212, 1236, 116
 NAMES = {"CUI": "Concordia Irvine", "FDU": "Fairleigh Dickinson", "UMES": "Md. Eastern Shore",
          "Southern California": "USC"}
 
@@ -109,11 +109,11 @@ def _match(im, d, g, known, palette, y, h, result):
     home_fav = g["p_home"] >= 0.5
     where = "neutral site" if g["neutral"] else f"at {name(g['home'])}"
     if result:
-        d.text((W / 2, y + 40), "Picked it" if g["hit"] else "Missed", font=font(38),
+        d.text((W / 2, y + 38), "Picked it" if g["hit"] else "Missed", font=font(38),
                fill=GOOD if g["hit"] else BAD, anchor="mm")
     else:
-        d.text((W / 2, y + 40), f"{g['time'] or 'Time TBA'}, {where}", font=font(36, "Medium"), fill=MUTE, anchor="mm")
-    cy = y + 136
+        d.text((W / 2, y + 38), f"{g['time'] or 'Time TBA'}, {where}", font=font(36, "Medium"), fill=MUTE, anchor="mm")
+    cy = y + 132
     room = W / 2 - M - LOGO - 24 - (84 if result else 14)
     for team, sets, fav, left in ((g["away"], g.get("away_sets"), not home_fav, True),
                                   (g["home"], g.get("home_sets"), home_fav, False)):
@@ -126,7 +126,7 @@ def _match(im, d, g, known, palette, y, h, result):
     if result:
         d.text((W / 2, cy), "-", font=font(60, "Medium"), fill=MUTE, anchor="mm")
     a, b = colors.pair(g["away"], g["home"], palette, known)
-    _bar(im, 1 - g["p_home"], a, b, y + 222, 80)
+    _bar(im, 1 - g["p_home"], a, b, y + 216, 80)
 
 
 def pages(cfg, title, day, games, result=False):
@@ -140,8 +140,10 @@ def pages(cfg, title, day, games, result=False):
     for i in range(n):
         im = Image.new("RGB", (W, H), BG)
         d = ImageDraw.Draw(im)
-        d.text((M, 104), title, font=font(84, "ExtraBold"), fill=INK, anchor="lm")
-        d.text((W - M, 108), nice_date(day), font=font(44, "Medium"), fill=MUTE, anchor="rm")
+        mark = Image.open(ROOT / "brand" / "volleydata_post.png").convert("RGBA")
+        mark = mark.resize((620, round(mark.height * 620 / mark.width)), Image.LANCZOS)
+        im.paste(mark, ((W - 620) // 2, round(82 - mark.height / 2)), mark)
+        d.text((W / 2, 162), f"{title} {nice_date(day)}".strip(), font=font(48, "SemiBold"), fill=INK, anchor="mm")
         h = (BOTTOM - TOP) / 3
         chunk = games[i * per:(i + 1) * per]
         for j in range(len(chunk) + 1):
@@ -150,9 +152,7 @@ def pages(cfg, title, day, games, result=False):
         for j, g in enumerate(chunk):
             _match(im, d, g, known, palette, TOP + j * h, h, result)
         fy = (BOTTOM + H) / 2
-        mark = Image.open(ROOT / "brand" / "volleydata_post.png").convert("RGBA")
-        mark = mark.resize((400, round(mark.height * 400 / mark.width)), Image.LANCZOS)
-        im.paste(mark, (M, round(fy - mark.height / 2)), mark)
+        d.text((M, fy), cfg["handle"], font=font(44, "SemiBold"), fill=MUTE, anchor="lm")
         left = len(games) - (i + 1) * per
         if left > 0:
             d.text((W - M - 66, fy), f"Swipe for {left} more", font=font(44), fill=INK, anchor="rm")

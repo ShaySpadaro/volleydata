@@ -62,14 +62,14 @@ def make_picks(day, games, m, stamp, now_epoch=None):
 
 
 def picks_post(day, games, folder):
-    cards.save(cards.pages(CFG, "Win chances", day, games), folder, "picks")
+    cards.save(cards.pages(CFG, "", day, games), folder, "picks")
     (folder / "picks_caption.txt").write_text(
         f"Win chances for {cards.nice_date(day)}.\n\n{CFG['hashtags']}", encoding="utf-8")
 
 
 def results_post(day, games, folder):
     w, l = record(games)
-    cards.save(cards.pages(CFG, "Results", day, games, result=True), folder, "results")
+    cards.save(cards.pages(CFG, "Results from", day, games, result=True), folder, "results")
     (folder / "results_caption.txt").write_text(
         f"Results for {cards.nice_date(day)}: {w}-{l}.\n\n{CFG['hashtags']}", encoding="utf-8")
 
