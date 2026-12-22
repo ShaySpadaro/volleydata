@@ -60,7 +60,7 @@ def _name(d, team, x, cy, room, anchor, color, weight):
     text = name(team)
     words = text.split()
     f = fit(d, text, 58, room, weight)
-    if f.size >= 46 or len(words) < 2:
+    if f.size >= 42 or len(words) < 2:
         d.text((x, cy), text, font=f, fill=color, anchor=anchor + "m")
         return
     cut = min(range(1, len(words)), key=lambda i: abs(len(" ".join(words[:i])) - len(" ".join(words[i:]))))
@@ -114,7 +114,7 @@ def _leaders(d, g, y):
         value = str(rows[0]["value"]) if rows else "0"
         names = [r["player"].split(" ", 1)[-1] for r in rows if r["player"].strip()]
         who = names[0] if len(names) == 1 else f"{len(names)} tied" if names else ""
-        text = f"{who} {value}".strip()
+        text = f"{who} at {value}" if len(names) > 1 else f"{who} {value}".strip()
         d.text((cx, y), label, font=font(26, "Medium"), fill=FAINT, anchor="mm")
         d.text((cx, y + 34), text, font=fit(d, text, 32, col - 14, "SemiBold"), fill=SOFT, anchor="mm")
 
