@@ -150,9 +150,9 @@ def pages(cfg, title, day, games, result=False):
         for j, g in enumerate(chunk):
             _match(im, d, g, known, palette, TOP + j * h, h, result)
         fy = (BOTTOM + H) / 2
-        badge = Image.open(ROOT / "brand" / "volleydata_badge.png").convert("RGBA").resize((76, 76), Image.LANCZOS)
-        im.paste(badge, (M, round(fy - 38)), badge)
-        d.text((M + 94, fy), cfg["handle"], font=font(42, "SemiBold"), fill=INK, anchor="lm")
+        mark = Image.open(ROOT / "brand" / "volleydata_post.png").convert("RGBA")
+        mark = mark.resize((400, round(mark.height * 400 / mark.width)), Image.LANCZOS)
+        im.paste(mark, (M, round(fy - mark.height / 2)), mark)
         left = len(games) - (i + 1) * per
         if left > 0:
             d.text((W - M - 66, fy), f"Swipe for {left} more", font=font(44), fill=INK, anchor="rm")
