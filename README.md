@@ -72,3 +72,7 @@ one of them switches to the next color in its logo.
 ## Data
 2021-2025 results: ncaavolleyballr by Jeffrey R. Stevens (MIT). 2026 on: NCAA scoreboard feed.
 Font: Barlow Condensed (OFL).
+
+## Player of the week headshots
+
+Each Monday the bot saves headshots for the ten candidates and the week's top 50 players in `data/headshots`, from this season's roster on each school's site. The slide puts the winner's photo in the top left with the team logo tilted over its corner. If a school has no photo up, the slide uses the big logo instead. Roster addresses are in `data/roster_pages.csv` and `data/roster_pages_more.csv` (photos only). To use your own photo, save it as `data/headshots/2027/team_player.jpg`, for example `mountolive_korygrant.jpg`.
