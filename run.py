@@ -84,7 +84,8 @@ def results_post(day, games, folder, rows=None):
 
 def save_rankings(m):
     """data/rankings.csv: how good the bot thinks every team is right now."""
-    teams = sorted((t for t in m.r if t in m.known), key=lambda t: -m.r[t])
+    listed = {r["team"] for r in read_csv(D / f"teams_{m.season}.csv")}      # official program list, if we have it
+    teams = sorted((t for t in m.r if t in m.known and (not listed or t in listed)), key=lambda t: -m.r[t])
     write_csv(D / "rankings.csv", [dict(rank=i, team=cards.name(t), rating=round(m.r[t]), matches_this_season=m.played.get(t, 0))
                                    for i, t in enumerate(teams, 1)], ["rank", "team", "rating", "matches_this_season"])
 
