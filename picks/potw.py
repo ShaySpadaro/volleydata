@@ -230,7 +230,9 @@ def final(day, m, results, folder, tags, names, rows=None):
     photo = headshots.path(day.year, p["team"], p["player"])
     if not photo.exists():
         photo = None
-        print(f"NO HEADSHOT for {p['player']}: the slide shows the team logo instead")
+        print(f"NO HEADSHOT for {p['player']}: the slide shows the team logo instead. Tell Shay, he can send a photo to use.")
+    else:
+        print(f"HEADSHOT from the school's {day.year} roster page. Check on the slide that it is {p['player']} and is cropped well.")
     c.save([draw(day, chosen, photo)], folder, "player")
     extra = " and ".join(f"{q['player']} ({full(q['team'])})" for q in chosen[1:])
     n = len(p["matches"])
