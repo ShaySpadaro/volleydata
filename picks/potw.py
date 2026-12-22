@@ -1,8 +1,8 @@
 """Player of the week: one slide every Monday for the Monday to Sunday before it."""
 from collections import defaultdict
 from datetime import timedelta
-from PIL import Image, ImageDraw
-from . import cards as c, logos, players
+from PIL import Image, ImageDraw, ImageFilter, ImageOps
+from . import cards as c, headshots, logos, players
 from .data import D, ROOT, read_csv, write_csv
 from .sheet import full
 
@@ -84,62 +84,92 @@ def _kind(p):
     return setter, not setter and p["digs"] > p["kills"] and p["pos"].upper() not in ("OH", "OPP", "RS", "MB", "MH", "S")
 
 
-def draw(day, ranked):
+def _photo(im, p, known, photo, x, y, w, h):
+    """His roster headshot with rounded corners, and the team logo leaning in over the top right corner."""
+    s = 4
+    shot = ImageOps.fit(Image.open(photo).convert("RGB"), (w, h), Image.LANCZOS, centering=(.5, .15))
+    mask = Image.new("L", (w * s, h * s), 0)
+    ImageDraw.Draw(mask).rounded_rectangle((0, 0, w * s - 1, h * s - 1), radius=22 * s, fill=255)
+    im.paste(shot, (x, y), mask.resize((w, h), Image.LANCZOS))
+    ring = Image.new("L", (w * s, h * s), 0)
+    ImageDraw.Draw(ring).rounded_rectangle((0, 0, w * s - 1, h * s - 1), radius=22 * s, outline=255, width=4 * s)
+    im.paste(Image.new("RGB", (w, h), G), (x, y), ring.resize((w, h), Image.LANCZOS))
+    f = logos.path(p["team"], known, dark=True)
+    if not f:
+        return
+    g = Image.open(f).convert("RGBA")
+    k = min(150 / g.width, 130 / g.height)
+    g = g.resize((round(g.width * k * 2), round(g.height * k * 2)), Image.LANCZOS)
+    pad = Image.new("RGBA", (g.width + 60, g.height + 60))
+    pad.paste(g, (30, 30))
+    pad = pad.rotate(12, Image.BICUBIC, expand=True)
+    edge = pad.getchannel("A").filter(ImageFilter.MaxFilter(17))    # dark outline, so it reads on any photo
+    both = Image.new("RGBA", pad.size, c.BG)
+    both.putalpha(edge)
+    both.alpha_composite(pad)
+    both = both.resize((both.width // 2, both.height // 2), Image.LANCZOS)
+    im.paste(both, (round(x + w - 10 - both.width / 2), round(y + 46 - both.height / 2)), both)
+
+
+def draw(day, ranked, photo=None):
     known, p = logos.slugs(), ranked[0]
     a, b = day - timedelta(days=7), day - timedelta(days=1)
     span = f"{a:%B} {a.day} to " + (f"{b.day}" if a.month == b.month else f"{b:%B} {b.day}")
     im = Image.open(ROOT / "brand" / "background.png").convert("RGB")
     d = ImageDraw.Draw(im)
     k = Image.open(ROOT / "brand" / "volleydata_post.png").convert("RGBA")
-    k = k.resize((600, round(k.height * 600 / k.width)), Image.LANCZOS)
-    im.paste(k, ((c.W - 600) // 2, round(112 - k.height / 2)), k)
-    mid = c.W / 2
-    d.text((mid, 184), f"Player of the week, {span}", font=c.font(44, "SemiBold"), fill=c.INK, anchor="mm")
+    k = k.resize((440, round(k.height * 440 / k.width)), Image.LANCZOS)
+    im.paste(k, ((c.W - 440) // 2, round(98 - k.height / 2)), k)
+    mid, wide = c.W / 2, c.W - 2 * c.M
 
     def rule(y):
         d.line((c.M, y, c.W - c.M, y), fill=c.LINE, width=3)
-    rule(222)
-    c._logo(im, p["team"], known, round(mid - 95), 338, 190)
-    d.text((mid, 498), p["player"], font=c.fit(d, p["player"], 104, c.W - 2 * c.M - 20, "ExtraBold"), fill=G, anchor="mm")
+    d.text((mid, 194), "PLAYER OF THE WEEK", font=c.fit(d, "PLAYER OF THE WEEK", 122, wide, "ExtraBold"), fill=c.INK, anchor="mm")
+    d.text((mid, 266), span, font=c.font(36, "SemiBold"), fill=c.SOFT, anchor="mm")
+    if photo:
+        _photo(im, p, known, photo, round(mid - 140), 326, 280, 318)
+    else:                                               # no headshot: the logo takes its place
+        c._logo(im, p["team"], known, round(mid - 130), 475, 260)
+    d.text((mid, 700), p["player"], font=c.fit(d, p["player"], 100, wide - 20, "ExtraBold"), fill=G, anchor="mm")
     pos = POSITIONS.get(p["pos"].upper(), "")
-    d.text((mid, 578), full(p["team"]) + (f", {pos.lower()}" if pos else ""), font=c.font(44, "SemiBold"), fill=c.SOFT, anchor="mm")
+    d.text((mid, 784), full(p["team"]) + (f", {pos.lower()}" if pos else ""), font=c.font(42, "SemiBold"), fill=c.SOFT, anchor="mm")
     setter, libero = _kind(p)
     stat = dict(Kills=f"{p['kills']:.0f}", Hitting=_hit(p), Aces=f"{p['aces']:.0f}", Blocks=f"{_blocks(p):.0f}",
                 Digs=f"{p['digs']:.0f}", Assists=f"{p['assists']:.0f}")
     names = (["Assists", "Digs", "Blocks", "Aces", "Kills"] if setter else ["Digs", "Assists", "Aces"] if libero
              else ["Kills", "Hitting", "Aces", "Blocks", "Digs"])
-    col = (c.W - 2 * c.M) / len(names)
+    col = wide / len(names)
     for i, n in enumerate(names):
         x = c.M + col * (i + .5)
-        d.text((x, 676), stat[n], font=c.font(84, "ExtraBold"), fill=c.INK, anchor="mm")
-        d.text((x, 736), n, font=c.font(34, "Medium"), fill=c.MUTE, anchor="mm")
-    rule(780)
+        d.text((x, 864), stat[n], font=c.font(80, "ExtraBold"), fill=c.INK, anchor="mm")
+        d.text((x, 920), n, font=c.font(32, "Medium"), fill=c.MUTE, anchor="mm")
+    rule(954)
+    others = ranked[1:4]
+    low = 1246 - 32 * len(others) - 40 if others else 1246      # the runners-up are a small footnote at the bottom
     ms = p["matches"][-4:]
-    y = 826
+    step = min(42, (low - 958) / len(ms))
+    y = (954 + low) / 2 - step * (len(ms) - 1) / 2
     for x in ms:
         won = x["us"] > x["them"]
-        d.text((c.M, y), "W" if won else "L", font=c.font(40, "ExtraBold"), fill=G if won else c.MUTE, anchor="lm")
-        d.text((c.M + 48, y), f"{x['us']}-{x['them']} {'vs' if x['home'] else 'at'} {full(x['opp'])}", font=c.font(40, "SemiBold"),
+        d.text((c.M, y), "W" if won else "L", font=c.font(36, "ExtraBold"), fill=G if won else c.MUTE, anchor="lm")
+        d.text((c.M + 44, y), f"{x['us']}-{x['them']} {'vs' if x['home'] else 'at'} {full(x['opp'])}", font=c.font(36, "SemiBold"),
                fill=c.INK, anchor="lm")
-        d.text((c.W - c.M, y), _line(x, setter, libero), font=c.font(40, "Medium"), fill=c.SOFT, anchor="rm")
-        y += 52
-    top = max(y + 4, 972)
-    rule(top)
-    d.text((c.M, top + 36), "Also had a big week", font=c.font(34, "Medium"), fill=c.MUTE, anchor="lm")
-    others = ranked[1:4]
-    step = (1246 - top - 66) / max(2, len(others))
+        d.text((c.W - c.M, y), _line(x, setter, libero), font=c.font(36, "Medium"), fill=c.SOFT, anchor="rm")
+        y += step
+    if others:
+        rule(low)
+        d.text((c.M, low + 24), "Also had a big week", font=c.font(24, "Medium"), fill=c.MUTE, anchor="lm")
     for i, q in enumerate(others):
-        yy = top + 66 + step * (i + .5) - 4
-        c._logo(im, q["team"], known, c.M, yy, 46)
-        t = _line(q, *_kind(q))
-        room = c.W - 2 * c.M - 64 - d.textlength(t, font=c.font(38, "Medium")) - 24
+        yy, t = low + 56 + 32 * i, _line(q, *_kind(q))
+        room = wide - d.textlength(t, font=c.font(26, "Medium")) - 24
         who = f"{q['player']}, {full(q['team'])}"
-        d.text((c.M + 64, yy), who, font=c.fit(d, who, 38, room, "SemiBold"), fill=c.INK, anchor="lm")
-        d.text((c.W - c.M, yy), t, font=c.font(38, "Medium"), fill=c.SOFT, anchor="rm")
-    d.text((mid, 1274), "@volleydata", font=c.font(36, "SemiBold"), fill=c.MUTE, anchor="mm")
+        d.text((c.M, yy), who, font=c.fit(d, who, 26, room, "Medium"), fill=c.MUTE, anchor="lm")
+        d.text((c.W - c.M, yy), t, font=c.font(26, "Medium"), fill=c.MUTE, anchor="rm")
+    d.text((mid, 1276), "@volleydata", font=c.font(32, "SemiBold"), fill=c.MUTE, anchor="mm")
     return im
 
 
+EXTRA = 50          # headshots saved for this many players, since Shay can pick someone outside the ten
 COLS = ["player", "team", "position", "record", "kills", "hitting", "aces", "blocks", "digs", "assists", "matches"]
 
 
@@ -153,6 +183,7 @@ def candidates(day, m, results, folder, rows=None):
     ranked = _ranked(day, m, results, rows)
     if len(ranked) < 10:
         return []
+    headshots.save_all(day.year, list(dict.fromkeys((p["team"], p["player"]) for p in ten(ranked) + ranked[:EXTRA])))
     out = []
     for p in ten(ranked):
         w = sum(x["us"] > x["them"] for x in p["matches"])
@@ -176,10 +207,17 @@ def final(day, m, results, folder, tags, names, rows=None):
             raise SystemExit(f"{n!r} matches {len(hits)} players: " + ", ".join(f"{p['player']}/{full(p['team'])}" for p in hits[:8]))
         chosen += hits
     p = chosen[0]
-    c.save([draw(day, chosen)], folder, "player")
+    photo = headshots.path(day.year, p["team"], p["player"])
+    if not photo.exists():
+        photo = None
+        print(f"NO HEADSHOT for {p['player']}: the slide shows the team logo instead. Tell Shay, he can send a photo to use.")
+    else:
+        print(f"HEADSHOT from the school's {day.year} roster page. Check on the slide that it is {p['player']} and is cropped well.")
+    c.save([draw(day, chosen, photo)], folder, "player")
     extra = " and ".join(f"{q['player']} ({full(q['team'])})" for q in chosen[1:])
     n = len(p["matches"])
     (folder / "player_caption.txt").write_text(
         f"Player of the week: {p['player']}, {full(p['team'])}.\n\n{_line(p, *_kind(p))} in {n} match{'es' if n > 1 else ''}.\n\n"
-        + (f"Also had a big week: {extra}.\n\n" if extra else "") + f"Who would you have picked?\n\n{tags}", encoding="utf-8")
+        + (f"Also had a big week: {extra}.\n\n" if extra else "")
+        + (f"Photo: {full(p['team'])} Athletics\n\n" if photo else "") + f"Who would you have picked?\n\n{tags}", encoding="utf-8")
     return chosen
