@@ -25,11 +25,11 @@ def path(team, known, dark=False):
 
 def _is_blank(im):
     """The NCAA serves a gray pennant when it has no logo for a school."""
-    blank = Image.open(D / "logo_blank.png").convert("RGBA")
-    if im.size != blank.size:
-        return False
-    diff = ImageStat.Stat(ImageChops.difference(im, blank)).mean
-    return max(diff) < 4
+    for ref in ("logo_blank.png", "logo_blank_dark.png"):
+        blank = Image.open(D / ref).convert("RGBA")
+        if im.size == blank.size and max(ImageStat.Stat(ImageChops.difference(im, blank)).mean) < 4:
+            return True
+    return False
 
 
 def _download(slug, sources=SOURCES):

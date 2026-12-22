@@ -57,7 +57,10 @@ def _box(gid):
 
 
 def leaders(box):
-    """Who led the match in each stat. Ties are all kept."""
+    """Who led the match in each stat. Ties are all kept. Needs both teams' stats, or it would be wrong."""
+    sizes = [sum(b[0] == t for b in box) for t in {b[0] for b in box}]
+    if len(sizes) != 2 or min(sizes) < 6 or any(sum(b[3]["kills"] for b in box if b[0] == t) == 0 for t in {b[0] for b in box}):
+        return []
     out = []
     for name, _ in STATS:
         top = max((b[3][name] for b in box), default=0)

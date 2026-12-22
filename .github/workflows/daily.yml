@@ -4,6 +4,10 @@ on:
     - cron: "17 13 * * *"   # 8:17 am Eastern in winter (9:17 in summer time), 2:17 pm in Slovenia
     - cron: "47 15 * * *"   # backup run; does nothing if the first one worked
   workflow_dispatch:
+    inputs:
+      preview:
+        description: "Past date for sample posts (YYYY-MM-DD). Leave empty for a normal run."
+        required: false
 permissions:
   contents: write
 concurrency:
@@ -19,11 +23,17 @@ jobs:
           python-version: "3.12"
       - run: sudo apt-get install -y -qq libcairo2 && pip install -q -r requirements.txt
       - run: python run.py make
+      - name: Sample posts
+        if: ${{ inputs.preview != '' && inputs.preview != null }}
+        env:
+          DAY: ${{ inputs.preview }}
+        run: python run.py preview "$DAY"
       - name: Save picks and images
         run: |
           git config user.name "picks-bot"
           git config user.email "picks-bot@users.noreply.github.com"
           git add data posts
+          if [ -d preview ]; then git add preview; fi
           git diff --cached --quiet || git commit -m "Picks $(date -u +%F)"
           git push
           echo "POST_SHA=$(git rev-parse HEAD)" >> "$GITHUB_ENV"

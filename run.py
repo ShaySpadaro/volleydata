@@ -1,6 +1,7 @@
 """python run.py make             results for yesterday, picks for today
    python run.py publish          post whatever is made but not posted yet
    python run.py check            is the NCAA schedule loaded for the next week (or opening week)
+   python run.py preview DATE     sample posts for a past day (YYYY-MM-DD), saved in the preview folder
    python run.py backtest [YEAR]  how good the model was on a past season
 """
 import json, os, sys
@@ -69,10 +70,10 @@ def picks_post(day, games, folder):
         f"Win chances for {cards.nice_date(day)}.\n\n{CFG['hashtags']}", encoding="utf-8")
 
 
-def results_post(day, games, folder):
+def results_post(day, games, folder, rows=None):
     w, l = record(games)
     lead = {}
-    for r in read_csv(D / "leaders.csv"):
+    for r in rows or read_csv(D / "leaders.csv"):
         lead.setdefault(r["gid"], {}).setdefault(r["stat"], []).append(r)
     games = [{**g, "leaders": lead.get(g["gid"], {}) if g["gid"] else {}} for g in games]
     cards.save(cards.pages(CFG, "Results from", day, games, result=True), folder, "results")
@@ -145,6 +146,28 @@ def publish():
             print("posted", key)
 
 
+def preview(day):
+    """Real matches and stats from a past day, picked using only what was known before it."""
+    d = date.fromisoformat(day)
+    shares, _ = players.shares()
+    m = model.build(data.all_results(), day, {k: v for k, v in shares.items() if k[0] < d.year},
+                    {k: set(v) for k, v in shares.items() if k[0] == d.year})
+    m.start_season(d.year)
+    games = [g for g in data.games_on(d) if g["final"] and 3 in (g["home_sets"], g["away_sets"])]
+    picks = make_picks(d, [{**g, "pre": True} for g in games], m, "preview")
+    rows = []
+    for g in games:
+        try:
+            rows += [dict(gid=g["gid"], **x) for x in players.leaders(players._box(g["gid"]))]
+        except RuntimeError as e:
+            print(f"no box score for {g['away']} at {g['home']}: {e}")
+    folder = ROOT / "preview"
+    picks_post(day, picks, folder)
+    grade(picks, games)
+    results_post(day, picks, folder, rows)
+    print(f"preview of {day}: {len(picks)} matches, {record(picks)}, leaders for {len({r['gid'] for r in rows})}")
+
+
 def check():
     today = data.now_et().date()
     start = max(today, date(today.year + (today.month >= 6), 1, 6))
@@ -184,6 +207,8 @@ if __name__ == "__main__":
     cmd = sys.argv[1] if len(sys.argv) > 1 else "make"
     if cmd == "backtest":
         backtest(sys.argv[2] if len(sys.argv) > 2 else "2025")
+    elif cmd == "preview":
+        preview(sys.argv[2])
     elif cmd in ("make", "publish", "check"):
         {"make": make, "publish": publish, "check": check}[cmd]()
     else:
