@@ -1,5 +1,6 @@
 """python run.py make             results for yesterday, picks for today
    python run.py publish          post whatever is made but not posted yet
+   python run.py sheet DATE       spreadsheet post for a past day, saved in the preview folder
    python run.py check            is the NCAA schedule loaded for the next week (or opening week)
    python run.py instagram        checks the Instagram key without posting
    python run.py preview DATE     sample posts for a past day (YYYY-MM-DD), saved in the preview folder
@@ -7,7 +8,7 @@
 """
 import json, os, sys
 from datetime import date, timedelta
-from picks import cards, colors, data, instagram, logos, model, players, teamstats
+from picks import cards, colors, data, instagram, logos, model, players, sheet, teamstats
 from picks.data import D, ROOT, read_csv, write_csv
 
 CFG = json.loads((ROOT / "config.json").read_text())
@@ -126,6 +127,14 @@ def make():
     m = model.build(results, today.isoformat(), shares, players.rosters(), lineups)
     m.start_season(today.year + (today.month >= 11))
     save_rankings(m)
+    folder = ROOT / "posts" / today.isoformat()
+    if sheet.due(today, CFG) and not (folder / "rankings_caption.txt").exists():
+        try:
+            notes = sheet.make(today, m, results, folder, CFG["hashtags"])
+            (folder / "rankings_notes.txt").write_text("\n".join(notes) or "Every record checked matched the NCAA.")
+            print(f"spreadsheet post made, {len(notes)} record notes")
+        except Exception as e:                          # never let this stop today's picks
+            print(f"spreadsheet post problem, carrying on: {e!r}")
     if any(p["date"] == today.isoformat() for p in picks):
         print("today's picks are already locked")
     else:
@@ -200,6 +209,23 @@ def preview(day):
     print(f"preview of {day}: {len(picks)} matches, {record(picks)}, leaders for {len({r['gid'] for r in rows})}")
 
 
+def sheet_preview(day):
+    """The spreadsheet post for a past day, compared with two weeks before. Saved in the preview folder."""
+    d, res = date.fromisoformat(day), data.all_results()
+    sh, _ = players.shares()
+
+    def upto(x):
+        m = model.build(res, x.isoformat(), {k: v for k, v in sh.items() if k[0] < d.year},
+                        {k: set(v) for k, v in sh.items() if k[0] == d.year})
+        m.start_season(d.year)
+        return m
+    old = upto(d - timedelta(days=14))
+    before = sorted((t for t in old.r if t in old.known), key=lambda t: -old.r[t])
+    keep = sheet.HISTORY.read_bytes() if sheet.HISTORY.exists() else None
+    print(sheet.make(d, upto(d), res, ROOT / "preview", CFG["hashtags"], {t: i for i, t in enumerate(before, 1)}))
+    sheet.HISTORY.write_bytes(keep) if keep else sheet.HISTORY.unlink()
+
+
 def check():
     today = data.now_et().date()
     start = max(today, date(today.year + (today.month >= 6), 1, 6))
@@ -240,6 +266,8 @@ if __name__ == "__main__":
     cmd = sys.argv[1] if len(sys.argv) > 1 else "make"
     if cmd == "backtest":
         backtest(sys.argv[2] if len(sys.argv) > 2 else "2025")
+    elif cmd == "sheet":
+        sheet_preview(sys.argv[2])
     elif cmd == "backfill":
         players.school_records(2026, [r["team"] for r in read_csv(D / "teams_2027.csv")])
         players.backfill_team_stats(data.read_csv(D / "results.csv"))

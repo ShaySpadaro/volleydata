@@ -54,6 +54,12 @@ Add a row to `data/manual_games.csv` using the NCAA's short team names (see `dat
 Put 1 under `neutral` for a neutral site. The feed does not mark neutral sites, so the listed home team gets the
 home boost unless you add a row. Fill in the two set scores later only if the feed never gets the result.
 
+## Every other Monday: the spreadsheet post
+Starting on `sheet_first` in `config.json` and every 14 days after, the bot also saves `rankings_*.jpg` in that day's
+posts folder: every rated team with points, spots moved since the last one, record and season stats. Records use the
+NCAA's own numbers where it publishes them. `rankings_notes.txt` lists teams where the NCAA and the match feed disagree.
+Try a past date with `python run.py sheet 2026-02-02`.
+
 ## Logos
 Pulled from the NCAA site into `data/logos` the first time a team shows up. Schools without one there get their
 initials. To add one by hand, save a PNG as `data/logos/<slug>.png` using the slug in `data/logo_names.csv`.
