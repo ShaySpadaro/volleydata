@@ -6,7 +6,7 @@ from .data import D, read_csv
 
 SEASON = 2027
 # No schedule page we could read, only what opponents list. Barry's page has 12 matches (27 last year).
-PARTIAL = {"Jessup", "St. Thomas Aquinas", "Dominican (NY)", "Barry"}
+PARTIAL = {"Jessup", "Dominican (NY)", "Barry"}
 
 # The NCAA has no record for Harvard. The feed counts an exhibition loss to MIT, the school does not.
 LAST_YEAR = {"Harvard": (6, 17)}

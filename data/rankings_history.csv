@@ -37,9 +37,9 @@ date,rank,team,rating
 2026-12-22,36,Mount Olive,1367
 2026-12-22,37,Princeton,1363
 2026-12-22,38,Vanguard,1357
-2026-12-22,39,Manhattan,1344
-2026-12-22,40,Menlo,1339
-2026-12-22,41,St. Thomas Aquinas,1333
+2026-12-22,39,St. Thomas Aquinas,1352
+2026-12-22,40,Manhattan,1344
+2026-12-22,41,Menlo,1339
 2026-12-22,42,Tusculum,1330
 2026-12-22,43,Lincoln Memorial,1318
 2026-12-22,44,Roosevelt,1313
@@ -66,4 +66,4 @@ date,rank,team,rating
 2026-12-22,65,Edward Waters,1060
 2026-12-22,66,D'Youville,1011
 2026-12-22,67,Newberry,1006
-2026-12-22,68,Kentucky St.,985
+2026-12-22,68,Kentucky St.,959
