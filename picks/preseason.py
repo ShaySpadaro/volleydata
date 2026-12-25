@@ -1,4 +1,4 @@
-"""The one-off 2027 preseason ranking: rating, predicted record, schedule strength and returning production.
+"""The one-off 2027 preseason ranking: rating, last year's record, predicted record, schedule strength and returning production.
 
 Needs data/schedule_2027.csv, one row per team per regular season match, read from the schools' sites on 2026-12-25."""
 from . import cards, data, model, players, sheet
@@ -7,6 +7,9 @@ from .data import D, read_csv
 SEASON = 2027
 # No schedule page we could read, only what opponents list. Barry's page has 12 matches (27 last year).
 PARTIAL = {"Jessup", "St. Thomas Aquinas", "Dominican (NY)", "Barry"}
+
+# The NCAA has no record for Harvard. The feed counts an exhibition loss to MIT, the school does not.
+LAST_YEAR = {"Harvard": (6, 17)}
 
 
 def ratings():
@@ -32,6 +35,7 @@ def table():
     games = {}
     for r in read_csv(D / f"schedule_{SEASON}.csv"):
         games.setdefault(r["team"], []).append(r)
+    rec, _ = sheet.records(data.all_results(), data.date(SEASON - 1, 12, 25))
     out = []
     for t in rank:
         g = games[t]
@@ -40,7 +44,7 @@ def table():
                    m.predict(t, x["opponent"], x["site"] == "neutral") for x in g)
         prev, now = shares[SEASON - 1, t], rosters.get((SEASON, t))
         full = t not in PARTIAL
-        out.append(dict(team=t, pts=round(m.r[t]), matches=len(g), w=round(wins) if full else None,
+        out.append(dict(team=t, pts=round(m.r[t]), last=LAST_YEAR.get(t) or tuple(rec[t]), matches=len(g), w=round(wins) if full else None,
                         l=len(g) - round(wins) if full else None, sos=sos if full else None,
                         back=sum(prev.get(n, 0) for n in now) if now else None))
     return out
@@ -49,7 +53,8 @@ def table():
 def slides(rows):
     x = {r["team"]: r for r in rows}
     cols = [("PTS", lambda t, p: p, lambda t, v: f"{v:,.0f}"),
-            ("PROJ. W-L", lambda t, p: x[t]["w"] / x[t]["matches"] if x[t]["w"] is not None else None,
+            ("2026 W-L", lambda t, p: x[t]["last"][0] / sum(x[t]["last"]), lambda t, v: "{}-{}".format(*x[t]["last"])),
+            ("2027 PROJ.", lambda t, p: x[t]["w"] / x[t]["matches"] if x[t]["w"] is not None else None,
              lambda t, v: f"{x[t]['w']}-{x[t]['l']}"),
             ("SOS", lambda t, p: x[t]["sos"], lambda t, v: f"{v:.3f}".lstrip("0")),
             ("RETURNING", lambda t, p: x[t]["back"], lambda t, v: f"{v:.0%}")]
