@@ -202,6 +202,10 @@ def slug_parts(player):
 
 
 def right_season(raw, year):
+    title = re.search(r"(?is)<title[^>]*>(.*?)</title>", raw)
+    season = re.search(r"\b(20\d\d)(?:\s*-\s*(?:20)?(\d\d))?\b", title[1]) if title else None
+    if season:                              # old rosters can link to next year's schedule, so the title decides
+        return year == (2000 + int(season[2]) if season[2] else int(season[1]))
     y = rf"(?:{year - 1}\s*-\s*(?:20)?{year % 100}|{year})"
     t = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", raw))).replace("\u2019", "'")
     return bool(re.search(rf"{y} men'?s volleyball|men'?s volleyball {y}\b", t, re.I)

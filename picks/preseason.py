@@ -5,8 +5,9 @@ from . import cards, data, model, players, sheet
 from .data import D, read_csv
 
 SEASON = 2027
-# No schedule page we could read, only what opponents list. Barry's page has 12 matches (27 last year).
-PARTIAL = {"Jessup", "St. Thomas Aquinas", "Dominican (NY)", "Barry"}
+# No schedule we could find, only what opponents list. Shown as a dash.
+PARTIAL = {"Jessup", "Dominican (NY)"}
+SHORT = {"Barry"}                       # only part of the schedule is posted (12 matches, 27 last year), shown with a *
 
 # The NCAA has no record for Harvard. The feed counts an exhibition loss to MIT, the school does not.
 LAST_YEAR = {"Harvard": (6, 17)}
@@ -52,14 +53,22 @@ def table():
 
 def slides(rows):
     x = {r["team"]: r for r in rows}
+
+    def star(t):
+        return "*" if t in SHORT else ""
+
+    def note(teams):
+        out = "SOS: higher = harder" + (", * = partial schedule" if SHORT & set(teams) else "")
+        gaps = any(x[t]["w"] is None or x[t]["back"] is None for t in teams)
+        return [out] + (["- = couldn't find it online"] if gaps else [])
     cols = [("PTS", lambda t, p: p, lambda t, v: f"{v:,.0f}"),
             ("2026 W-L", lambda t, p: x[t]["last"][0] / sum(x[t]["last"]), lambda t, v: "{}-{}".format(*x[t]["last"])),
             ("2027 PROJ.", lambda t, p: x[t]["w"] / x[t]["matches"] if x[t]["w"] is not None else None,
-             lambda t, v: f"{x[t]['w']}-{x[t]['l']}"),
-            ("SOS", lambda t, p: x[t]["sos"], lambda t, v: f"{v:.3f}".lstrip("0")),
+             lambda t, v: f"{x[t]['w']}-{x[t]['l']}{star(t)}"),
+            ("SOS", lambda t, p: x[t]["sos"], lambda t, v: f"{v:.3f}".lstrip("0") + star(t)),
             ("RETURNING", lambda t, p: x[t]["back"], lambda t, v: f"{v:.0%}")]
     return sheet.draw(data.date(SEASON - 1, 12, 28), [(r["team"], r["pts"]) for r in rows], {}, {}, {}, [], cols,
-                      "=PRESEASON_RANK(every D1 and D2 team, 2027)", "SOS: higher = harder")
+                      "=PRESEASON_RANK(every D1 and D2 team, 2027)", note)
 
 
 def make(folder):

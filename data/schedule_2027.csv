@@ -822,6 +822,7 @@ Barry,2027-01-22,home,Webber Int'l
 Barry,2027-01-29,home,P.R.-Rio Piedras
 Barry,2027-01-30,home,P.R.-Rio Piedras
 Barry,2027-02-05,away,Harvard
+Barry,2027-02-06,neutral,St. Thomas Aquinas
 Barry,2027-02-11,home,Emmanuel (GA)
 Barry,2027-02-12,neutral,Eureka
 Barry,2027-02-12,neutral,Kentucky St.
@@ -1021,10 +1022,12 @@ Dominican (NY),2027-02-21,away,D'Youville
 Dominican (NY),2027-02-26,home,Merrimack
 Dominican (NY),2027-03-05,home,Manhattan
 Dominican (NY),2027-03-12,home,Roberts Wesleyan
+Dominican (NY),2027-03-19,away,St. Thomas Aquinas
 Dominican (NY),2027-03-20,home,Mercy
 Dominican (NY),2027-03-26,home,Sacred Heart
 Dominican (NY),2027-03-27,away,American Int'l
 Dominican (NY),2027-04-03,away,Roberts Wesleyan
+Dominican (NY),2027-04-08,home,St. Thomas Aquinas
 Dominican (NY),2027-04-15,away,Mercy
 Dominican (NY),2027-04-23,home,American Int'l
 D'Youville,2027-01-15,away,Sacred Heart
@@ -1618,18 +1621,26 @@ Southwest Baptist,2027-04-16,away,Quincy
 Southwest Baptist,2027-04-17,away,Quincy
 St. Thomas Aquinas,2027-01-06,away,UC San Diego
 St. Thomas Aquinas,2027-01-08,away,Long Beach St.
+St. Thomas Aquinas,2027-01-19,away,Baruch
+St. Thomas Aquinas,2027-01-20,home,CCNY
 St. Thomas Aquinas,2027-01-22,away,LIU
 St. Thomas Aquinas,2027-01-28,away,Princeton
 St. Thomas Aquinas,2027-01-30,home,D'Youville
 St. Thomas Aquinas,2027-02-05,neutral,Lincoln Memorial
+St. Thomas Aquinas,2027-02-06,neutral,Barry
 St. Thomas Aquinas,2027-02-12,home,LIU
+St. Thomas Aquinas,2027-02-13,away,Monroe
 St. Thomas Aquinas,2027-02-19,home,Daemen
 St. Thomas Aquinas,2027-02-20,away,Sacred Heart
+St. Thomas Aquinas,2027-02-24,home,John Jay
 St. Thomas Aquinas,2027-02-26,home,Manhattan
 St. Thomas Aquinas,2027-02-27,away,Merrimack
+St. Thomas Aquinas,2027-03-05,home,Monroe
 St. Thomas Aquinas,2027-03-13,away,American Int'l
+St. Thomas Aquinas,2027-03-19,home,Dominican (NY)
 St. Thomas Aquinas,2027-03-26,away,Mercy
 St. Thomas Aquinas,2027-03-27,home,Roberts Wesleyan
+St. Thomas Aquinas,2027-04-08,away,Dominican (NY)
 St. Thomas Aquinas,2027-04-09,home,American Int'l
 St. Thomas Aquinas,2027-04-17,home,Mercy
 St. Thomas Aquinas,2027-04-24,away,Roberts Wesleyan
