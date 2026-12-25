@@ -1,6 +1,12 @@
-I put every D1 and D2 men's volleyball team in one spreadsheet and let my algorithm rank them.
+UCLA went 29-2 last year. My algorithm has them #2 and going 20-6.
 
-Greener = better. Stats are from last season, points are for 2027.
+It also has a team that went 12-12 in the top 10.
+
+I ranked all 68 D1 and D2 men's teams for 2027 and predicted their regular season records.
+
+SOS = strength of schedule, based on how good my algorithm thinks your opponents are. Higher = harder. Returning = how much of last year's production is back. A dash means the school's schedule or roster wasn't complete when I made this.
+
+It called 80% of last season's matches right in testing. Daily picks start in January, so follow and see if it holds up.
 
 Find your team. What did it get wrong?
 

@@ -56,7 +56,7 @@ def update(season, people, today):
     rows = read_csv(PATH)
     old = (today - timedelta(days=28)).isoformat()
     have = {(r["team"], players.key(r["player"])) for r in rows if r["season"] == str(season) and r["checked"] > old}
-    urls = {r["team"]: r["url"] for f in ("roster_pages.csv", "roster_pages_more.csv") for r in read_csv(D / f)}
+    urls = {r["team"]: r["url"] for r in read_csv(D / "roster_pages.csv")}
     todo = {}
     for team, player in people:
         if (team, players.key(player)) not in have:

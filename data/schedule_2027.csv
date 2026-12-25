@@ -1,0 +1,1763 @@
+team,date,site,opponent
+Ball St.,2027-01-07,neutral,Roberts Wesleyan
+Ball St.,2027-01-08,away,Penn St.
+Ball St.,2027-01-13,away,Long Beach St.
+Ball St.,2027-01-16,neutral,Stanford
+Ball St.,2027-01-17,neutral,UCLA
+Ball St.,2027-01-22,home,Pacific
+Ball St.,2027-01-23,home,George Mason
+Ball St.,2027-01-29,home,Tusculum
+Ball St.,2027-02-04,home,Rockhurst
+Ball St.,2027-02-05,home,North Greenville
+Ball St.,2027-02-10,home,Ohio St.
+Ball St.,2027-02-11,neutral,Northern Ky.
+Ball St.,2027-02-18,away,McKendree
+Ball St.,2027-02-19,away,Lindenwood
+Ball St.,2027-02-26,away,Purdue Fort Wayne
+Ball St.,2027-03-04,away,BYU
+Ball St.,2027-03-06,away,BYU
+Ball St.,2027-03-11,away,Lewis
+Ball St.,2027-03-13,away,Loyola Chicago
+Ball St.,2027-03-19,away,Queens (NC)
+Ball St.,2027-03-20,away,Queens (NC)
+Ball St.,2027-03-25,home,Lindenwood
+Ball St.,2027-03-27,home,McKendree
+Ball St.,2027-04-01,home,Loyola Chicago
+Ball St.,2027-04-03,home,Lewis
+Ball St.,2027-04-09,home,Purdue Fort Wayne
+Ball St.,2027-04-15,away,Northern Ky.
+Ball St.,2027-04-17,away,Ohio St.
+BYU,2027-01-14,home,Quincy
+BYU,2027-01-15,home,Quincy
+BYU,2027-01-20,away,UC San Diego
+BYU,2027-01-22,away,UC San Diego
+BYU,2027-01-29,away,UC Irvine
+BYU,2027-01-30,away,UC Irvine
+BYU,2027-02-05,home,Lewis
+BYU,2027-02-06,home,Lewis
+BYU,2027-02-12,home,UC Santa Barbara
+BYU,2027-02-13,home,UC Santa Barbara
+BYU,2027-02-26,home,Jessup
+BYU,2027-02-27,home,Jessup
+BYU,2027-03-04,home,Ball St.
+BYU,2027-03-06,home,Ball St.
+BYU,2027-03-19,away,Pepperdine
+BYU,2027-03-20,away,Pepperdine
+BYU,2027-03-25,away,CUI
+BYU,2027-03-26,away,CUI
+BYU,2027-04-01,home,Stanford
+BYU,2027-04-02,home,Stanford
+BYU,2027-04-09,away,Southern California
+BYU,2027-04-10,away,Southern California
+BYU,2027-04-16,home,Pacific
+BYU,2027-04-17,home,Pacific
+BYU,2027-04-23,home,UCLA
+BYU,2027-04-24,home,UCLA
+CSUN,2027-01-07,neutral,Pacific
+CSUN,2027-01-08,away,CUI
+CSUN,2027-01-09,neutral,NJIT
+CSUN,2027-01-15,neutral,Northern Ky.
+CSUN,2027-01-20,home,Jessup
+CSUN,2027-01-22,home,Merrimack
+CSUN,2027-01-27,home,Vanguard
+CSUN,2027-01-29,away,Cal Lutheran
+CSUN,2027-02-04,away,Fort Valley St.
+CSUN,2027-02-05,home,FDU
+CSUN,2027-02-06,away,Queens (NC)
+CSUN,2027-02-10,home,Southern California
+CSUN,2027-02-12,home,UCLA
+CSUN,2027-02-19,home,Menlo
+CSUN,2027-02-24,home,Cal Lutheran
+CSUN,2027-03-03,home,UC San Diego
+CSUN,2027-03-12,away,UC San Diego
+CSUN,2027-03-25,away,Princeton
+CSUN,2027-03-27,away,Harvard
+CSUN,2027-04-02,home,UC Santa Barbara
+CSUN,2027-04-03,away,UC Santa Barbara
+CSUN,2027-04-09,away,UC Irvine
+CSUN,2027-04-10,home,UC Irvine
+CSUN,2027-04-16,home,Hawaii
+CSUN,2027-04-17,home,Hawaii
+CSUN,2027-04-23,away,Long Beach St.
+CSUN,2027-04-24,home,Long Beach St.
+FDU,2027-01-15,home,Roberts Wesleyan
+FDU,2027-01-16,home,Lewis
+FDU,2027-01-17,home,Rockhurst
+FDU,2027-01-22,home,Harvard
+FDU,2027-01-23,away,Sacred Heart
+FDU,2027-01-30,away,American Int'l
+FDU,2027-02-04,away,Queens (NC)
+FDU,2027-02-05,away,CSUN
+FDU,2027-02-06,away,Fort Valley St.
+FDU,2027-02-12,home,Dominican (NY)
+FDU,2027-02-19,away,Dominican (NY)
+FDU,2027-02-27,away,Princeton
+FDU,2027-03-05,home,NJIT
+FDU,2027-03-06,away,Mercy
+FDU,2027-03-12,home,Merrimack
+FDU,2027-03-13,home,Merrimack
+FDU,2027-03-19,away,Manhattan
+FDU,2027-03-20,away,Manhattan
+FDU,2027-03-26,home,D'Youville
+FDU,2027-03-27,home,D'Youville
+FDU,2027-04-02,away,Daemen
+FDU,2027-04-03,away,Daemen
+FDU,2027-04-09,away,UMES
+FDU,2027-04-10,away,UMES
+FDU,2027-04-16,home,LIU
+FDU,2027-04-17,home,LIU
+George Mason,2027-01-15,home,Daemen
+George Mason,2027-01-22,away,Purdue Fort Wayne
+George Mason,2027-01-23,away,Ball St.
+George Mason,2027-01-30,home,Menlo
+George Mason,2027-01-31,home,UMES
+George Mason,2027-02-04,away,UMES
+George Mason,2027-02-07,home,Kentucky St.
+George Mason,2027-02-12,home,Penn St.
+George Mason,2027-02-13,home,Penn St.
+George Mason,2027-02-19,home,Charleston (WV)
+George Mason,2027-02-20,home,Charleston (WV)
+George Mason,2027-02-26,away,LIU
+George Mason,2027-02-27,away,NJIT
+George Mason,2027-03-05,home,Pepperdine
+George Mason,2027-03-06,home,Pepperdine
+George Mason,2027-03-13,home,Long Beach St.
+George Mason,2027-03-25,home,North Greenville
+George Mason,2027-03-27,home,NJIT
+George Mason,2027-04-02,home,Sacred Heart
+George Mason,2027-04-03,home,Sacred Heart
+George Mason,2027-04-10,home,Catawba
+George Mason,2027-04-16,away,Harvard
+George Mason,2027-04-17,away,Harvard
+George Mason,2027-04-23,away,Princeton
+George Mason,2027-04-24,away,Princeton
+Harvard,2027-01-10,away,Southern California
+Harvard,2027-01-12,away,UC San Diego
+Harvard,2027-01-13,away,UC Irvine
+Harvard,2027-01-22,away,FDU
+Harvard,2027-01-23,away,Manhattan
+Harvard,2027-01-29,home,Maryville (MO)
+Harvard,2027-02-05,home,Barry
+Harvard,2027-02-06,home,Lincoln Memorial
+Harvard,2027-02-12,away,Princeton
+Harvard,2027-02-13,away,Princeton
+Harvard,2027-02-19,away,NJIT
+Harvard,2027-02-20,away,NJIT
+Harvard,2027-02-26,home,Penn St.
+Harvard,2027-02-27,home,Penn St.
+Harvard,2027-03-05,home,Roberts Wesleyan
+Harvard,2027-03-06,home,UMES
+Harvard,2027-03-15,away,Belmont Abbey
+Harvard,2027-03-16,away,Queens (NC)
+Harvard,2027-03-27,home,CSUN
+Harvard,2027-04-02,away,Charleston (WV)
+Harvard,2027-04-03,away,Charleston (WV)
+Harvard,2027-04-09,home,Sacred Heart
+Harvard,2027-04-10,home,Sacred Heart
+Harvard,2027-04-16,home,George Mason
+Harvard,2027-04-17,home,George Mason
+Purdue Fort Wayne,2027-01-08,away,Indiana Tech
+Purdue Fort Wayne,2027-01-09,home,St. Xavier
+Purdue Fort Wayne,2027-01-14,away,Hawaii
+Purdue Fort Wayne,2027-01-15,away,Hawaii
+Purdue Fort Wayne,2027-01-22,home,George Mason
+Purdue Fort Wayne,2027-01-23,home,Pacific
+Purdue Fort Wayne,2027-01-29,away,Daemen
+Purdue Fort Wayne,2027-01-30,away,Roberts Wesleyan
+Purdue Fort Wayne,2027-02-05,home,Rockhurst
+Purdue Fort Wayne,2027-02-06,home,North Greenville
+Purdue Fort Wayne,2027-02-11,home,Ohio St.
+Purdue Fort Wayne,2027-02-12,neutral,Northern Ky.
+Purdue Fort Wayne,2027-02-18,away,Lindenwood
+Purdue Fort Wayne,2027-02-19,away,McKendree
+Purdue Fort Wayne,2027-02-26,home,Ball St.
+Purdue Fort Wayne,2027-03-05,home,Queens (NC)
+Purdue Fort Wayne,2027-03-06,home,Queens (NC)
+Purdue Fort Wayne,2027-03-11,away,Loyola Chicago
+Purdue Fort Wayne,2027-03-13,away,Lewis
+Purdue Fort Wayne,2027-03-19,home,Wis.-Stevens Point
+Purdue Fort Wayne,2027-03-25,home,McKendree
+Purdue Fort Wayne,2027-03-27,home,Lindenwood
+Purdue Fort Wayne,2027-04-01,home,Lewis
+Purdue Fort Wayne,2027-04-03,home,Loyola Chicago
+Purdue Fort Wayne,2027-04-09,away,Ball St.
+Purdue Fort Wayne,2027-04-15,away,Ohio St.
+Purdue Fort Wayne,2027-04-17,away,Northern Ky.
+Lindenwood,2027-01-08,away,UCLA
+Lindenwood,2027-01-09,away,Long Beach St.
+Lindenwood,2027-01-15,home,Penn St.
+Lindenwood,2027-01-16,home,Penn St.
+Lindenwood,2027-01-22,home,Roosevelt
+Lindenwood,2027-01-29,away,Missouri S&T
+Lindenwood,2027-02-05,home,Quincy
+Lindenwood,2027-02-06,home,Charleston (WV)
+Lindenwood,2027-02-10,home,McKendree
+Lindenwood,2027-02-12,home,Rockhurst
+Lindenwood,2027-02-18,home,Purdue Fort Wayne
+Lindenwood,2027-02-19,home,Ball St.
+Lindenwood,2027-02-25,home,Lewis
+Lindenwood,2027-02-27,home,Loyola Chicago
+Lindenwood,2027-03-04,away,Northern Ky.
+Lindenwood,2027-03-06,away,Ohio St.
+Lindenwood,2027-03-12,away,McKendree
+Lindenwood,2027-03-18,home,Ohio St.
+Lindenwood,2027-03-20,neutral,Northern Ky.
+Lindenwood,2027-03-25,away,Ball St.
+Lindenwood,2027-03-27,away,Purdue Fort Wayne
+Lindenwood,2027-04-02,away,Queens (NC)
+Lindenwood,2027-04-03,away,Queens (NC)
+Lindenwood,2027-04-15,away,Loyola Chicago
+Lindenwood,2027-04-17,away,Lewis
+Long Beach St.,2027-01-08,home,St. Thomas Aquinas
+Long Beach St.,2027-01-09,home,Lindenwood
+Long Beach St.,2027-01-13,home,Ball St.
+Long Beach St.,2027-01-15,home,Princeton
+Long Beach St.,2027-01-22,home,Fort Valley St.
+Long Beach St.,2027-01-23,away,Penn St.
+Long Beach St.,2027-01-29,home,CUI
+Long Beach St.,2027-02-03,away,UCLA
+Long Beach St.,2027-02-05,home,UCLA
+Long Beach St.,2027-02-12,home,Vanguard
+Long Beach St.,2027-02-13,away,Vanguard
+Long Beach St.,2027-02-19,home,Pepperdine
+Long Beach St.,2027-02-26,away,Pepperdine
+Long Beach St.,2027-03-05,home,Belmont Abbey
+Long Beach St.,2027-03-06,home,Belmont Abbey
+Long Beach St.,2027-03-12,neutral,NJIT
+Long Beach St.,2027-03-13,away,George Mason
+Long Beach St.,2027-03-26,away,UC Santa Barbara
+Long Beach St.,2027-03-27,home,UC Santa Barbara
+Long Beach St.,2027-04-02,away,Hawaii
+Long Beach St.,2027-04-03,away,Hawaii
+Long Beach St.,2027-04-09,home,UC San Diego
+Long Beach St.,2027-04-10,away,UC San Diego
+Long Beach St.,2027-04-16,away,UC Irvine
+Long Beach St.,2027-04-17,home,UC Irvine
+Long Beach St.,2027-04-23,home,CSUN
+Long Beach St.,2027-04-24,away,CSUN
+LIU,2027-01-08,home,Mount Olive
+LIU,2027-01-13,away,Stanford
+LIU,2027-01-15,away,Menlo
+LIU,2027-01-16,away,Menlo
+LIU,2027-01-22,home,St. Thomas Aquinas
+LIU,2027-01-24,home,NJIT
+LIU,2027-01-29,away,Monroe
+LIU,2027-02-05,home,Sacred Heart
+LIU,2027-02-12,away,St. Thomas Aquinas
+LIU,2027-02-13,away,Mercy
+LIU,2027-02-18,away,Sacred Heart
+LIU,2027-02-20,home,Monroe
+LIU,2027-02-25,home,Mercy
+LIU,2027-02-26,home,George Mason
+LIU,2027-03-04,away,Hawaii
+LIU,2027-03-05,away,Hawaii
+LIU,2027-03-12,home,Manhattan
+LIU,2027-03-13,home,Manhattan
+LIU,2027-03-19,away,D'Youville
+LIU,2027-03-20,away,D'Youville
+LIU,2027-03-20,away,Roberts Wesleyan
+LIU,2027-03-26,home,Daemen
+LIU,2027-03-27,home,Daemen
+LIU,2027-04-02,away,Merrimack
+LIU,2027-04-03,away,Merrimack
+LIU,2027-04-16,away,FDU
+LIU,2027-04-17,away,FDU
+LIU,2027-04-23,home,UMES
+LIU,2027-04-24,home,UMES
+Loyola Chicago,2027-01-08,home,Roosevelt
+Loyola Chicago,2027-01-09,home,Daemen
+Loyola Chicago,2027-01-16,neutral,UCLA
+Loyola Chicago,2027-01-17,away,Southern California
+Loyola Chicago,2027-01-22,home,UC Santa Barbara
+Loyola Chicago,2027-01-23,home,Quincy
+Loyola Chicago,2027-01-29,home,Hawaii
+Loyola Chicago,2027-01-30,home,Hawaii
+Loyola Chicago,2027-02-05,home,Pepperdine
+Loyola Chicago,2027-02-06,home,Pepperdine
+Loyola Chicago,2027-02-18,away,Ohio St.
+Loyola Chicago,2027-02-19,away,Northern Ky.
+Loyola Chicago,2027-02-25,away,McKendree
+Loyola Chicago,2027-02-27,away,Lindenwood
+Loyola Chicago,2027-03-04,home,Lewis
+Loyola Chicago,2027-03-06,home,Penn St.
+Loyola Chicago,2027-03-11,home,Purdue Fort Wayne
+Loyola Chicago,2027-03-13,home,Ball St.
+Loyola Chicago,2027-03-18,away,Lewis
+Loyola Chicago,2027-03-26,away,Queens (NC)
+Loyola Chicago,2027-03-27,away,Queens (NC)
+Loyola Chicago,2027-04-01,away,Ball St.
+Loyola Chicago,2027-04-03,away,Purdue Fort Wayne
+Loyola Chicago,2027-04-08,neutral,Northern Ky.
+Loyola Chicago,2027-04-10,home,Ohio St.
+Loyola Chicago,2027-04-15,home,Lindenwood
+Loyola Chicago,2027-04-17,home,McKendree
+Manhattan,2027-01-09,home,Mount Olive
+Manhattan,2027-01-14,home,Rockhurst
+Manhattan,2027-01-16,home,Roberts Wesleyan
+Manhattan,2027-01-22,away,NJIT
+Manhattan,2027-01-23,home,Harvard
+Manhattan,2027-02-04,away,Mercy
+Manhattan,2027-02-06,away,Sacred Heart
+Manhattan,2027-02-18,away,Stanford
+Manhattan,2027-02-19,away,UC Merced
+Manhattan,2027-02-21,away,Pacific
+Manhattan,2027-02-26,away,St. Thomas Aquinas
+Manhattan,2027-03-05,away,Dominican (NY)
+Manhattan,2027-03-12,away,LIU
+Manhattan,2027-03-13,away,LIU
+Manhattan,2027-03-19,home,FDU
+Manhattan,2027-03-20,home,FDU
+Manhattan,2027-03-26,home,UMES
+Manhattan,2027-03-27,home,UMES
+Manhattan,2027-04-09,away,D'Youville
+Manhattan,2027-04-10,away,D'Youville
+Manhattan,2027-04-16,away,Merrimack
+Manhattan,2027-04-17,away,Merrimack
+Manhattan,2027-04-23,home,Daemen
+Manhattan,2027-04-24,home,Daemen
+Merrimack,2027-01-15,home,Dominican (NY)
+Merrimack,2027-01-16,home,Dominican (NY)
+Merrimack,2027-01-29,home,Mercy
+Merrimack,2027-01-30,home,Maryville (MO)
+Merrimack,2027-02-03,home,Wentworth
+Merrimack,2027-02-04,home,Barry
+Merrimack,2027-02-19,away,American Int'l
+Merrimack,2027-02-20,home,American Int'l
+Merrimack,2027-02-26,away,Dominican (NY)
+Merrimack,2027-02-27,home,St. Thomas Aquinas
+Merrimack,2027-03-04,away,Sacred Heart
+Merrimack,2027-03-06,home,Roberts Wesleyan
+Merrimack,2027-03-12,away,FDU
+Merrimack,2027-03-13,away,FDU
+Merrimack,2027-03-19,away,UMES
+Merrimack,2027-03-20,away,UMES
+Merrimack,2027-03-27,away,Sacred Heart
+Merrimack,2027-04-02,home,LIU
+Merrimack,2027-04-03,home,LIU
+Merrimack,2027-04-09,away,Daemen
+Merrimack,2027-04-10,away,Daemen
+Merrimack,2027-04-16,home,Manhattan
+Merrimack,2027-04-17,home,Manhattan
+Merrimack,2027-04-23,home,D'Youville
+Merrimack,2027-04-24,home,D'Youville
+NJIT,2027-01-07,away,UC Irvine
+NJIT,2027-01-08,away,UC Santa Barbara
+NJIT,2027-01-09,away,CSUN
+NJIT,2027-01-15,home,Lewis
+NJIT,2027-01-16,home,Rockhurst
+NJIT,2027-01-22,home,Manhattan
+NJIT,2027-01-24,away,LIU
+NJIT,2027-01-29,home,McKendree
+NJIT,2027-01-31,home,Mercy
+NJIT,2027-02-05,home,Daemen
+NJIT,2027-02-06,home,Roberts Wesleyan
+NJIT,2027-02-12,away,Sacred Heart
+NJIT,2027-02-13,away,Sacred Heart
+NJIT,2027-02-19,home,Harvard
+NJIT,2027-02-20,home,Harvard
+NJIT,2027-02-27,home,George Mason
+NJIT,2027-03-05,away,FDU
+NJIT,2027-03-12,away,Long Beach St.
+NJIT,2027-03-13,away,UMES
+NJIT,2027-03-19,home,Princeton
+NJIT,2027-03-26,home,North Greenville
+NJIT,2027-03-27,away,George Mason
+NJIT,2027-04-02,away,Princeton
+NJIT,2027-04-09,home,Penn St.
+NJIT,2027-04-10,home,Penn St.
+NJIT,2027-04-23,away,Charleston (WV)
+NJIT,2027-04-24,away,Charleston (WV)
+Northern Ky.,2027-01-13,home,Central St. (OH)
+Northern Ky.,2027-01-15,away,CSUN
+Northern Ky.,2027-01-17,away,UC San Diego
+Northern Ky.,2027-01-22,home,Lincoln Memorial
+Northern Ky.,2027-01-23,home,Lincoln Memorial
+Northern Ky.,2027-01-28,home,Kentucky St.
+Northern Ky.,2027-01-29,home,Quincy
+Northern Ky.,2027-02-02,home,North Greenville
+Northern Ky.,2027-02-11,away,Ball St.
+Northern Ky.,2027-02-12,away,Purdue Fort Wayne
+Northern Ky.,2027-02-18,home,Lewis
+Northern Ky.,2027-02-19,home,Loyola Chicago
+Northern Ky.,2027-02-23,home,Maryville (MO)
+Northern Ky.,2027-02-26,away,Queens (NC)
+Northern Ky.,2027-02-27,away,Queens (NC)
+Northern Ky.,2027-03-04,home,Lindenwood
+Northern Ky.,2027-03-06,home,McKendree
+Northern Ky.,2027-03-12,neutral,Defiance
+Northern Ky.,2027-03-18,away,McKendree
+Northern Ky.,2027-03-20,away,Lindenwood
+Northern Ky.,2027-03-27,home,Charleston (WV)
+Northern Ky.,2027-04-01,away,Ohio St.
+Northern Ky.,2027-04-03,home,Ohio St.
+Northern Ky.,2027-04-08,away,Loyola Chicago
+Northern Ky.,2027-04-09,away,Lewis
+Northern Ky.,2027-04-15,home,Ball St.
+Northern Ky.,2027-04-17,home,Purdue Fort Wayne
+Ohio St.,2027-01-08,home,Tusculum
+Ohio St.,2027-01-09,home,Tusculum
+Ohio St.,2027-01-16,away,Southern California
+Ohio St.,2027-01-17,away,Stanford
+Ohio St.,2027-01-29,away,Southern California
+Ohio St.,2027-01-30,neutral,UCLA
+Ohio St.,2027-02-06,home,Penn St.
+Ohio St.,2027-02-10,away,Ball St.
+Ohio St.,2027-02-11,away,Purdue Fort Wayne
+Ohio St.,2027-02-18,home,Loyola Chicago
+Ohio St.,2027-02-20,home,Lewis
+Ohio St.,2027-02-26,away,Pacific
+Ohio St.,2027-02-27,away,Pacific
+Ohio St.,2027-03-04,home,McKendree
+Ohio St.,2027-03-06,home,Lindenwood
+Ohio St.,2027-03-13,home,Queens (NC)
+Ohio St.,2027-03-14,home,Queens (NC)
+Ohio St.,2027-03-18,away,Lindenwood
+Ohio St.,2027-03-20,away,McKendree
+Ohio St.,2027-04-01,neutral,Northern Ky.
+Ohio St.,2027-04-03,away,Northern Ky.
+Ohio St.,2027-04-08,away,Lewis
+Ohio St.,2027-04-10,away,Loyola Chicago
+Ohio St.,2027-04-15,home,Purdue Fort Wayne
+Ohio St.,2027-04-17,home,Ball St.
+Penn St.,2027-01-06,home,Roberts Wesleyan
+Penn St.,2027-01-08,home,Ball St.
+Penn St.,2027-01-15,away,Lindenwood
+Penn St.,2027-01-16,away,Lindenwood
+Penn St.,2027-01-21,home,Merrimack
+Penn St.,2027-01-23,home,Long Beach St.
+Penn St.,2027-01-29,home,UCLA
+Penn St.,2027-01-30,home,Southern California
+Penn St.,2027-02-06,away,Ohio St.
+Penn St.,2027-02-12,away,George Mason
+Penn St.,2027-02-13,away,George Mason
+Penn St.,2027-02-19,home,Princeton
+Penn St.,2027-02-20,home,Princeton
+Penn St.,2027-02-26,away,Harvard
+Penn St.,2027-02-27,away,Harvard
+Penn St.,2027-03-06,away,Loyola Chicago
+Penn St.,2027-03-07,away,Lewis
+Penn St.,2027-03-12,away,Hawaii
+Penn St.,2027-03-20,home,Daemen
+Penn St.,2027-03-27,home,North Greenville
+Penn St.,2027-04-09,away,NJIT
+Penn St.,2027-04-10,away,NJIT
+Penn St.,2027-04-16,home,Charleston (WV)
+Penn St.,2027-04-17,home,Charleston (WV)
+Penn St.,2027-04-23,home,Sacred Heart
+Penn St.,2027-04-24,home,Sacred Heart
+Pepperdine,2027-01-15,home,UC Irvine
+Pepperdine,2027-01-19,home,Princeton
+Pepperdine,2027-01-27,away,UC Santa Barbara
+Pepperdine,2027-01-29,home,UC Santa Barbara
+Pepperdine,2027-02-05,away,Loyola Chicago
+Pepperdine,2027-02-06,away,Loyola Chicago
+Pepperdine,2027-02-12,home,Hawaii
+Pepperdine,2027-02-14,home,Hawaii
+Pepperdine,2027-02-19,away,Long Beach St.
+Pepperdine,2027-02-26,home,Long Beach St.
+Pepperdine,2027-03-03,away,Queens (NC)
+Pepperdine,2027-03-05,away,George Mason
+Pepperdine,2027-03-06,away,George Mason
+Pepperdine,2027-03-11,home,Sacred Heart
+Pepperdine,2027-03-13,away,CUI
+Pepperdine,2027-03-19,home,BYU
+Pepperdine,2027-03-20,home,BYU
+Pepperdine,2027-03-24,away,Vanguard
+Pepperdine,2027-04-01,away,UCLA
+Pepperdine,2027-04-03,home,UCLA
+Pepperdine,2027-04-09,home,Pacific
+Pepperdine,2027-04-10,home,Pacific
+Pepperdine,2027-04-16,away,Stanford
+Pepperdine,2027-04-17,away,Stanford
+Pepperdine,2027-04-22,home,Southern California
+Pepperdine,2027-04-24,away,Southern California
+Princeton,2027-01-10,away,UC San Diego
+Princeton,2027-01-15,away,Long Beach St.
+Princeton,2027-01-19,away,Pepperdine
+Princeton,2027-01-28,home,St. Thomas Aquinas
+Princeton,2027-01-30,home,McKendree
+Princeton,2027-02-05,home,Roberts Wesleyan
+Princeton,2027-02-06,home,Daemen
+Princeton,2027-02-12,home,Harvard
+Princeton,2027-02-13,home,Harvard
+Princeton,2027-02-19,away,Penn St.
+Princeton,2027-02-20,away,Penn St.
+Princeton,2027-02-27,home,FDU
+Princeton,2027-03-09,away,CUI
+Princeton,2027-03-12,away,UC Irvine
+Princeton,2027-03-19,away,NJIT
+Princeton,2027-03-25,home,CSUN
+Princeton,2027-04-02,home,NJIT
+Princeton,2027-04-09,away,Charleston (WV)
+Princeton,2027-04-10,away,Charleston (WV)
+Princeton,2027-04-16,away,Sacred Heart
+Princeton,2027-04-17,away,Sacred Heart
+Princeton,2027-04-23,home,George Mason
+Princeton,2027-04-24,home,George Mason
+Queens (NC),2027-01-08,away,Hawaii
+Queens (NC),2027-01-09,away,Hawaii
+Queens (NC),2027-01-29,home,UC San Diego
+Queens (NC),2027-01-31,home,Barton
+Queens (NC),2027-02-04,home,FDU
+Queens (NC),2027-02-05,away,Fort Valley St.
+Queens (NC),2027-02-06,away,CSUN
+Queens (NC),2027-02-12,away,Lewis
+Queens (NC),2027-02-13,away,Lewis
+Queens (NC),2027-02-19,home,Missouri S&T
+Queens (NC),2027-02-26,neutral,Northern Ky.
+Queens (NC),2027-02-27,neutral,Northern Ky.
+Queens (NC),2027-03-03,home,Pepperdine
+Queens (NC),2027-03-05,away,Purdue Fort Wayne
+Queens (NC),2027-03-06,away,Purdue Fort Wayne
+Queens (NC),2027-03-13,away,Ohio St.
+Queens (NC),2027-03-14,away,Ohio St.
+Queens (NC),2027-03-16,home,Harvard
+Queens (NC),2027-03-19,home,Ball St.
+Queens (NC),2027-03-20,home,Ball St.
+Queens (NC),2027-03-26,home,Loyola Chicago
+Queens (NC),2027-03-27,home,Loyola Chicago
+Queens (NC),2027-04-02,home,Lindenwood
+Queens (NC),2027-04-03,home,Lindenwood
+Queens (NC),2027-04-09,away,McKendree
+Queens (NC),2027-04-10,away,McKendree
+Queens (NC),2027-04-17,home,Tusculum
+Sacred Heart,2027-01-15,home,D'Youville
+Sacred Heart,2027-01-23,home,FDU
+Sacred Heart,2027-01-26,home,Maryville (MO)
+Sacred Heart,2027-01-29,home,American Int'l
+Sacred Heart,2027-01-30,home,Dominican (NY)
+Sacred Heart,2027-02-05,away,LIU
+Sacred Heart,2027-02-06,home,Manhattan
+Sacred Heart,2027-02-12,home,NJIT
+Sacred Heart,2027-02-13,home,NJIT
+Sacred Heart,2027-02-18,home,LIU
+Sacred Heart,2027-02-20,home,St. Thomas Aquinas
+Sacred Heart,2027-02-26,home,Charleston (WV)
+Sacred Heart,2027-02-27,home,Charleston (WV)
+Sacred Heart,2027-03-04,home,Merrimack
+Sacred Heart,2027-03-09,away,Vanguard
+Sacred Heart,2027-03-10,away,UCLA
+Sacred Heart,2027-03-11,away,Pepperdine
+Sacred Heart,2027-03-26,away,Dominican (NY)
+Sacred Heart,2027-03-27,home,Merrimack
+Sacred Heart,2027-04-02,away,George Mason
+Sacred Heart,2027-04-03,away,George Mason
+Sacred Heart,2027-04-09,away,Harvard
+Sacred Heart,2027-04-10,away,Harvard
+Sacred Heart,2027-04-16,home,Princeton
+Sacred Heart,2027-04-17,home,Princeton
+Sacred Heart,2027-04-23,away,Penn St.
+Sacred Heart,2027-04-24,away,Penn St.
+Stanford,2027-01-08,home,Emmanuel (GA)
+Stanford,2027-01-09,home,McKendree
+Stanford,2027-01-13,home,LIU
+Stanford,2027-01-16,away,Ball St.
+Stanford,2027-01-17,home,Ohio St.
+Stanford,2027-01-23,home,Simpson (CA)
+Stanford,2027-01-30,away,Vanguard
+Stanford,2027-02-04,away,Hawaii
+Stanford,2027-02-05,away,Hawaii
+Stanford,2027-02-11,home,UC San Diego
+Stanford,2027-02-13,home,UC Irvine
+Stanford,2027-02-18,home,Manhattan
+Stanford,2027-02-20,home,Jessup
+Stanford,2027-02-26,away,UC Merced
+Stanford,2027-02-27,away,UC Merced
+Stanford,2027-03-05,away,UC Irvine
+Stanford,2027-03-07,away,UC San Diego
+Stanford,2027-03-12,home,Southern California
+Stanford,2027-03-13,home,Southern California
+Stanford,2027-03-25,home,Jessup
+Stanford,2027-03-27,away,Menlo
+Stanford,2027-04-01,away,BYU
+Stanford,2027-04-02,away,BYU
+Stanford,2027-04-09,away,UCLA
+Stanford,2027-04-10,away,UCLA
+Stanford,2027-04-16,home,Pepperdine
+Stanford,2027-04-17,home,Pepperdine
+Stanford,2027-04-22,away,Pacific
+Stanford,2027-04-24,home,Pacific
+UC Irvine,2027-01-07,neutral,NJIT
+UC Irvine,2027-01-08,neutral,Pacific
+UC Irvine,2027-01-09,away,CUI
+UC Irvine,2027-01-13,home,Harvard
+UC Irvine,2027-01-15,away,Pepperdine
+UC Irvine,2027-01-22,away,Vanguard
+UC Irvine,2027-01-29,home,BYU
+UC Irvine,2027-01-30,home,BYU
+UC Irvine,2027-02-03,home,Southern California
+UC Irvine,2027-02-05,away,Southern California
+UC Irvine,2027-02-12,away,Pacific
+UC Irvine,2027-02-13,away,Stanford
+UC Irvine,2027-02-19,away,CUI
+UC Irvine,2027-02-24,home,UCLA
+UC Irvine,2027-02-26,away,UCLA
+UC Irvine,2027-03-05,home,Stanford
+UC Irvine,2027-03-12,home,Princeton
+UC Irvine,2027-03-26,away,Hawaii
+UC Irvine,2027-03-27,away,Hawaii
+UC Irvine,2027-04-02,away,UC San Diego
+UC Irvine,2027-04-03,home,UC San Diego
+UC Irvine,2027-04-09,home,CSUN
+UC Irvine,2027-04-10,away,CSUN
+UC Irvine,2027-04-16,home,Long Beach St.
+UC Irvine,2027-04-17,away,Long Beach St.
+UC Irvine,2027-04-23,away,UC Santa Barbara
+UC Irvine,2027-04-24,home,UC Santa Barbara
+UC San Diego,2027-01-06,home,St. Thomas Aquinas
+UC San Diego,2027-01-08,away,Southern California
+UC San Diego,2027-01-10,home,Princeton
+UC San Diego,2027-01-12,home,Harvard
+UC San Diego,2027-01-15,home,Barton
+UC San Diego,2027-01-17,neutral,Northern Ky.
+UC San Diego,2027-01-20,home,BYU
+UC San Diego,2027-01-22,home,BYU
+UC San Diego,2027-01-28,away,Catawba
+UC San Diego,2027-01-29,away,Queens (NC)
+UC San Diego,2027-01-30,away,Belmont Abbey
+UC San Diego,2027-02-05,home,Vanguard
+UC San Diego,2027-02-11,away,Stanford
+UC San Diego,2027-02-13,away,Pacific
+UC San Diego,2027-02-15,away,UC Merced
+UC San Diego,2027-02-24,home,CUI
+UC San Diego,2027-02-26,away,CUI
+UC San Diego,2027-03-03,away,CSUN
+UC San Diego,2027-03-07,home,Stanford
+UC San Diego,2027-03-08,home,Belmont Abbey
+UC San Diego,2027-03-10,home,UC Santa Barbara
+UC San Diego,2027-03-12,home,CSUN
+UC San Diego,2027-04-02,home,UC Irvine
+UC San Diego,2027-04-03,away,UC Irvine
+UC San Diego,2027-04-09,away,Long Beach St.
+UC San Diego,2027-04-10,home,Long Beach St.
+UC San Diego,2027-04-16,away,UC Santa Barbara
+UC San Diego,2027-04-23,away,Hawaii
+UC San Diego,2027-04-24,away,Hawaii
+UC Santa Barbara,2027-01-07,home,CUI
+UC Santa Barbara,2027-01-08,neutral,NJIT
+UC Santa Barbara,2027-01-09,away,Pacific
+UC Santa Barbara,2027-01-13,home,Princeton
+UC Santa Barbara,2027-01-21,away,Lewis
+UC Santa Barbara,2027-01-22,away,Loyola Chicago
+UC Santa Barbara,2027-01-27,home,Pepperdine
+UC Santa Barbara,2027-01-29,away,Pepperdine
+UC Santa Barbara,2027-02-02,away,Cal Lutheran
+UC Santa Barbara,2027-02-12,away,BYU
+UC Santa Barbara,2027-02-13,away,BYU
+UC Santa Barbara,2027-02-26,away,Southern California
+UC Santa Barbara,2027-03-03,away,UCLA
+UC Santa Barbara,2027-03-05,home,UCLA
+UC Santa Barbara,2027-03-10,away,UC San Diego
+UC Santa Barbara,2027-03-23,home,Cal Lutheran
+UC Santa Barbara,2027-03-26,home,Long Beach St.
+UC Santa Barbara,2027-03-27,away,Long Beach St.
+UC Santa Barbara,2027-04-02,away,CSUN
+UC Santa Barbara,2027-04-03,home,CSUN
+UC Santa Barbara,2027-04-09,home,Hawaii
+UC Santa Barbara,2027-04-10,home,Hawaii
+UC Santa Barbara,2027-04-16,home,UC San Diego
+UC Santa Barbara,2027-04-23,home,UC Irvine
+UC Santa Barbara,2027-04-24,away,UC Irvine
+UCLA,2027-01-08,home,Lindenwood
+UCLA,2027-01-16,neutral,Loyola Chicago
+UCLA,2027-01-17,away,Ball St.
+UCLA,2027-01-23,home,CUI
+UCLA,2027-01-29,away,Penn St.
+UCLA,2027-01-30,away,Ohio St.
+UCLA,2027-02-03,home,Long Beach St.
+UCLA,2027-02-05,away,Long Beach St.
+UCLA,2027-02-12,away,CSUN
+UCLA,2027-02-16,home,Menlo
+UCLA,2027-02-24,away,UC Irvine
+UCLA,2027-02-26,home,UC Irvine
+UCLA,2027-03-03,home,UC Santa Barbara
+UCLA,2027-03-05,away,UC Santa Barbara
+UCLA,2027-03-10,home,Sacred Heart
+UCLA,2027-03-12,away,Pacific
+UCLA,2027-03-13,away,Pacific
+UCLA,2027-03-26,home,Vanguard
+UCLA,2027-04-01,home,Pepperdine
+UCLA,2027-04-03,away,Pepperdine
+UCLA,2027-04-09,home,Stanford
+UCLA,2027-04-10,home,Stanford
+UCLA,2027-04-15,home,Southern California
+UCLA,2027-04-17,away,Southern California
+UCLA,2027-04-23,away,BYU
+UCLA,2027-04-24,away,BYU
+UMES,2027-01-15,home,Monroe University
+UMES,2027-01-16,home,Monroe University
+UMES,2027-01-16,home,P.R.-Rio Piedras
+UMES,2027-01-23,away,Edward Waters
+UMES,2027-01-23,away,Queens (NC)
+UMES,2027-01-24,away,UC Merced
+UMES,2027-01-30,away,Menlo
+UMES,2027-01-31,away,George Mason
+UMES,2027-02-04,home,George Mason
+UMES,2027-02-07,home,Kentucky St.
+UMES,2027-02-11,home,Mount Olive
+UMES,2027-02-12,home,Mount Olive
+UMES,2027-02-19,away,Roberts Wesleyan
+UMES,2027-02-20,away,Roberts Wesleyan
+UMES,2027-03-05,away,American Int'l
+UMES,2027-03-06,away,Harvard
+UMES,2027-03-12,home,Lancaster Bible
+UMES,2027-03-13,home,NJIT
+UMES,2027-03-19,home,Merrimack
+UMES,2027-03-20,home,Merrimack
+UMES,2027-03-26,away,Manhattan
+UMES,2027-03-27,away,Manhattan
+UMES,2027-04-02,away,D'Youville
+UMES,2027-04-03,away,D'Youville
+UMES,2027-04-09,home,FDU
+UMES,2027-04-10,home,FDU
+UMES,2027-04-16,home,Daemen
+UMES,2027-04-17,home,Daemen
+UMES,2027-04-23,away,LIU
+UMES,2027-04-24,away,LIU
+Hawaii,2027-01-08,home,Queens (NC)
+Hawaii,2027-01-09,home,Queens (NC)
+Hawaii,2027-01-14,home,Purdue Fort Wayne
+Hawaii,2027-01-15,home,Purdue Fort Wayne
+Hawaii,2027-01-27,away,Lewis
+Hawaii,2027-01-29,away,Loyola Chicago
+Hawaii,2027-01-30,away,Loyola Chicago
+Hawaii,2027-02-04,home,Stanford
+Hawaii,2027-02-05,home,Stanford
+Hawaii,2027-02-12,away,Pepperdine
+Hawaii,2027-02-14,away,Pepperdine
+Hawaii,2027-02-25,home,Tusculum
+Hawaii,2027-02-26,home,Tusculum
+Hawaii,2027-03-04,home,LIU
+Hawaii,2027-03-05,home,LIU
+Hawaii,2027-03-11,home,Fort Valley St.
+Hawaii,2027-03-12,home,Penn St.
+Hawaii,2027-03-26,home,UC Irvine
+Hawaii,2027-03-27,home,UC Irvine
+Hawaii,2027-04-02,home,Long Beach St.
+Hawaii,2027-04-03,home,Long Beach St.
+Hawaii,2027-04-09,away,UC Santa Barbara
+Hawaii,2027-04-10,away,UC Santa Barbara
+Hawaii,2027-04-16,away,CSUN
+Hawaii,2027-04-17,away,CSUN
+Hawaii,2027-04-23,home,UC San Diego
+Hawaii,2027-04-24,home,UC San Diego
+Southern California,2027-01-08,home,UC San Diego
+Southern California,2027-01-10,home,Harvard
+Southern California,2027-01-16,home,Ohio St.
+Southern California,2027-01-17,neutral,Loyola Chicago
+Southern California,2027-01-29,away,Ohio St.
+Southern California,2027-01-30,away,Penn St.
+Southern California,2027-02-03,away,UC Irvine
+Southern California,2027-02-05,home,UC Irvine
+Southern California,2027-02-10,away,CSUN
+Southern California,2027-02-17,away,Vanguard
+Southern California,2027-02-19,home,Vanguard
+Southern California,2027-02-26,home,UC Santa Barbara
+Southern California,2027-03-12,away,Stanford
+Southern California,2027-03-13,away,Stanford
+Southern California,2027-03-17,away,CUI
+Southern California,2027-03-19,away,CUI
+Southern California,2027-03-26,home,UC Merced
+Southern California,2027-03-27,home,UC Merced
+Southern California,2027-04-02,away,Pacific
+Southern California,2027-04-03,away,Pacific
+Southern California,2027-04-09,home,BYU
+Southern California,2027-04-10,home,BYU
+Southern California,2027-04-15,away,UCLA
+Southern California,2027-04-17,home,UCLA
+Southern California,2027-04-22,away,Pepperdine
+Southern California,2027-04-24,home,Pepperdine
+Pacific,2027-01-07,away,CSUN
+Pacific,2027-01-08,away,UC Irvine
+Pacific,2027-01-09,away,UC Santa Barbara
+Pacific,2027-01-13,away,Menlo
+Pacific,2027-01-15,home,Jessup
+Pacific,2027-01-22,away,Ball St.
+Pacific,2027-01-23,away,Purdue Fort Wayne
+Pacific,2027-01-27,away,UC Merced
+Pacific,2027-01-29,home,UC Merced
+Pacific,2027-02-12,home,UC Irvine
+Pacific,2027-02-13,home,UC San Diego
+Pacific,2027-02-20,home,Manhattan
+Pacific,2027-02-26,home,Ohio St.
+Pacific,2027-02-27,home,Ohio St.
+Pacific,2027-03-12,home,UCLA
+Pacific,2027-03-13,home,UCLA
+Pacific,2027-03-19,home,Vanguard
+Pacific,2027-03-20,home,Vanguard
+Pacific,2027-03-25,home,Menlo
+Pacific,2027-03-26,away,Jessup
+Pacific,2027-04-02,home,Southern California
+Pacific,2027-04-03,home,Southern California
+Pacific,2027-04-09,away,Pepperdine
+Pacific,2027-04-10,away,Pepperdine
+Pacific,2027-04-16,away,BYU
+Pacific,2027-04-17,away,BYU
+Pacific,2027-04-22,home,Stanford
+Pacific,2027-04-24,away,Stanford
+American Int'l,2027-01-16,away,Emmanuel (MA)
+American Int'l,2027-01-17,away,Rivier
+American Int'l,2027-01-17,neutral,Wentworth
+American Int'l,2027-01-23,home,Monroe University
+American Int'l,2027-01-27,home,Maryville (MO)
+American Int'l,2027-01-30,home,FDU
+American Int'l,2027-02-04,home,Barry
+American Int'l,2027-02-12,away,D'Youville
+American Int'l,2027-02-13,away,Daemen
+American Int'l,2027-02-19,home,Merrimack
+American Int'l,2027-02-20,away,Merrimack
+American Int'l,2027-03-05,home,UMES
+American Int'l,2027-03-12,home,Monroe University
+American Int'l,2027-03-13,home,St. Thomas Aquinas
+American Int'l,2027-03-20,away,Roberts Wesleyan
+American Int'l,2027-03-27,home,Dominican (NY)
+American Int'l,2027-04-03,home,Mercy
+American Int'l,2027-04-09,away,St. Thomas Aquinas
+American Int'l,2027-04-17,home,Roberts Wesleyan
+American Int'l,2027-04-23,away,Dominican (NY)
+American Int'l,2027-04-24,away,Mercy
+Barry,2027-01-14,neutral,Missouri S&T
+Barry,2027-01-15,away,Edward Waters
+Barry,2027-01-22,home,Webber Int'l
+Barry,2027-01-29,home,P.R.-Rio Piedras
+Barry,2027-01-30,home,P.R.-Rio Piedras
+Barry,2027-02-05,away,Harvard
+Barry,2027-02-11,home,Emmanuel (GA)
+Barry,2027-02-12,neutral,Eureka
+Barry,2027-02-12,neutral,Kentucky St.
+Barry,2027-02-13,neutral,Missouri S&T
+Barry,2027-02-13,away,Quincy
+Barry,2027-02-19,away,Webber Int'l
+Barton,2027-01-09,home,Catawba
+Barton,2027-01-09,home,Edward Waters
+Barton,2027-01-12,away,Vanguard
+Barton,2027-01-14,away,CUI
+Barton,2027-01-15,away,UC San Diego
+Barton,2027-01-22,neutral,Southern Virginia
+Barton,2027-01-23,away,Batten
+Barton,2027-01-23,neutral,Lancaster Bible
+Barton,2027-01-28,home,Charleston (WV)
+Barton,2027-01-31,away,Queens (NC)
+Barton,2027-02-11,away,Catawba
+Barton,2027-02-16,away,Mount Olive
+Barton,2027-02-26,away,King (TN)
+Barton,2027-02-27,away,Lees-McRae
+Barton,2027-03-06,home,Bluefield Univ.
+Barton,2027-03-06,home,CarolinaU
+Barton,2027-03-12,home,Erskine
+Barton,2027-03-13,home,Emmanuel (GA)
+Barton,2027-03-19,home,Belmont Abbey
+Barton,2027-03-20,home,North Greenville
+Barton,2027-03-24,home,Mount Olive
+Barton,2027-04-02,away,Emmanuel (GA)
+Barton,2027-04-03,away,Erskine
+Barton,2027-04-09,home,Lees-McRae
+Barton,2027-04-10,home,King (TN)
+Barton,2027-04-14,away,Newberry
+Barton,2027-04-16,away,North Greenville
+Barton,2027-04-17,away,Belmont Abbey
+Belmont Abbey,2027-01-15,home,Roosevelt
+Belmont Abbey,2027-01-20,away,Catawba
+Belmont Abbey,2027-01-29,home,Charleston (WV)
+Belmont Abbey,2027-01-30,home,UC San Diego
+Belmont Abbey,2027-02-02,home,Newberry
+Belmont Abbey,2027-02-09,away,Newberry
+Belmont Abbey,2027-02-16,home,King (TN)
+Belmont Abbey,2027-02-20,away,North Greenville
+Belmont Abbey,2027-02-25,home,Catawba
+Belmont Abbey,2027-02-27,away,Erskine
+Belmont Abbey,2027-03-05,away,Long Beach St.
+Belmont Abbey,2027-03-06,away,Long Beach St.
+Belmont Abbey,2027-03-08,away,UC San Diego
+Belmont Abbey,2027-03-13,home,Lees-McRae
+Belmont Abbey,2027-03-15,home,Harvard
+Belmont Abbey,2027-03-19,away,Barton
+Belmont Abbey,2027-03-20,away,Mount Olive
+Belmont Abbey,2027-03-24,home,Emmanuel (GA)
+Belmont Abbey,2027-03-31,away,King (TN)
+Belmont Abbey,2027-04-03,away,Lees-McRae
+Belmont Abbey,2027-04-07,home,North Greenville
+Belmont Abbey,2027-04-09,home,Erskine
+Belmont Abbey,2027-04-10,home,CarolinaU
+Belmont Abbey,2027-04-13,away,Emmanuel (GA)
+Belmont Abbey,2027-04-16,home,Mount Olive
+Belmont Abbey,2027-04-17,home,Barton
+Benedict,2027-01-14,away,Spartanburg Methodist College
+Benedict,2027-01-27,away,Warren Wilson
+Benedict,2027-01-30,neutral,Life (GA)
+Benedict,2027-01-30,away,Truett-McConnell
+Benedict,2027-02-04,home,Newberry
+Benedict,2027-02-05,away,Catawba
+Benedict,2027-02-10,home,Lees-McRae
+Benedict,2027-02-25,home,Warren Wilson
+Benedict,2027-03-01,home,Spartanburg Methodist College
+Benedict,2027-03-03,home,Catawba
+Benedict,2027-03-04,home,Truett-McConnell
+Benedict,2027-03-06,away,Lees-McRae
+Benedict,2027-03-11,away,Newberry
+Benedict,2027-03-17,home,Edward Waters
+Benedict,2027-03-20,away,Edward Waters
+Benedict,2027-03-31,home,Fort Valley St.
+Benedict,2027-04-03,away,Fort Valley St.
+Benedict,2027-04-09,home,Kentucky St.
+Benedict,2027-04-10,home,Kentucky St.
+Benedict,2027-04-16,away,Central St. (OH)
+Benedict,2027-04-17,away,Central St. (OH)
+Catawba,2027-01-08,home,Fort Valley St.
+Catawba,2027-01-09,away,Barton
+Catawba,2027-01-09,away,Edward Waters
+Catawba,2027-01-14,home,Roosevelt
+Catawba,2027-01-15,home,North Greenville
+Catawba,2027-01-20,home,Belmont Abbey
+Catawba,2027-01-23,away,North Greenville
+Catawba,2027-01-28,home,UC San Diego
+Catawba,2027-01-30,away,Erskine
+Catawba,2027-02-02,home,Lees-McRae
+Catawba,2027-02-05,home,Benedict
+Catawba,2027-02-09,away,King (TN)
+Catawba,2027-02-11,home,Barton
+Catawba,2027-02-13,away,Charleston (WV)
+Catawba,2027-02-19,home,Lincoln Memorial
+Catawba,2027-02-20,home,Missouri S&T
+Catawba,2027-02-23,home,King (TN)
+Catawba,2027-02-25,away,Belmont Abbey
+Catawba,2027-03-03,away,Benedict
+Catawba,2027-03-05,home,Erskine
+Catawba,2027-03-20,away,Tusculum
+Catawba,2027-03-24,home,Newberry
+Catawba,2027-03-31,away,Newberry
+Catawba,2027-04-03,home,Tusculum
+Catawba,2027-04-07,home,CarolinaU
+Catawba,2027-04-10,away,George Mason
+Catawba,2027-04-16,away,Lincoln Memorial
+Central St. (OH),2027-01-10,away,Charleston (WV)
+Central St. (OH),2027-01-13,away,Northern Ky.
+Central St. (OH),2027-01-16,home,Adrian
+Central St. (OH),2027-01-22,away,Rockhurst
+Central St. (OH),2027-01-23,away,Southwest Baptist
+Central St. (OH),2027-01-29,home,Lees-McRae
+Central St. (OH),2027-01-30,home,Lees-McRae
+Central St. (OH),2027-02-02,away,Mount Saint Joseph University
+Central St. (OH),2027-02-06,home,Rockhurst
+Central St. (OH),2027-02-12,away,Maryville (MO)
+Central St. (OH),2027-02-19,away,Roosevelt
+Central St. (OH),2027-02-20,away,Roosevelt
+Central St. (OH),2027-02-24,home,Maryville (MO)
+Central St. (OH),2027-03-04,home,Quincy
+Central St. (OH),2027-03-05,home,Quincy
+Central St. (OH),2027-03-06,home,Daemen
+Central St. (OH),2027-03-12,away,Newberry
+Central St. (OH),2027-03-13,away,Newberry
+Central St. (OH),2027-03-26,home,Charleston (WV)
+Central St. (OH),2027-03-31,home,Kentucky St.
+Central St. (OH),2027-04-03,away,Kentucky St.
+Central St. (OH),2027-04-09,home,Edward Waters
+Central St. (OH),2027-04-10,home,Edward Waters
+Central St. (OH),2027-04-16,home,Benedict
+Central St. (OH),2027-04-17,home,Benedict
+Central St. (OH),2027-04-23,away,Fort Valley St.
+Central St. (OH),2027-04-24,away,Fort Valley St.
+CUI,2027-01-07,away,UC Santa Barbara
+CUI,2027-01-08,away,CSUN
+CUI,2027-01-09,away,UC Irvine
+CUI,2027-01-14,home,Barton
+CUI,2027-01-16,home,Springfield
+CUI,2027-01-23,away,UCLA
+CUI,2027-01-28,home,Simpson (CA)
+CUI,2027-01-29,away,Long Beach St.
+CUI,2027-02-12,away,Menlo
+CUI,2027-02-13,away,Menlo
+CUI,2027-02-19,home,UC Irvine
+CUI,2027-02-20,home,Master's
+CUI,2027-02-24,away,UC San Diego
+CUI,2027-02-26,home,UC San Diego
+CUI,2027-03-09,home,Princeton
+CUI,2027-03-13,home,Pepperdine
+CUI,2027-03-17,home,Southern California
+CUI,2027-03-19,home,Southern California
+CUI,2027-03-25,home,BYU
+CUI,2027-03-26,home,BYU
+CUI,2027-04-02,away,Jessup
+CUI,2027-04-03,away,Jessup
+CUI,2027-04-09,home,UC Merced
+CUI,2027-04-10,home,UC Merced
+CUI,2027-04-21,away,Vanguard
+CUI,2027-04-23,home,Vanguard
+Daemen,2027-01-08,away,Lewis
+Daemen,2027-01-09,away,Loyola Chicago
+Daemen,2027-01-15,away,George Mason
+Daemen,2027-01-20,away,Roberts Wesleyan
+Daemen,2027-01-29,home,Purdue Fort Wayne
+Daemen,2027-02-03,home,Roberts Wesleyan
+Daemen,2027-02-05,away,NJIT
+Daemen,2027-02-06,away,Princeton
+Daemen,2027-02-13,home,American Int'l
+Daemen,2027-02-19,away,St. Thomas Aquinas
+Daemen,2027-02-20,away,Mercy
+Daemen,2027-02-27,home,Monroe
+Daemen,2027-03-05,away,Kentucky St.
+Daemen,2027-03-06,away,Central St. (OH)
+Daemen,2027-03-08,home,D'Youville
+Daemen,2027-03-09,home,D'Youville
+Daemen,2027-03-13,home,Saint Francis
+Daemen,2027-03-20,away,Penn St.
+Daemen,2027-03-26,away,LIU
+Daemen,2027-03-27,away,LIU
+Daemen,2027-04-02,home,FDU
+Daemen,2027-04-03,home,FDU
+Daemen,2027-04-09,home,Merrimack
+Daemen,2027-04-10,home,Merrimack
+Daemen,2027-04-16,away,UMES
+Daemen,2027-04-17,away,UMES
+Daemen,2027-04-23,away,Manhattan
+Daemen,2027-04-24,away,Manhattan
+Dominican (NY),2027-01-15,away,Merrimack
+Dominican (NY),2027-01-16,away,Merrimack
+Dominican (NY),2027-01-29,home,D'Youville
+Dominican (NY),2027-01-30,away,Sacred Heart
+Dominican (NY),2027-02-12,away,FDU
+Dominican (NY),2027-02-19,home,FDU
+Dominican (NY),2027-02-21,away,D'Youville
+Dominican (NY),2027-02-26,home,Merrimack
+Dominican (NY),2027-03-05,home,Manhattan
+Dominican (NY),2027-03-12,home,Roberts Wesleyan
+Dominican (NY),2027-03-20,home,Mercy
+Dominican (NY),2027-03-26,home,Sacred Heart
+Dominican (NY),2027-03-27,away,American Int'l
+Dominican (NY),2027-04-03,away,Roberts Wesleyan
+Dominican (NY),2027-04-15,away,Mercy
+Dominican (NY),2027-04-23,home,American Int'l
+D'Youville,2027-01-15,away,Sacred Heart
+D'Youville,2027-01-16,away,Mercy
+D'Youville,2027-01-24,home,Mercy
+D'Youville,2027-01-29,away,Dominican (NY)
+D'Youville,2027-01-30,away,St. Thomas Aquinas
+D'Youville,2027-02-05,away,Roosevelt
+D'Youville,2027-02-06,away,Roosevelt
+D'Youville,2027-02-12,home,American Int'l
+D'Youville,2027-02-15,away,Roberts Wesleyan
+D'Youville,2027-02-17,home,Elmira
+D'Youville,2027-02-20,away,Buffalo St.
+D'Youville,2027-02-21,home,Dominican (NY)
+D'Youville,2027-02-24,home,Roberts Wesleyan
+D'Youville,2027-02-26,home,Monroe University
+D'Youville,2027-03-08,away,Daemen
+D'Youville,2027-03-09,away,Daemen
+D'Youville,2027-03-12,home,Saint Francis
+D'Youville,2027-03-19,home,LIU
+D'Youville,2027-03-20,home,LIU
+D'Youville,2027-03-26,away,FDU
+D'Youville,2027-03-27,away,FDU
+D'Youville,2027-04-02,home,UMES
+D'Youville,2027-04-03,home,UMES
+D'Youville,2027-04-09,home,Manhattan
+D'Youville,2027-04-10,home,Manhattan
+D'Youville,2027-04-23,away,Merrimack
+D'Youville,2027-04-24,away,Merrimack
+Edward Waters,2027-01-09,away,Barton
+Edward Waters,2027-01-09,neutral,Catawba
+Edward Waters,2027-01-14,home,Missouri S&T
+Edward Waters,2027-01-15,home,Barry
+Edward Waters,2027-01-20,away,Webber Int'l
+Edward Waters,2027-01-23,neutral,UC Merced
+Edward Waters,2027-01-23,home,UMES
+Edward Waters,2027-01-24,home,Queens (NC)
+Edward Waters,2027-01-27,home,Webber Int'l
+Edward Waters,2027-02-05,away,Missouri S&T
+Edward Waters,2027-02-06,home,Avila
+Edward Waters,2027-02-06,neutral,Southwest Baptist
+Edward Waters,2027-02-12,away,Georgetown (KY)
+Edward Waters,2027-02-13,away,Campbellsville University (Ky.)
+Edward Waters,2027-03-05,home,Warner
+Edward Waters,2027-03-14,home,St. Thomas (FL)
+Edward Waters,2027-03-17,away,Benedict
+Edward Waters,2027-03-20,home,Benedict
+Edward Waters,2027-03-26,away,Warner
+Edward Waters,2027-04-04,home,Truett-McConnell
+Edward Waters,2027-04-09,away,Central St. (OH)
+Edward Waters,2027-04-10,away,Central St. (OH)
+Edward Waters,2027-04-14,away,Fort Valley St.
+Edward Waters,2027-04-17,home,Fort Valley St.
+Edward Waters,2027-04-23,home,Kentucky St.
+Edward Waters,2027-04-24,home,Kentucky St.
+Emmanuel (GA),2027-01-08,away,Stanford
+Emmanuel (GA),2027-01-09,away,Menlo
+Emmanuel (GA),2027-01-11,away,UC Merced
+Emmanuel (GA),2027-01-16,away,Fort Valley St.
+Emmanuel (GA),2027-01-27,home,Fort Valley St.
+Emmanuel (GA),2027-01-29,away,Roosevelt
+Emmanuel (GA),2027-01-30,away,Lewis
+Emmanuel (GA),2027-02-11,away,Barry
+Emmanuel (GA),2027-02-12,away,Barry
+Emmanuel (GA),2027-02-17,away,Lincoln Memorial
+Emmanuel (GA),2027-02-20,away,Erskine
+Emmanuel (GA),2027-02-24,away,Life (GA)
+Emmanuel (GA),2027-02-26,home,Lincoln Memorial
+Emmanuel (GA),2027-02-27,home,North Greenville
+Emmanuel (GA),2027-03-02,home,Cumberland (TN)
+Emmanuel (GA),2027-03-06,home,Johnson University - Tennesee
+Emmanuel (GA),2027-03-12,away,Mount Olive
+Emmanuel (GA),2027-03-13,away,Barton
+Emmanuel (GA),2027-03-19,home,Lees-McRae
+Emmanuel (GA),2027-03-20,home,King (TN)
+Emmanuel (GA),2027-03-24,away,Belmont Abbey
+Emmanuel (GA),2027-04-02,home,Barton
+Emmanuel (GA),2027-04-03,home,Mount Olive
+Emmanuel (GA),2027-04-07,home,Erskine
+Emmanuel (GA),2027-04-09,away,North Greenville
+Emmanuel (GA),2027-04-13,home,Belmont Abbey
+Emmanuel (GA),2027-04-16,away,King (TN)
+Emmanuel (GA),2027-04-17,away,Lees-McRae
+Erskine,2027-01-15,away,Fort Valley St.
+Erskine,2027-01-19,away,Spartanburg Methodist College
+Erskine,2027-01-26,home,Reinhardt
+Erskine,2027-01-29,home,Lincoln Memorial
+Erskine,2027-01-30,home,Catawba
+Erskine,2027-02-09,home,Tusculum
+Erskine,2027-02-11,away,Newberry
+Erskine,2027-02-16,away,Tusculum
+Erskine,2027-02-20,home,Emmanuel (GA)
+Erskine,2027-02-23,home,Newberry
+Erskine,2027-02-27,home,Belmont Abbey
+Erskine,2027-03-05,away,Catawba
+Erskine,2027-03-09,home,Spartanburg Methodist College
+Erskine,2027-03-12,away,Barton
+Erskine,2027-03-13,away,Mount Olive
+Erskine,2027-03-19,home,King (TN)
+Erskine,2027-03-20,home,Lees-McRae
+Erskine,2027-03-24,away,North Greenville
+Erskine,2027-04-02,home,Mount Olive
+Erskine,2027-04-03,home,Barton
+Erskine,2027-04-07,away,Emmanuel (GA)
+Erskine,2027-04-09,away,Belmont Abbey
+Erskine,2027-04-13,home,North Greenville
+Erskine,2027-04-16,away,Lees-McRae
+Erskine,2027-04-17,away,King (TN)
+Fort Valley St.,2027-01-08,away,Catawba
+Fort Valley St.,2027-01-15,home,Erskine
+Fort Valley St.,2027-01-16,home,Emmanuel (GA)
+Fort Valley St.,2027-01-27,away,Emmanuel (GA)
+Fort Valley St.,2027-02-04,home,CSUN
+Fort Valley St.,2027-02-05,home,Queens (NC)
+Fort Valley St.,2027-02-06,home,FDU
+Fort Valley St.,2027-03-11,away,Hawaii
+Fort Valley St.,2027-03-19,away,Kentucky St.
+Fort Valley St.,2027-03-20,away,Kentucky St.
+Fort Valley St.,2027-03-31,away,Benedict
+Fort Valley St.,2027-04-03,home,Benedict
+Fort Valley St.,2027-04-07,away,Newberry
+Fort Valley St.,2027-04-09,home,Newberry
+Fort Valley St.,2027-04-14,home,Edward Waters
+Fort Valley St.,2027-04-17,away,Edward Waters
+Fort Valley St.,2027-04-23,home,Central St. (OH)
+Fort Valley St.,2027-04-24,home,Central St. (OH)
+Jessup,2027-01-15,away,Pacific
+Jessup,2027-01-20,away,CSUN
+Jessup,2027-02-20,away,Stanford
+Jessup,2027-02-26,away,BYU
+Jessup,2027-02-27,away,BYU
+Jessup,2027-03-13,home,UC Merced
+Jessup,2027-03-19,away,UC Merced
+Jessup,2027-03-25,away,Stanford
+Jessup,2027-03-26,home,Pacific
+Jessup,2027-04-02,home,CUI
+Jessup,2027-04-03,home,CUI
+Jessup,2027-04-16,away,Vanguard
+Jessup,2027-04-17,away,Vanguard
+Jessup,2027-04-21,away,Menlo
+Jessup,2027-04-23,home,Menlo
+Kentucky St.,2027-01-21,away,Maryville (MO)
+Kentucky St.,2027-01-22,away,Southwest Baptist
+Kentucky St.,2027-01-23,away,Rockhurst
+Kentucky St.,2027-01-28,away,Northern Ky.
+Kentucky St.,2027-01-30,home,Quincy
+Kentucky St.,2027-02-03,home,Midway
+Kentucky St.,2027-02-05,neutral,UMES
+Kentucky St.,2027-02-07,away,George Mason
+Kentucky St.,2027-02-12,home,King (TN)
+Kentucky St.,2027-02-13,home,Brescia
+Kentucky St.,2027-02-13,home,King (TN)
+Kentucky St.,2027-02-17,home,Midway
+Kentucky St.,2027-02-19,home,Georgetown
+Kentucky St.,2027-02-20,away,Georgetown
+Kentucky St.,2027-02-20,neutral,Georgetown (KY)
+Kentucky St.,2027-02-25,home,Maryville (MO)
+Kentucky St.,2027-03-05,home,Daemen
+Kentucky St.,2027-03-07,home,Wabash
+Kentucky St.,2027-03-19,home,Fort Valley St.
+Kentucky St.,2027-03-20,home,Fort Valley St.
+Kentucky St.,2027-03-31,away,Central St. (OH)
+Kentucky St.,2027-04-03,home,Central St. (OH)
+Kentucky St.,2027-04-09,away,Benedict
+Kentucky St.,2027-04-10,away,Benedict
+Kentucky St.,2027-04-22,away,Edward Waters
+Kentucky St.,2027-04-23,away,Edward Waters
+King (TN),2027-01-15,away,Johnson University
+King (TN),2027-01-22,home,Spartanburg Methodist
+King (TN),2027-01-26,home,Johnson University
+King (TN),2027-01-28,away,Spartanburg Methodist
+King (TN),2027-02-02,home,Tusculum
+King (TN),2027-02-10,home,Warren Wilson
+King (TN),2027-02-12,away,Kentucky St.
+King (TN),2027-02-13,neutral,Brescia
+King (TN),2027-02-13,away,Kentucky St.
+King (TN),2027-02-16,away,Belmont Abbey
+King (TN),2027-02-24,away,Warren Wilson
+King (TN),2027-02-26,home,Barton
+King (TN),2027-02-27,home,Mount Olive
+King (TN),2027-03-06,away,Reinhardt
+King (TN),2027-03-13,home,North Greenville
+King (TN),2027-03-19,away,Erskine
+King (TN),2027-03-20,away,Emmanuel (GA)
+King (TN),2027-03-24,away,Lees-McRae
+King (TN),2027-03-26,away,Tusculum
+King (TN),2027-03-31,home,Belmont Abbey
+King (TN),2027-04-03,away,North Greenville
+King (TN),2027-04-06,home,Lees-McRae
+King (TN),2027-04-09,away,Mount Olive
+King (TN),2027-04-10,away,Barton
+King (TN),2027-04-16,home,Emmanuel (GA)
+King (TN),2027-04-17,home,Erskine
+Lees-McRae,2027-01-15,away,Charleston (WV)
+Lees-McRae,2027-01-16,away,Lincoln Memorial
+Lees-McRae,2027-01-22,home,Warren Wilson
+Lees-McRae,2027-01-29,away,Central St. (OH)
+Lees-McRae,2027-01-30,away,Central St. (OH)
+Lees-McRae,2027-02-02,away,Catawba
+Lees-McRae,2027-02-06,home,Tusculum
+Lees-McRae,2027-02-10,away,Benedict
+Lees-McRae,2027-02-16,home,North Greenville
+Lees-McRae,2027-02-19,home,Bluefield Univ.
+Lees-McRae,2027-02-26,home,Mount Olive
+Lees-McRae,2027-02-27,home,Barton
+Lees-McRae,2027-03-06,home,Benedict
+Lees-McRae,2027-03-13,away,Belmont Abbey
+Lees-McRae,2027-03-16,home,Newberry
+Lees-McRae,2027-03-19,away,Emmanuel (GA)
+Lees-McRae,2027-03-20,away,Erskine
+Lees-McRae,2027-03-24,home,King (TN)
+Lees-McRae,2027-03-27,away,Tusculum
+Lees-McRae,2027-03-31,away,North Greenville
+Lees-McRae,2027-04-03,home,Belmont Abbey
+Lees-McRae,2027-04-06,away,King (TN)
+Lees-McRae,2027-04-09,away,Barton
+Lees-McRae,2027-04-10,away,Mount Olive
+Lees-McRae,2027-04-13,home,Lincoln Memorial
+Lees-McRae,2027-04-16,home,Erskine
+Lees-McRae,2027-04-17,home,Emmanuel (GA)
+Lewis,2027-01-05,home,St. Xavier
+Lewis,2027-01-08,home,Daemen
+Lewis,2027-01-09,away,Roosevelt
+Lewis,2027-01-15,away,NJIT
+Lewis,2027-01-16,away,FDU
+Lewis,2027-01-21,home,UC Santa Barbara
+Lewis,2027-01-22,home,Quincy
+Lewis,2027-01-27,home,Hawaii
+Lewis,2027-01-30,home,Emmanuel (GA)
+Lewis,2027-02-05,away,BYU
+Lewis,2027-02-06,away,BYU
+Lewis,2027-02-12,home,Queens (NC)
+Lewis,2027-02-13,home,Queens (NC)
+Lewis,2027-02-18,away,Northern Ky.
+Lewis,2027-02-20,away,Ohio St.
+Lewis,2027-02-25,away,Lindenwood
+Lewis,2027-02-27,away,McKendree
+Lewis,2027-03-04,away,Loyola Chicago
+Lewis,2027-03-07,home,Penn St.
+Lewis,2027-03-11,home,Ball St.
+Lewis,2027-03-13,home,Purdue Fort Wayne
+Lewis,2027-03-18,home,Loyola Chicago
+Lewis,2027-04-01,away,Purdue Fort Wayne
+Lewis,2027-04-03,away,Ball St.
+Lewis,2027-04-08,home,Ohio St.
+Lewis,2027-04-09,neutral,Northern Ky.
+Lewis,2027-04-15,home,McKendree
+Lewis,2027-04-17,home,Lindenwood
+Lincoln Memorial,2027-01-12,away,Indiana Wesleyan University
+Lincoln Memorial,2027-01-16,home,Lees-McRae
+Lincoln Memorial,2027-01-18,away,Johnson University - Tennesee
+Lincoln Memorial,2027-01-22,away,Northern Ky.
+Lincoln Memorial,2027-01-23,away,Northern Ky.
+Lincoln Memorial,2027-01-29,away,Erskine
+Lincoln Memorial,2027-02-05,neutral,St. Thomas Aquinas
+Lincoln Memorial,2027-02-06,away,Harvard
+Lincoln Memorial,2027-02-13,home,Wabash
+Lincoln Memorial,2027-02-17,home,Emmanuel (GA)
+Lincoln Memorial,2027-02-19,away,Catawba
+Lincoln Memorial,2027-02-24,home,Newberry
+Lincoln Memorial,2027-02-26,away,Emmanuel (GA)
+Lincoln Memorial,2027-03-02,home,Tusculum
+Lincoln Memorial,2027-03-05,away,Tusculum
+Lincoln Memorial,2027-03-10,home,Maryville (MO)
+Lincoln Memorial,2027-03-12,home,St. Xavier
+Lincoln Memorial,2027-03-13,home,St. Xavier
+Lincoln Memorial,2027-03-19,away,Charleston (WV)
+Lincoln Memorial,2027-03-20,away,Charleston (WV)
+Lincoln Memorial,2027-03-25,away,Newberry
+Lincoln Memorial,2027-04-09,home,Johnson University - Tennesee
+Lincoln Memorial,2027-04-13,away,Lees-McRae
+Lincoln Memorial,2027-04-16,home,Catawba
+Maryville (MO),2027-01-19,away,McKendree
+Maryville (MO),2027-01-21,home,Kentucky St.
+Maryville (MO),2027-01-26,away,Sacred Heart
+Maryville (MO),2027-01-27,away,American Int'l
+Maryville (MO),2027-01-29,away,Harvard
+Maryville (MO),2027-01-30,away,Merrimack
+Maryville (MO),2027-02-09,away,UHSP
+Maryville (MO),2027-02-10,away,Mo. Baptist
+Maryville (MO),2027-02-12,home,Central St. (OH)
+Maryville (MO),2027-02-23,away,Northern Ky.
+Maryville (MO),2027-02-24,away,Central St. (OH)
+Maryville (MO),2027-02-25,away,Kentucky St.
+Maryville (MO),2027-03-05,away,Southwest Baptist
+Maryville (MO),2027-03-06,away,Southwest Baptist
+Maryville (MO),2027-03-09,away,Tusculum
+Maryville (MO),2027-03-10,away,Lincoln Memorial
+Maryville (MO),2027-03-19,away,Quincy
+Maryville (MO),2027-03-20,away,Quincy
+Maryville (MO),2027-03-26,home,Jamestown
+Maryville (MO),2027-03-27,home,Jamestown
+Maryville (MO),2027-04-02,home,Roosevelt
+Maryville (MO),2027-04-03,home,Roosevelt
+Maryville (MO),2027-04-09,away,Rockhurst
+Maryville (MO),2027-04-10,away,Rockhurst
+Maryville (MO),2027-04-16,home,Missouri S&T
+Maryville (MO),2027-04-17,away,Missouri S&T
+McKendree,2027-01-07,neutral,UC Merced
+McKendree,2027-01-08,away,Menlo
+McKendree,2027-01-09,away,Stanford
+McKendree,2027-01-19,home,Maryville (MO)
+McKendree,2027-01-23,home,Roosevelt
+McKendree,2027-01-29,away,NJIT
+McKendree,2027-01-30,away,Princeton
+McKendree,2027-02-05,home,Charleston (WV)
+McKendree,2027-02-06,home,Quincy
+McKendree,2027-02-10,away,Lindenwood
+McKendree,2027-02-13,home,Rockhurst
+McKendree,2027-02-18,home,Purdue Fort Wayne
+McKendree,2027-02-20,home,Ball St.
+McKendree,2027-02-25,home,Loyola Chicago
+McKendree,2027-02-27,home,Lewis
+McKendree,2027-03-04,away,Ohio St.
+McKendree,2027-03-06,away,Northern Ky.
+McKendree,2027-03-12,home,Lindenwood
+McKendree,2027-03-18,neutral,Northern Ky.
+McKendree,2027-03-20,home,Ohio St.
+McKendree,2027-03-25,away,Purdue Fort Wayne
+McKendree,2027-03-27,away,Ball St.
+McKendree,2027-03-31,away,Missouri S&T
+McKendree,2027-04-09,home,Queens (NC)
+McKendree,2027-04-10,home,Queens (NC)
+McKendree,2027-04-15,away,Lewis
+McKendree,2027-04-17,away,Loyola Chicago
+Menlo,2027-01-08,home,McKendree
+Menlo,2027-01-09,home,Emmanuel (GA)
+Menlo,2027-01-13,home,Pacific
+Menlo,2027-01-15,home,LIU
+Menlo,2027-01-16,home,LIU
+Menlo,2027-01-29,neutral,UMES
+Menlo,2027-01-30,away,George Mason
+Menlo,2027-02-03,home,Jamestown
+Menlo,2027-02-12,home,CUI
+Menlo,2027-02-13,home,CUI
+Menlo,2027-02-16,away,UCLA
+Menlo,2027-02-19,away,CSUN
+Menlo,2027-03-02,away,UC Santa Cruz
+Menlo,2027-03-25,away,Pacific
+Menlo,2027-03-27,home,Stanford
+Menlo,2027-04-09,away,Vanguard
+Menlo,2027-04-10,away,Vanguard
+Menlo,2027-04-14,home,UC Merced
+Menlo,2027-04-17,away,UC Merced
+Menlo,2027-04-21,home,Jessup
+Menlo,2027-04-23,away,Jessup
+Mercy,2027-01-16,home,D'Youville
+Mercy,2027-01-24,away,D'Youville
+Mercy,2027-01-27,away,FDU
+Mercy,2027-01-29,away,Merrimack
+Mercy,2027-01-31,away,NJIT
+Mercy,2027-02-04,home,Manhattan
+Mercy,2027-02-11,away,Monroe University
+Mercy,2027-02-13,home,LIU
+Mercy,2027-02-18,home,Monroe University
+Mercy,2027-02-20,home,Daemen
+Mercy,2027-02-25,away,LIU
+Mercy,2027-03-06,home,FDU
+Mercy,2027-03-20,away,Dominican (NY)
+Mercy,2027-03-26,home,St. Thomas Aquinas
+Mercy,2027-03-28,home,Roberts Wesleyan
+Mercy,2027-04-03,away,American Int'l
+Mercy,2027-04-10,away,Roberts Wesleyan
+Mercy,2027-04-15,home,Dominican (NY)
+Mercy,2027-04-17,away,St. Thomas Aquinas
+Mercy,2027-04-24,home,American Int'l
+Missouri S&T,2027-01-14,neutral,Barry
+Missouri S&T,2027-01-14,away,Edward Waters
+Missouri S&T,2027-01-15,neutral,Warner
+Missouri S&T,2027-01-28,home,Missouri Valley
+Missouri S&T,2027-01-29,home,Lindenwood
+Missouri S&T,2027-02-01,home,Westminster (MO)
+Missouri S&T,2027-02-05,home,Edward Waters
+Missouri S&T,2027-02-06,home,Avila
+Missouri S&T,2027-02-12,neutral,Eureka
+Missouri S&T,2027-02-13,neutral,Barry
+Missouri S&T,2027-02-13,neutral,Kentucky St.
+Missouri S&T,2027-02-18,away,Newberry
+Missouri S&T,2027-02-19,away,Queens (NC)
+Missouri S&T,2027-02-20,away,Catawba
+Missouri S&T,2027-03-05,home,Roosevelt
+Missouri S&T,2027-03-06,home,Roosevelt
+Missouri S&T,2027-03-12,away,Rockhurst
+Missouri S&T,2027-03-13,away,Rockhurst
+Missouri S&T,2027-03-19,home,Jamestown
+Missouri S&T,2027-03-20,home,Jamestown
+Missouri S&T,2027-03-26,home,Southwest Baptist
+Missouri S&T,2027-03-27,home,Southwest Baptist
+Missouri S&T,2027-03-31,home,McKendree
+Missouri S&T,2027-04-09,home,Quincy
+Missouri S&T,2027-04-10,home,Quincy
+Missouri S&T,2027-04-16,away,Maryville (MO)
+Missouri S&T,2027-04-17,home,Maryville (MO)
+Mount Olive,2027-01-08,away,LIU
+Mount Olive,2027-01-09,away,Manhattan
+Mount Olive,2027-01-22,away,Charleston (WV)
+Mount Olive,2027-01-23,away,Charleston (WV)
+Mount Olive,2027-02-11,away,UMES
+Mount Olive,2027-02-12,away,UMES
+Mount Olive,2027-02-16,home,Barton
+Mount Olive,2027-02-26,away,Lees-McRae
+Mount Olive,2027-02-27,away,King (TN)
+Mount Olive,2027-03-12,home,Emmanuel (GA)
+Mount Olive,2027-03-13,home,Erskine
+Mount Olive,2027-03-19,home,North Greenville
+Mount Olive,2027-03-20,home,Belmont Abbey
+Mount Olive,2027-03-24,away,Barton
+Mount Olive,2027-04-02,away,Erskine
+Mount Olive,2027-04-03,away,Emmanuel (GA)
+Mount Olive,2027-04-09,home,King (TN)
+Mount Olive,2027-04-10,home,Lees-McRae
+Mount Olive,2027-04-16,away,Belmont Abbey
+Mount Olive,2027-04-17,away,North Greenville
+Newberry,2027-01-26,away,Tusculum
+Newberry,2027-01-30,away,Warren Wilson
+Newberry,2027-02-02,away,Belmont Abbey
+Newberry,2027-02-04,away,Benedict
+Newberry,2027-02-09,home,Belmont Abbey
+Newberry,2027-02-11,home,Erskine
+Newberry,2027-02-16,home,Spartanburg Methodist College
+Newberry,2027-02-18,home,Missouri S&T
+Newberry,2027-02-23,away,Erskine
+Newberry,2027-03-11,home,Benedict
+Newberry,2027-03-24,away,Catawba
+Newberry,2027-03-30,home,Tusculum
+Newberry,2027-03-31,home,Catawba
+Newberry,2027-04-07,home,Fort Valley St.
+Newberry,2027-04-08,away,Life (GA)
+Newberry,2027-04-09,away,Fort Valley St.
+Newberry,2027-04-12,away,Spartanburg Methodist College
+Newberry,2027-04-14,home,Barton
+North Greenville,2027-01-15,away,Catawba
+North Greenville,2027-01-19,away,Tusculum
+North Greenville,2027-01-23,home,Catawba
+North Greenville,2027-02-02,away,Northern Ky.
+North Greenville,2027-02-04,away,Mount Vernon Nazarene University (Ohio)
+North Greenville,2027-02-05,away,Ball St.
+North Greenville,2027-02-06,away,Purdue Fort Wayne
+North Greenville,2027-02-12,home,Tusculum
+North Greenville,2027-02-16,away,Lees-McRae
+North Greenville,2027-02-20,home,Belmont Abbey
+North Greenville,2027-02-27,away,Emmanuel (GA)
+North Greenville,2027-03-13,away,King (TN)
+North Greenville,2027-03-19,away,Mount Olive
+North Greenville,2027-03-20,away,Barton
+North Greenville,2027-03-24,home,Erskine
+North Greenville,2027-03-25,away,George Mason
+North Greenville,2027-03-26,away,NJIT
+North Greenville,2027-03-27,away,Penn St.
+North Greenville,2027-03-31,home,Lees-McRae
+North Greenville,2027-04-03,home,King (TN)
+North Greenville,2027-04-07,away,Belmont Abbey
+North Greenville,2027-04-09,home,Emmanuel (GA)
+North Greenville,2027-04-13,away,Erskine
+North Greenville,2027-04-16,home,Barton
+North Greenville,2027-04-17,home,Mount Olive
+Quincy,2027-01-14,away,BYU
+Quincy,2027-01-15,away,BYU
+Quincy,2027-01-22,away,Lewis
+Quincy,2027-01-23,away,Loyola Chicago
+Quincy,2027-01-29,away,Northern Ky.
+Quincy,2027-01-30,away,Kentucky St.
+Quincy,2027-02-02,home,Avila
+Quincy,2027-02-05,away,Lindenwood
+Quincy,2027-02-06,away,McKendree
+Quincy,2027-02-09,home,Kansas Wesleyan University
+Quincy,2027-02-12,home,Kentucky St.
+Quincy,2027-02-13,home,Eureka College
+Quincy,2027-02-13,home,Barry
+Quincy,2027-02-26,home,Judson (IL)
+Quincy,2027-02-27,home,Judson (IL)
+Quincy,2027-03-04,away,Central St. (OH)
+Quincy,2027-03-05,away,Central St. (OH)
+Quincy,2027-03-12,home,Jamestown
+Quincy,2027-03-13,home,Jamestown
+Quincy,2027-03-19,home,Maryville (MO)
+Quincy,2027-03-20,home,Maryville (MO)
+Quincy,2027-03-26,away,Roosevelt
+Quincy,2027-03-27,away,Roosevelt
+Quincy,2027-04-02,home,Rockhurst
+Quincy,2027-04-03,home,Rockhurst
+Quincy,2027-04-09,away,Missouri S&T
+Quincy,2027-04-10,away,Missouri S&T
+Quincy,2027-04-16,home,Southwest Baptist
+Quincy,2027-04-17,home,Southwest Baptist
+Roberts Wesleyan,2027-01-06,away,Penn St.
+Roberts Wesleyan,2027-01-07,away,Ball St.
+Roberts Wesleyan,2027-01-15,away,FDU
+Roberts Wesleyan,2027-01-16,away,Manhattan
+Roberts Wesleyan,2027-01-20,home,Daemen
+Roberts Wesleyan,2027-01-30,home,Purdue Fort Wayne
+Roberts Wesleyan,2027-02-03,away,Daemen
+Roberts Wesleyan,2027-02-05,away,Princeton
+Roberts Wesleyan,2027-02-06,away,NJIT
+Roberts Wesleyan,2027-02-19,home,UMES
+Roberts Wesleyan,2027-02-20,home,UMES
+Roberts Wesleyan,2027-02-24,away,D'Youville
+Roberts Wesleyan,2027-02-27,home,Nazareth
+Roberts Wesleyan,2027-02-27,home,Wentworth
+Roberts Wesleyan,2027-03-05,away,Harvard
+Roberts Wesleyan,2027-03-06,away,Merrimack
+Roberts Wesleyan,2027-03-12,away,Dominican (NY)
+Roberts Wesleyan,2027-03-13,away,Monroe University
+Roberts Wesleyan,2027-03-18,home,Vassar
+Roberts Wesleyan,2027-03-20,home,American Int'l
+Roberts Wesleyan,2027-03-20,home,LIU
+Roberts Wesleyan,2027-03-27,away,St. Thomas Aquinas
+Roberts Wesleyan,2027-03-28,away,Mercy
+Roberts Wesleyan,2027-04-03,home,Dominican (NY)
+Roberts Wesleyan,2027-04-09,home,Monroe University
+Roberts Wesleyan,2027-04-10,home,Mercy
+Roberts Wesleyan,2027-04-17,away,American Int'l
+Roberts Wesleyan,2027-04-24,home,St. Thomas Aquinas
+Rockhurst,2027-01-14,away,Manhattan
+Rockhurst,2027-01-16,away,NJIT
+Rockhurst,2027-01-17,away,FDU
+Rockhurst,2027-01-22,home,Central St. (OH)
+Rockhurst,2027-01-23,home,Kentucky St.
+Rockhurst,2027-01-26,home,Mission University
+Rockhurst,2027-02-04,away,Ball St.
+Rockhurst,2027-02-05,away,Purdue Fort Wayne
+Rockhurst,2027-02-06,away,Central St. (OH)
+Rockhurst,2027-02-12,away,Lindenwood
+Rockhurst,2027-02-13,away,McKendree
+Rockhurst,2027-02-18,home,Ottawa (KS)
+Rockhurst,2027-02-19,home,Cent. Christian (KS)
+Rockhurst,2027-02-27,neutral,Saint Mary's (MO)
+Rockhurst,2027-02-27,away,Park (MO)
+Rockhurst,2027-03-05,home,Jamestown
+Rockhurst,2027-03-06,home,Jamestown
+Rockhurst,2027-03-12,home,Missouri S&T
+Rockhurst,2027-03-13,home,Missouri S&T
+Rockhurst,2027-03-19,away,Southwest Baptist
+Rockhurst,2027-03-20,away,Southwest Baptist
+Rockhurst,2027-03-25,home,Avila
+Rockhurst,2027-04-02,away,Quincy
+Rockhurst,2027-04-03,away,Quincy
+Rockhurst,2027-04-09,home,Maryville (MO)
+Rockhurst,2027-04-10,home,Maryville (MO)
+Rockhurst,2027-04-16,away,Roosevelt
+Rockhurst,2027-04-17,away,Roosevelt
+Roosevelt,2027-01-08,away,Loyola Chicago
+Roosevelt,2027-01-09,home,Lewis
+Roosevelt,2027-01-14,away,Catawba
+Roosevelt,2027-01-15,away,Belmont Abbey
+Roosevelt,2027-01-22,away,Lindenwood
+Roosevelt,2027-01-23,away,McKendree
+Roosevelt,2027-01-29,home,Emmanuel (GA)
+Roosevelt,2027-02-05,home,D'Youville
+Roosevelt,2027-02-06,home,D'Youville
+Roosevelt,2027-02-09,home,St. Xavier
+Roosevelt,2027-02-11,away,Concordia Chicago
+Roosevelt,2027-02-19,home,Central St. (OH)
+Roosevelt,2027-02-21,home,Central St. (OH)
+Roosevelt,2027-03-05,away,Missouri S&T
+Roosevelt,2027-03-06,away,Missouri S&T
+Roosevelt,2027-03-12,home,Southwest Baptist
+Roosevelt,2027-03-13,home,Southwest Baptist
+Roosevelt,2027-03-26,home,Quincy
+Roosevelt,2027-03-27,home,Quincy
+Roosevelt,2027-04-02,away,Maryville (MO)
+Roosevelt,2027-04-03,away,Maryville (MO)
+Roosevelt,2027-04-09,home,Jamestown
+Roosevelt,2027-04-10,home,Jamestown
+Roosevelt,2027-04-16,home,Rockhurst
+Roosevelt,2027-04-17,home,Rockhurst
+Southwest Baptist,2027-01-14,away,Oklahoma Wesleyan University
+Southwest Baptist,2027-01-15,away,Oklahoma Wesleyan University
+Southwest Baptist,2027-01-22,home,Kentucky St.
+Southwest Baptist,2027-01-23,home,Central St. (OH)
+Southwest Baptist,2027-01-27,away,Mission University
+Southwest Baptist,2027-01-29,neutral,Saint Mary (KS)
+Southwest Baptist,2027-01-29,neutral,Avila
+Southwest Baptist,2027-01-30,neutral,Cent. Christian (KS)
+Southwest Baptist,2027-01-30,neutral,Hastings
+Southwest Baptist,2027-02-05,neutral,Avila
+Southwest Baptist,2027-02-06,away,Edward Waters
+Southwest Baptist,2027-02-12,home,Cent. Christian (KS)
+Southwest Baptist,2027-02-18,home,Mission University
+Southwest Baptist,2027-03-05,home,Maryville (MO)
+Southwest Baptist,2027-03-06,home,Maryville (MO)
+Southwest Baptist,2027-03-12,away,Roosevelt
+Southwest Baptist,2027-03-13,away,Roosevelt
+Southwest Baptist,2027-03-19,home,Rockhurst
+Southwest Baptist,2027-03-20,home,Rockhurst
+Southwest Baptist,2027-03-26,away,Missouri S&T
+Southwest Baptist,2027-03-27,away,Missouri S&T
+Southwest Baptist,2027-04-02,home,Jamestown
+Southwest Baptist,2027-04-03,home,Jamestown
+Southwest Baptist,2027-04-16,away,Quincy
+Southwest Baptist,2027-04-17,away,Quincy
+St. Thomas Aquinas,2027-01-06,away,UC San Diego
+St. Thomas Aquinas,2027-01-08,away,Long Beach St.
+St. Thomas Aquinas,2027-01-22,away,LIU
+St. Thomas Aquinas,2027-01-28,away,Princeton
+St. Thomas Aquinas,2027-01-30,home,D'Youville
+St. Thomas Aquinas,2027-02-05,neutral,Lincoln Memorial
+St. Thomas Aquinas,2027-02-12,home,LIU
+St. Thomas Aquinas,2027-02-19,home,Daemen
+St. Thomas Aquinas,2027-02-20,away,Sacred Heart
+St. Thomas Aquinas,2027-02-26,home,Manhattan
+St. Thomas Aquinas,2027-02-27,away,Merrimack
+St. Thomas Aquinas,2027-03-13,away,American Int'l
+St. Thomas Aquinas,2027-03-26,away,Mercy
+St. Thomas Aquinas,2027-03-27,home,Roberts Wesleyan
+St. Thomas Aquinas,2027-04-09,home,American Int'l
+St. Thomas Aquinas,2027-04-17,home,Mercy
+St. Thomas Aquinas,2027-04-24,away,Roberts Wesleyan
+Tusculum,2027-01-08,away,Ohio St.
+Tusculum,2027-01-09,away,Ohio St.
+Tusculum,2027-01-19,home,North Greenville
+Tusculum,2027-01-26,home,Newberry
+Tusculum,2027-01-29,away,Ball St.
+Tusculum,2027-02-02,away,King (TN)
+Tusculum,2027-02-06,away,Lees-McRae
+Tusculum,2027-02-09,away,Erskine
+Tusculum,2027-02-12,away,North Greenville
+Tusculum,2027-02-16,home,Erskine
+Tusculum,2027-02-25,away,Hawaii
+Tusculum,2027-02-26,away,Hawaii
+Tusculum,2027-03-01,home,Spartanburg Methodist
+Tusculum,2027-03-02,away,Spartanburg Methodist
+Tusculum,2027-03-02,away,Lincoln Memorial
+Tusculum,2027-03-05,home,Lincoln Memorial
+Tusculum,2027-03-09,home,Maryville (MO)
+Tusculum,2027-03-12,away,Charleston (WV)
+Tusculum,2027-03-13,away,Charleston (WV)
+Tusculum,2027-03-20,home,Catawba
+Tusculum,2027-03-26,home,King (TN)
+Tusculum,2027-03-27,home,Lees-McRae
+Tusculum,2027-03-30,away,Newberry
+Tusculum,2027-04-03,away,Catawba
+Tusculum,2027-04-17,away,Queens (NC)
+UC Merced,2027-01-07,neutral,McKendree
+UC Merced,2027-01-11,home,Emmanuel (GA)
+UC Merced,2027-01-15,home,Simpson (CA)
+UC Merced,2027-01-16,home,Simpson (CA)
+UC Merced,2027-01-23,away,Edward Waters
+UC Merced,2027-01-23,neutral,Queens (NC)
+UC Merced,2027-01-24,home,UMES
+UC Merced,2027-01-27,home,Pacific
+UC Merced,2027-01-29,away,Pacific
+UC Merced,2027-02-05,home,Hope Int'l
+UC Merced,2027-02-12,home,Manhattan
+UC Merced,2027-02-15,home,UC San Diego
+UC Merced,2027-02-26,home,Stanford
+UC Merced,2027-02-27,home,Stanford
+UC Merced,2027-03-03,away,Master's
+UC Merced,2027-03-13,away,Jessup
+UC Merced,2027-03-19,home,Jessup
+UC Merced,2027-03-26,away,Southern California
+UC Merced,2027-03-27,away,Southern California
+UC Merced,2027-04-02,home,Vanguard
+UC Merced,2027-04-03,home,Vanguard
+UC Merced,2027-04-09,away,CUI
+UC Merced,2027-04-10,away,CUI
+UC Merced,2027-04-15,away,Menlo
+UC Merced,2027-04-17,home,Menlo
+Charleston (WV),2027-01-10,home,Central St. (OH)
+Charleston (WV),2027-01-15,home,Lees-McRae
+Charleston (WV),2027-01-22,home,Mount Olive
+Charleston (WV),2027-01-23,home,Mount Olive
+Charleston (WV),2027-01-28,away,Barton
+Charleston (WV),2027-01-29,away,Belmont Abbey
+Charleston (WV),2027-02-05,away,McKendree
+Charleston (WV),2027-02-06,away,Lindenwood
+Charleston (WV),2027-02-13,home,Catawba
+Charleston (WV),2027-02-19,away,George Mason
+Charleston (WV),2027-02-20,away,George Mason
+Charleston (WV),2027-02-26,away,Sacred Heart
+Charleston (WV),2027-02-27,away,Sacred Heart
+Charleston (WV),2027-03-12,home,Tusculum
+Charleston (WV),2027-03-13,home,Tusculum
+Charleston (WV),2027-03-19,home,Lincoln Memorial
+Charleston (WV),2027-03-20,home,Lincoln Memorial
+Charleston (WV),2027-03-26,away,Central St. (OH)
+Charleston (WV),2027-03-27,away,Northern Ky.
+Charleston (WV),2027-04-02,home,Harvard
+Charleston (WV),2027-04-03,home,Harvard
+Charleston (WV),2027-04-09,home,Princeton
+Charleston (WV),2027-04-10,home,Princeton
+Charleston (WV),2027-04-16,away,Penn St.
+Charleston (WV),2027-04-17,away,Penn St.
+Charleston (WV),2027-04-23,home,NJIT
+Charleston (WV),2027-04-24,home,NJIT
+Jamestown,2027-01-23,home,Spring Arbor University
+Jamestown,2027-01-24,home,Spring Arbor University
+Jamestown,2027-01-29,neutral,Benedictine Mesa
+Jamestown,2027-01-29,away,Hope Int'l
+Jamestown,2027-01-30,neutral,La Sierra
+Jamestown,2027-01-30,neutral,Simpson (CA)
+Jamestown,2027-01-30,neutral,Soka
+Jamestown,2027-02-01,away,Moorpark College
+Jamestown,2027-02-02,away,Vanguard
+Jamestown,2027-02-03,away,Menlo
+Jamestown,2027-02-05,away,Master's
+Jamestown,2027-02-18,away,Spring Arbor University
+Jamestown,2027-02-19,neutral,Defiance
+Jamestown,2027-02-26,away,Viterbo
+Jamestown,2027-02-27,neutral,Saint Ambrose
+Jamestown,2027-02-27,neutral,St. Xavier
+Jamestown,2027-03-05,away,Rockhurst
+Jamestown,2027-03-06,away,Rockhurst
+Jamestown,2027-03-12,away,Quincy
+Jamestown,2027-03-13,away,Quincy
+Jamestown,2027-03-19,away,Missouri S&T
+Jamestown,2027-03-20,away,Missouri S&T
+Jamestown,2027-03-26,away,Maryville (MO)
+Jamestown,2027-03-27,away,Maryville (MO)
+Jamestown,2027-04-02,away,Southwest Baptist
+Jamestown,2027-04-03,away,Southwest Baptist
+Jamestown,2027-04-09,away,Roosevelt
+Jamestown,2027-04-10,away,Roosevelt
+Vanguard,2027-01-12,home,Barton
+Vanguard,2027-01-15,home,Springfield
+Vanguard,2027-01-22,home,UC Irvine
+Vanguard,2027-01-27,away,CSUN
+Vanguard,2027-01-30,home,Stanford
+Vanguard,2027-02-02,home,Jamestown
+Vanguard,2027-02-05,away,UC San Diego
+Vanguard,2027-02-12,away,Long Beach St.
+Vanguard,2027-02-13,home,Long Beach St.
+Vanguard,2027-02-17,home,Southern California
+Vanguard,2027-02-19,away,Southern California
+Vanguard,2027-02-25,home,UMES
+Vanguard,2027-02-26,home,UMES
+Vanguard,2027-03-09,home,Sacred Heart
+Vanguard,2027-03-19,away,Pacific
+Vanguard,2027-03-20,away,Pacific
+Vanguard,2027-03-24,home,Pepperdine
+Vanguard,2027-04-09,home,Menlo
+Vanguard,2027-04-10,home,Menlo
+Vanguard,2027-04-16,home,Jessup
+Vanguard,2027-04-17,home,Jessup
+Vanguard,2027-04-21,home,CUI
+Vanguard,2027-04-24,away,CUI
