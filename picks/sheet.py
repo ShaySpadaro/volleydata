@@ -75,7 +75,8 @@ def remember(day, rank):
 
 
 def draw(day, rank, rec, stats, prev, unrated, cols=None, title=None, note=None):
-    """rank: [(team, rating)] best first. Returns the slides. cols, title and note replace the monthly ones."""
+    """rank: [(team, rating)] best first. Returns the slides. cols, title and note replace the monthly ones.
+    note: gives the lines at the bottom right for the teams on a slide."""
     known = logos.slugs()
 
     def st(k):
@@ -186,7 +187,10 @@ def draw(day, rank, rec, stats, prev, unrated, cols=None, title=None, note=None)
             d.text((tx + 53, 1234), f"{a}-{a + len(other) - 1}", font=c.font(26, "Bold" if on else "Medium"),
                    fill=c.INK if on else c.FAINT, anchor="mm")
             tx += 112
-        d.text((x1, 1235), note or f"{day.year} stats, per set", font=c.font(27, "Medium"), fill=c.MUTE, anchor="rm")
+        lines = note([t for t, _ in ch]) if note else [f"{day.year} stats, per set"]
+        for q, line in enumerate(lines):
+            d.text((x1, 1235 + 25 * (q - (len(lines) - 1) / 2)), line, fill=c.MUTE, anchor="rm",
+                   font=c.fit(d, line, 27 if len(lines) == 1 else 25, x1 - tx - 8, "Medium"))
         d.text((c.W / 2, 1281), "@volleydata", font=c.font(30, "SemiBold"), fill=c.MUTE, anchor="mm")
         out.append(im)
     return out
