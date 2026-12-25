@@ -14,11 +14,11 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install -q -r requirements.txt || true
+      - run: sudo apt-get install -y -qq libcairo2 && pip install -q -r requirements.txt playwright && playwright install --with-deps chromium
       - run: python tools/fetch_2027.py
       - run: |
           git config user.name "picks-bot"
           git config user.email "picks-bot@users.noreply.github.com"
-          git add data/schedules_2027_raw.json.gz
-          git commit -m "2027 schedule pages"
+          git add data
+          git commit -m "2027 rosters"
           git push
