@@ -13,9 +13,6 @@ on:
       preview:
         description: "Past date for sample posts (YYYY-MM-DD). Leave empty for a normal run."
         required: false
-      backfill:
-        description: "Type yes to load past team totals (one time)"
-        required: false
 permissions:
   contents: write
 concurrency:
@@ -36,9 +33,6 @@ jobs:
         env:
           DAY: ${{ inputs.preview }}
         run: python run.py preview "$DAY"
-      - name: Load past team totals
-        if: ${{ inputs.backfill == 'yes' }}
-        run: python run.py backfill
       - name: Save picks and images
         run: |
           git config user.name "picks-bot"

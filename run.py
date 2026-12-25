@@ -311,9 +311,6 @@ if __name__ == "__main__":
         potw_final(sys.argv[2], sys.argv[3:])
     elif cmd == "watch":
         watch_final(sys.argv[2], sys.argv[3:])
-    elif cmd == "backfill":
-        players.school_records(2026, [r["team"] for r in read_csv(D / "teams_2027.csv")])
-        players.backfill_team_stats(data.read_csv(D / "results.csv"))
     elif cmd == "preview":
         preview(sys.argv[2])
     elif cmd in ("make", "check"):

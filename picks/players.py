@@ -1,7 +1,7 @@
 """Who is on each team: nightly box scores plus this season's roster pages."""
 import html, json, re, time, unicodedata, urllib.error, urllib.parse, urllib.request
 from collections import defaultdict
-from datetime import date, timedelta
+from datetime import timedelta
 from . import data
 from .data import D, read_csv, write_csv
 
@@ -99,24 +99,6 @@ def team_totals(b, day, gid):
             out.append(dict(date=day, gid=gid, team=names.get(str(t["teamId"]), ""), sets=int(_num(s.get("gamesPlayed"))),
                             **{n: int(_num(s.get(f))) for n, f in TEAM_STATS}))
     return out if len(out) == 2 else []
-
-
-def backfill_team_stats(results):
-    """One time: team totals for matches loaded before these were saved."""
-    path = D / "team_box.csv"
-    rows = read_csv(path)
-    have, got = {r["gid"] for r in rows}, 0
-    for r in results:
-        if r.get("gid") and r["gid"] not in have:
-            try:
-                new = team_totals(_raw(r["gid"]), r["date"], r["gid"])
-                rows += new
-                got += bool(new)
-            except RuntimeError:
-                pass
-            time.sleep(0.25)
-    write_csv(path, rows, TEAM_COLS)
-    print(f"team totals: {got} matches added, {len(rows) // 2} in all")
 
 
 def leaders(box):
@@ -281,21 +263,3 @@ def rosters():
     for r in read_csv(D / "rosters.csv"):
         out[int(r["season"]), r["team"]].add(key(r["player"]))
     return dict(out)
-
-
-def school_records(year, teams):
-    """Win-loss records as each school's own schedule page shows them."""
-    pages, out = {r["team"]: r["url"] for r in read_csv(D / "roster_pages.csv")}, {}
-    for t in teams:
-        if t not in pages:
-            continue
-        try:
-            raw = _page(pages[t].replace("/roster", f"/schedule/{year}"))
-            text = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", re.sub(r"(?is)<(script|style).*?</\\1>", " ", raw))))
-            m = re.search(r"Overall\W{0,12}(?:Record\W{0,6})?(\d{1,2})\s*[-\u2013]\s*(\d{1,2})", text)
-            out[t] = f"{m[1]}-{m[2]}" if m else "not found"
-        except (OSError, ValueError) as e:
-            out[t] = f"error {e}"
-        time.sleep(0.4)
-    (D / f"school_records_{year}.json").write_text(json.dumps(out, indent=1))
-    print("school records:", out)
