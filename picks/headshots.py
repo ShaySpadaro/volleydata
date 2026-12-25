@@ -96,7 +96,7 @@ def is_headshot(im):
 def fetch(season, team, player):
     """Saves one headshot and returns its path, or raises ValueError saying what was missing."""
     # the second file is only for photos: the ratings read the first one, so adding schools there would move predictions
-    pages = {r["team"]: r["url"] for f in ("roster_pages.csv", "roster_pages_more.csv") for r in read_csv(D / f)}
+    pages = {r["team"]: r["url"] for r in read_csv(D / "roster_pages.csv")}
     if team not in pages:
         raise ValueError("no roster page saved for this school")
     base, link = next(((u, x) for u, raw in roster_pages(pages[team], season) if (x := bio_link(raw, player))), (None, None))
