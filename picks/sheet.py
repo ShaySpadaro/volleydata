@@ -74,8 +74,8 @@ def remember(day, rank):
     write_csv(HISTORY, rows, ["date", "rank", "team", "rating"])
 
 
-def draw(day, rank, rec, stats, prev, unrated):
-    """rank: [(team, rating)] best first. Returns the slides."""
+def draw(day, rank, rec, stats, prev, unrated, cols=None, title=None, note=None):
+    """rank: [(team, rating)] best first. Returns the slides. cols, title and note replace the monthly ones."""
     known = logos.slugs()
 
     def st(k):
@@ -83,11 +83,11 @@ def draw(day, rank, rec, stats, prev, unrated):
 
     def wins(t, p):
         return rec[t][0] / sum(rec[t]) if t in rec and sum(rec[t]) else None
-    cols = [("PTS", lambda t, p: p, lambda t, v: f"{v:,.0f}"), ("+/-", None, None),
-            ("W-L", wins, lambda t, v: f"{rec[t][0]}-{rec[t][1]}"),
-            ("HIT %", st("hit"), lambda t, v: f"{v:.3f}".replace("0.", ".", 1)),
-            ("KILLS", st("kills"), lambda t, v: f"{v:.1f}"), ("ACES", st("aces"), lambda t, v: f"{v:.2f}"),
-            ("BLKS", st("blocks"), lambda t, v: f"{v:.2f}"), ("DIGS", st("digs"), lambda t, v: f"{v:.1f}")]
+    cols = cols or [("PTS", lambda t, p: p, lambda t, v: f"{v:,.0f}"), ("+/-", None, None),
+                ("W-L", wins, lambda t, v: f"{rec[t][0]}-{rec[t][1]}"),
+                ("HIT %", st("hit"), lambda t, v: f"{v:.3f}".replace("0.", ".", 1)),
+                ("KILLS", st("kills"), lambda t, v: f"{v:.1f}"), ("ACES", st("aces"), lambda t, v: f"{v:.2f}"),
+                ("BLKS", st("blocks"), lambda t, v: f"{v:.2f}"), ("DIGS", st("digs"), lambda t, v: f"{v:.1f}")]
     vals = [sorted(v for v in (f(t, p) for t, p in rank) if v is not None) if f else [] for _, f, _ in cols]
 
     def shade(j, v):
@@ -114,7 +114,7 @@ def draw(day, rank, rec, stats, prev, unrated):
             d.line((x, y, x, y + 48), fill=GRID, width=2)
         d.text((x0 + 29, y + 24), f"B{pi * n + 1}", font=c.font(28, "SemiBold"), fill=c.SOFT, anchor="mm")
         d.text((x0 + 88, y + 24), "fx", font=c.font(30), fill=G, anchor="mm")
-        d.text((x0 + 136, y + 24), f"=RANK(every D1 and D2 team, through {thru:%B} {thru.day})",
+        d.text((x0 + 136, y + 24), title or f"=RANK(every D1 and D2 team, through {thru:%B} {thru.day})",
                font=c.font(31, "Medium"), fill=c.INK, anchor="lm")
         y += 58                                                                    # column letters
         top = y
@@ -186,7 +186,7 @@ def draw(day, rank, rec, stats, prev, unrated):
             d.text((tx + 53, 1234), f"{a}-{a + len(other) - 1}", font=c.font(26, "Bold" if on else "Medium"),
                    fill=c.INK if on else c.FAINT, anchor="mm")
             tx += 112
-        d.text((x1, 1235), f"{day.year} stats, per set", font=c.font(27, "Medium"), fill=c.MUTE, anchor="rm")
+        d.text((x1, 1235), note or f"{day.year} stats, per set", font=c.font(27, "Medium"), fill=c.MUTE, anchor="rm")
         d.text((c.W / 2, 1281), "@volleydata", font=c.font(30, "SemiBold"), fill=c.MUTE, anchor="mm")
         out.append(im)
     return out
