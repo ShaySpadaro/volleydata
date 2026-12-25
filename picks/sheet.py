@@ -124,11 +124,13 @@ def draw(day, rank, rec, stats, prev, unrated, cols=None, title=None, note=None)
             d.text(((xs[i] + xs[i + 1]) / 2, y + 17), "ABCDEFGHIJ"[i - 1], font=c.font(24, "Medium"),
                    fill=G if i == 2 else c.FAINT, anchor="mm")
         y += 34
-        d.rectangle((x0, y, x1, y + 48), fill=GREEN)
-        d.text((xs[1] + 14, y + 24), "TEAM", font=c.font(30), fill=c.INK, anchor="lm")
+        hh = 66 if any("\n" in h for h, _, _ in cols) else 48                      # room for a two-line header
+        d.rectangle((x0, y, x1, y + hh), fill=GREEN)
+        d.text((xs[1] + 14, y + hh / 2), "TEAM", font=c.font(30), fill=c.INK, anchor="lm")
         for j, (h, _, _) in enumerate(cols):
-            d.text(((xs[j + 2] + xs[j + 3]) / 2, y + 24), h, font=c.font(28), fill=c.INK, anchor="mm")
-        y0, bottom = y + 48, 1206
+            d.text(((xs[j + 2] + xs[j + 3]) / 2, y + hh / 2), h, font=c.font(26 if "\n" in h else 28), fill=c.INK,
+                   anchor="mm", align="center", spacing=3)
+        y0, bottom = y + hh, 1206
         rh = (bottom - y0) / n
         for i in range(n):
             yy = y0 + i * rh

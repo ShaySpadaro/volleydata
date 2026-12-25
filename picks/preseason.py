@@ -66,7 +66,7 @@ def slides(rows):
             ("2027 PROJ.", lambda t, p: x[t]["w"] / x[t]["matches"] if x[t]["w"] is not None else None,
              lambda t, v: f"{x[t]['w']}-{x[t]['l']}{star(t)}"),
             ("SOS", lambda t, p: x[t]["sos"], lambda t, v: f"{v:.3f}".lstrip("0") + star(t)),
-            ("RETURNING", lambda t, p: x[t]["back"], lambda t, v: f"{v:.0%}")]
+            ("RETURNING\nPRODUCTION", lambda t, p: x[t]["back"], lambda t, v: f"{v:.0%}")]
     return sheet.draw(data.date(SEASON - 1, 12, 28), [(r["team"], r["pts"]) for r in rows], {}, {}, {}, [], cols,
                       "=PRESEASON_RANK(every D1 and D2 team, 2027)", note)
 
