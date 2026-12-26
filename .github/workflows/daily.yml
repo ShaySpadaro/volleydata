@@ -1,13 +1,7 @@
 name: Daily picks
 on:
-  schedule:
-    # GitHub starts these late or skips them, so there are five tries before the 9:26 UTC delivery.
-    # A second run only adds late scores. It never changes a pick.
-    - cron: "7 8 * * *"     # 9:07 am in Slovenia, after the last West Coast and Hawaii matches
-    - cron: "19 8 * * *"
-    - cron: "34 8 * * *"
-    - cron: "49 8 * * *"
-    - cron: "4 9 * * *"
+  # Started each morning by the DataVolley project's morning task (January to May), or by hand with Run workflow.
+  # GitHub's own timer is not used: it ran about 7 hours late.
   workflow_dispatch:
     inputs:
       preview:

@@ -2,7 +2,9 @@
 
 Daily win percentages for every NCAA D1 and D2 men's volleyball match, plus the results the next day.
 
-## What it does each morning (about 9 am in Slovenia, 3 am Eastern)
+## What it does each morning (about 10:30 am in Slovenia, 4:30 am Eastern, January to May)
+The DataVolley project's morning task starts it. To start it by hand: Actions tab > Daily picks > Run workflow.
+
 1. Pulls yesterday's scores and box scores, and grades yesterday's picks.
 2. Rechecks team roster pages (each one weekly), then updates every team's rating.
 3. Makes a win % for each of today's matches and locks it in `data/picks.csv`.
