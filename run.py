@@ -5,7 +5,7 @@
    python run.py preview DATE     sample posts for a past day (YYYY-MM-DD), saved in the preview folder
    python run.py backtest [YEAR]  how good the model was on a past season
 """
-import json, sys
+import difflib, json, re, sys
 from datetime import date, timedelta
 from picks import cards, colors, data, logos, model, players, potw, sheet, teamstats, watch
 from picks.data import D, ROOT, read_csv, write_csv
@@ -124,6 +124,32 @@ def save_rankings(m):
                                    for i, t in enumerate(teams, 1)], ["rank", "team", "rating", "matches_this_season"])
 
 
+def _plain(team):
+    """A team name without the bits that change between sources."""
+    t = re.sub(r"\bst\.?$|\bst\.?(?= \()", "state", team.lower())
+    return [w for w in re.findall(r"[a-z&]+", t.replace("'", "")) if w not in ("univ", "university", "college", "col", "the", "of")]
+
+
+def new_teams(picks, m):
+    """Today's teams with no earlier match, so their rating is only the starting guess.
+    maybe: rated teams that could be the same school under another name (same NCAA slug, or a similar name)."""
+    slugs, out = logos.slugs(), []
+    for p in picks:
+        for t in (p["away"], p["home"]):
+            if t in m.r:
+                continue
+            maybe = [x for x in m.r if slugs.get(t) and slugs.get(x) == slugs[t]]
+            if not maybe:
+                a = _plain(t)
+                for x in m.r:
+                    b = _plain(x)
+                    if a and b and (set(a) <= set(b) or set(b) <= set(a)
+                                    or difflib.SequenceMatcher(None, " ".join(a), " ".join(b)).ratio() >= 0.85):
+                        maybe.append(x)
+            out.append(dict(team=t, match=f"{p['away']} at {p['home']}", maybe=maybe))
+    return out
+
+
 def make():
     now = data.now_et()
     today, yday = now.date(), now.date() - timedelta(days=1)
@@ -189,9 +215,14 @@ def make():
             picks += new
         print(f"{len(new)} picks for {today}")
     save_picks(picks)
+    try:
+        unseen = new_teams([p for p in picks if p["date"] == today.isoformat()], m)
+    except Exception as e:                              # only a note for the morning message
+        print(f"new team check problem, carrying on: {e!r}")
+        unseen = None
     log.write_text(json.dumps(dict(
         ran_at=now.isoformat(timespec="minutes"), date=today.isoformat(), results=got,
-        picks_today=sum(p["date"] == today.isoformat() for p in picks),
+        picks_today=sum(p["date"] == today.isoformat() for p in picks), new_teams=unseen,
         yesterday_without_result=[f"{p['away']} at {p['home']}" for p in picks
                                   if p["date"] == yday.isoformat() and p["hit"] is None]), indent=1))
 
