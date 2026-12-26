@@ -8,7 +8,8 @@ from .data import D, ROOT, read_csv, write_csv
 
 G, GRID, HEAD, GREEN = "#00FF66", "#26352E", "#15211B", "#0E3B23"
 HISTORY = D / "rankings_history.csv"
-NAMES = {"Northern Ky.": "Northern Kentucky", "UMES": "Md. Eastern Shore"}
+NAMES = {"Northern Ky.": "Northern Kentucky", "UMES": "Md. Eastern Shore",
+         "P.R.-Rio Piedras": "UPR Río Piedras"}
 
 
 def full(t):
@@ -74,9 +75,10 @@ def remember(day, rank):
     write_csv(HISTORY, rows, ["date", "rank", "team", "rating"])
 
 
-def draw(day, rank, rec, stats, prev, unrated, cols=None, title=None, note=None):
+def draw(day, rank, rec, stats, prev, unrated, cols=None, title=None, note=None, badge=None):
     """rank: [(team, rating)] best first. Returns the slides. cols, title and note replace the monthly ones.
-    note: gives the lines at the bottom right for the teams on a slide."""
+    note: gives the lines at the bottom right for the teams on a slide.
+    badge: gives a team's conference logo, drawn at the right of its name."""
     known = logos.slugs()
 
     def st(k):
@@ -98,7 +100,8 @@ def draw(day, rank, rec, stats, prev, unrated, cols=None, title=None, note=None)
 
     n = max(14, math.ceil(len(rank) / 5))
     x0, x1 = 62, c.W - 62
-    xs = [x0, x0 + 58, x0 + 58 + 256]
+    side = 118 if badge else 0                                                     # room for the badge
+    xs = [x0, x0 + 58, x0 + 58 + 256 + side]
     w = (x1 - xs[2]) / len(cols)
     xs += [xs[2] + w * (i + 1) for i in range(len(cols))]
     chunks, out = [rank[i:i + n] for i in range(0, len(rank), n)], []
@@ -162,8 +165,11 @@ def draw(day, rank, rec, stats, prev, unrated, cols=None, title=None, note=None)
                 d.text((mid, m), "-" if v is None else fmt(t, v), font=c.font(32, "Bold" if j == 0 else "SemiBold"),
                        fill=c.FAINT if v is None else c.INK, anchor="mm")
             c._logo(im, t, known, xs[1] + 8, m, 40)
-            d.text((xs[1] + 56, m), full(t), font=c.fit(d, full(t), 34, xs[2] - xs[1] - 64, "SemiBold"),
+            d.text((xs[1] + 56, m), full(t), font=c.fit(d, full(t), 34, xs[2] - side - xs[1] - 64, "SemiBold"),
                    fill=c.INK, anchor="lm")
+            if badge and badge(t):
+                g = badge(t)
+                im.paste(g, (round(xs[2] - side / 2 - g.width / 2), round(m - g.height / 2)), g)
         for i in range(n + 1):
             d.line((x0, y0 + i * rh, x1, y0 + i * rh), fill=GRID, width=2)
         for x in xs:

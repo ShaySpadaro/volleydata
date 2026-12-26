@@ -2,7 +2,7 @@ UCLA went 29-2 last year. My algorithm has them #2 and going 20-6.
 
 It also has a team that went 12-12 in the top 10.
 
-I ranked all 68 D1 and D2 men's teams for 2027 and predicted their regular season records.
+I ranked 69 D1 and D2 men's teams for 2027 and predicted their regular season records. Pacific, Mercy, UPR Bayamón and UPR Mayagüez aren't in it because I don't have enough matches to rate them. UPR Río Piedras is in, but off only four matches.
 
 SOS = strength of schedule, based on how good my algorithm thinks your opponents are. Higher = harder. Returning production = how much of last year's stats are back, not how many players. If a team has a dash, I couldn't find its 2027 roster or schedule online when I made this. Barry's * means only part of its schedule is posted.
 
