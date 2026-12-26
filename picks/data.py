@@ -153,5 +153,10 @@ def all_results():
     return read_csv(D / "history.csv") + read_csv(D / "results.csv")
 
 
+def new_programs():
+    """{(season, team)} of the D1 and D2 schools in their first season."""
+    return {(int(r["season"]), r["team"]) for r in read_csv(D / "new_programs.csv")}
+
+
 def now_et():
     return datetime.now(ET)

@@ -86,3 +86,9 @@ Week 1 is the Monday to Sunday of the season's first match.
 The NCAA's box scores get some positions wrong, so player of the week and players to watch use each school's roster page.
 They are saved in `data/positions.csv`, where a row can be fixed by hand (it is looked up again after four weeks).
 If a page can't be read, the NCAA's position is used and the run log says so.
+
+## Schools in their first season
+
+A team with no earlier match starts at 1000. A D1 or D2 school playing its first ever season starts at 1100 instead,
+once it has a row in `data/new_programs.csv`. In the first five matches of the 15 schools that started from 2023 to 2026,
+1100 got 57 of 75 right and 1000 got 54. It is still a guess, so the new team note in `last_run.json` still lists them.

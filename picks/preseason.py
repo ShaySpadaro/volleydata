@@ -19,7 +19,7 @@ def ratings():
     rosters, lineups = players.rosters(), {}
     for r in read_csv(D / "boxes.csv"):
         lineups.setdefault(r["gid"], {}).setdefault(r["team"], set()).add(players.key(r["player"]))
-    m = model.build(data.all_results(), f"{SEASON - 1}-12-25", shares, rosters, lineups)
+    m = model.build(data.all_results(), f"{SEASON - 1}-12-25", shares, rosters, lineups, data.new_programs())
     m.start_season(SEASON)
     return m, shares, rosters
 
@@ -40,7 +40,7 @@ def table():
     out = []
     for t in rank:
         g = games[t]
-        sos = sum(model.win_prob(m.r.get(x["opponent"], model.P["start"]) - average) for x in g) / len(g)
+        sos = sum(model.win_prob(m.rating(x["opponent"]) - average) for x in g) / len(g)
         wins = sum(1 - m.predict(x["opponent"], t) if x["site"] == "away" else
                    m.predict(t, x["opponent"], x["site"] == "neutral") for x in g)
         prev, now = shares[SEASON - 1, t], rosters.get((SEASON, t))
