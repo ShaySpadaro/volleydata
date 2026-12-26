@@ -168,12 +168,12 @@ def make():
             print(f"spreadsheet post made, {len(notes)} record notes")
         except Exception as e:                          # never let this stop today's picks
             print(f"spreadsheet post problem, carrying on: {e!r}")
-    if potw.due(today):                                 # made again by the backup run if late stats came in
+    if potw.due(today):                                 # made again on a second run if late stats came in
         try:
             print(f"player of the week: {len(potw.candidates(today, m, results, folder))} candidates")
         except Exception as e:
             print(f"player of the week problem, carrying on: {e!r}")
-    if watch.due(today, CFG):                           # made again by the backup run if late stats came in
+    if watch.due(today, CFG):                           # made again on a second run if late stats came in
         try:
             ahead = [g for d in watch.weekend(today) for g in data.games_on(d)]
             got_players = watch.make(today, ahead, m, results, folder, CFG["hashtags"])
