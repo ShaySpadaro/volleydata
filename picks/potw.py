@@ -35,7 +35,7 @@ def pick(day, rows, results, m, listed):
         home = r["team"] == g["home"]
         opp = g["away"] if home else g["home"]
         us, them = (int(g["home_sets"]), int(g["away_sets"]))[::1 if home else -1]
-        strength = min(1.3, max(.5, 1 + (m.r.get(opp, 1000) - 1450) / 1200))
+        strength = min(1.3, max(.5, 1 + (m.rating(opp) - 1450) / 1200))
         who[r["team"], players.key(r["player"])].append(
             dict(r, opp=opp, home=home, us=us, them=them, score=match_score(r, strength, us > them)))
     out = []

@@ -61,7 +61,7 @@ def make_picks(day, games, m, stamp, now_epoch=None):
             out.append(dict(date=day.isoformat(), gid=g.get("gid", ""), time=g["time"], away=g["away"], home=g["home"],
                             neutral=g["neutral"], p_home=m.predict(g["home"], g["away"], g["neutral"]),
                             made_at=stamp, home_sets=None, away_sets=None, hit=None,
-                            level=min(m.r.get(g["home"], 1000), m.r.get(g["away"], 1000))))
+                            level=min(m.rating(g["home"]), m.rating(g["away"]))))
     return sorted(out, key=lambda g: -g["level"])       # best matchups first, so people start swiping
 
 
@@ -183,7 +183,7 @@ def make():
     lineups = {}
     for r in read_csv(D / "boxes.csv"):
         lineups.setdefault(r["gid"], {}).setdefault(r["team"], set()).add(players.key(r["player"]))
-    m = model.build(results, today.isoformat(), shares, players.rosters(), lineups)
+    m = model.build(results, today.isoformat(), shares, players.rosters(), lineups, data.new_programs())
     m.start_season(today.year + (today.month >= 11))
     save_rankings(m)
     folder = ROOT / "posts" / today.isoformat()
@@ -234,7 +234,7 @@ def preview(day):
     d = date.fromisoformat(day)
     shares, _ = players.shares()
     m = model.build(data.all_results(), day, {k: v for k, v in shares.items() if k[0] < d.year},
-                    {k: set(v) for k, v in shares.items() if k[0] == d.year})
+                    {k: set(v) for k, v in shares.items() if k[0] == d.year}, programs=data.new_programs())
     m.start_season(d.year)
     games = [g for g in data.games_on(d) if g["final"] and 3 in (g["home_sets"], g["away_sets"])]
     picks = make_picks(d, [{**g, "pre": True} for g in games], m, "preview")

@@ -9,7 +9,10 @@ from collections import defaultdict
 P = dict(k=65.5752, early=1.5089, new_team=2.1581, home=55.8523, carry=0.8242,
          start=1000.0, mean=1500.0, win31=0.7324, win32=0.5753, scale=0.0085,
          returning=331.8429, returning_strength=0.253, transfers=603.554,
-         typical_return=0.62, late=0.5)
+         typical_return=0.62, late=0.5,
+         # Where a D1 or D2 school's first ever season starts. The best fit for the 15 schools that started
+         # from 2023 to 2026. Their division and incoming transfers did not make it any better.
+         new_program=1100.0)
 
 
 def win_prob(diff):
@@ -19,10 +22,11 @@ def win_prob(diff):
 
 class Ratings:
     """shares: {(season, team): {player: share of production}}
-    rosters: {(season, team): players known to be on the team before the season}"""
+    rosters: {(season, team): players known to be on the team before the season}
+    programs: {(season, team)} of D1 and D2 schools in their first season"""
 
-    def __init__(self, shares=None, rosters=None):
-        self.shares, self.rosters = shares or {}, rosters or {}
+    def __init__(self, shares=None, rosters=None, programs=()):
+        self.shares, self.rosters, self.programs = shares or {}, rosters or {}, set(programs)
         self.where = defaultdict(list)
         for (s, t), d in self.shares.items():
             for n, v in d.items():
@@ -54,8 +58,12 @@ class Ratings:
             self.r[t] = (P["mean"] + P["carry"] * (v - P["mean"])
                          + self.roster_shift(t, self.rosters.get((season, t))))
 
+    def rating(self, team):
+        """A team with no match yet gets a starting guess."""
+        return self.r.get(team, P["new_program"] if (self.season, team) in self.programs else P["start"])
+
     def diff(self, home, away, neutral=False):
-        return (self.r.get(home, P["start"]) - self.r.get(away, P["start"])
+        return (self.rating(home) - self.rating(away)
                 + (0 if neutral else P["home"]))
 
     def predict(self, home, away, neutral=False):
@@ -71,8 +79,8 @@ class Ratings:
         credit = {0: 1.0, 1: P["win31"], 2: P["win32"]}[min(hs, as_)]
         score = credit if hs > as_ else 1 - credit
         kh, ka = self._k(home), self._k(away)
-        self.r[home] = self.r.get(home, P["start"]) + kh * (score - expected)
-        self.r[away] = self.r.get(away, P["start"]) - ka * (score - expected)
+        self.r[home] = self.rating(home) + kh * (score - expected)
+        self.r[away] = self.rating(away) - ka * (score - expected)
         for t in (home, away):
             self.played[t] = self.played.get(t, 0) + 1
             if self.played[t] > 8:
@@ -86,12 +94,12 @@ class Ratings:
                     self.r[t] += P["late"] * self.roster_shift(t, s[1])
 
 
-def build(results, before=None, shares=None, rosters=None, lineups=None):
+def build(results, before=None, shares=None, rosters=None, lineups=None, programs=()):
     """Ratings from every result strictly before a date (YYYY-MM-DD).
     For finished seasons, the roster is everyone who played."""
     now = int((before or "9999")[:4])
     past = {st: set(d) for st, d in (shares or {}).items() if st[0] < now}
-    m = Ratings(shares, {**past, **(rosters or {})})
+    m = Ratings(shares, {**past, **(rosters or {})}, programs)
     for g in sorted(results, key=lambda g: g["date"]):
         if before and g["date"] >= before:
             break
