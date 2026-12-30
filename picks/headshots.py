@@ -1,9 +1,9 @@
-"""Roster headshots for the player of the week slide, from each school's own site.
+"""Roster headshots for player of the week and players to watch, from each school's own site.
 
-The nightly run saves them in data/headshots, next to the week's candidates."""
+The bot's run saves them in data/headshots, next to the week's candidates."""
 import html, io, re, time, unicodedata, urllib.error, urllib.parse, urllib.request
-from PIL import Image, ImageOps
-from . import players
+from PIL import Image, ImageDraw, ImageFilter, ImageOps
+from . import logos, players
 from .data import D, read_csv
 
 FOLDER = D / "headshots"
@@ -120,12 +120,98 @@ def fetch(season, team, player):
     raise ValueError(f"no headshot on {bio}")
 
 
+def _good(f):
+    if not f.exists():
+        return False
+    with Image.open(f) as im:
+        return im.width >= 300
+
+
 def save_all(season, people):
-    """Headshots for these (team, player) pairs. One that fails is skipped, and the slide does without."""
+    """Headshots for these (team, player) pairs. One that fails is skipped, and the slide does without.
+
+    A small one we already have is kept unless the school's site gives a bigger one."""
     got = 0
     for team, player in people:
+        f = path(season, team, player)
         try:
-            got += bool(path(season, team, player).exists() or fetch(season, team, player))
+            got += bool(_good(f) or fetch(season, team, player))
         except Exception as e:
-            print(f"  no headshot for {player}, {team}: {e}")
+            got += f.exists()
+            print(f"  no {'bigger ' if f.exists() else ''}headshot for {player}, {team}: {e}")
     print(f"headshots: {got} of {len(people)}")
+
+
+def _face(im):
+    """(center x, center y, width) of the square around his head, in pixels."""
+    w, h = im.size
+    try:
+        import cv2
+        import numpy as np
+        look = cv2.CascadeClassifier(cv2.data.haarcascades + "haarcascade_frontalface_default.xml")
+        found = look.detectMultiScale(cv2.cvtColor(np.array(im), cv2.COLOR_RGB2GRAY), 1.05, 6, minSize=(w // 6, w // 6))
+        big = [f for f in found if f[2] >= .6 * max(g[2] for g in found)]
+        if big:                                         # logos on the shirt can look like faces, his own is the highest up
+            x, y, a, _ = (int(v) for v in min(big, key=lambda f: f[1] + f[3] / 2))
+            return x + a / 2, y + a * .46, a * 1.55
+    except Exception as e:
+        print(f"  could not look for the face, using the top middle of the photo: {e!r}")
+    side = min(w, h * .6)
+    return w / 2, h * .33, side * .8
+
+
+def circle(photo, size, edge="#FFFFFF", back="#16211C"):
+    """The headshot as a round picture with a thin edge, zoomed in on the face."""
+    k = 4
+    im = Image.open(photo).convert("RGB")
+    x, y, side = _face(im)
+    side = min(side, im.width)                          # stay inside the photo on both sides
+    x = min(max(x, side / 2), im.width - side / 2)
+    box = tuple(round(v) for v in (x - side / 2, y - side / 2, x + side / 2, y + side / 2))
+    big = Image.new("RGB", (box[2] - box[0], box[3] - box[1]), back)
+    big.paste(im, (-box[0], -box[1]))
+    if box[1] < 0:                                      # little room over his head: carry on the background
+        big.paste(im.crop((0, 0, im.width, 1)).resize((im.width, -box[1])), (-box[0], 0))
+    return _ring(big.resize((size * k, size * k), Image.LANCZOS), size, edge, k)
+
+
+def _ring(big, size, edge, k):
+    ImageDraw.Draw(big).ellipse((0, 0, size * k - 1, size * k - 1), outline=edge, width=4 * k)
+    mask = Image.new("L", big.size, 0)
+    ImageDraw.Draw(mask).ellipse((0, 0, size * k - 1, size * k - 1), fill=255)
+    big.putalpha(mask)
+    return big.resize((size, size), Image.LANCZOS)
+
+
+def logo_circle(team, known, size, edge="#FFFFFF", back="#16211C"):
+    """The team logo in the same round frame, for a player with no headshot."""
+    from . import cards
+    k = 4
+    big = Image.new("RGB", (size * k, size * k), back)
+    cards._logo(big, team, known, size * k * .19, size * k / 2, round(size * k * .62))
+    return _ring(big, size, edge, k)
+
+
+def sticker(team, known, size):
+    """The team logo cut out with a thin white edge, or None if there is no logo."""
+    f = logos.path(team, known)
+    if not f:
+        return None
+    k, edge = 6, 2
+    hard = lambda a, low=40: a.point(lambda v: 255 if v > low else 0)
+    g = Image.open(f).convert("RGBA")
+    g = g.crop(hard(g.getchannel("A")).getbbox())
+    z = min(size * k / g.width, .82 * size * k / g.height)
+    g = g.resize((round(g.width * z), round(g.height * z)), Image.LANCZOS)
+    p = (edge + 1) * k
+    full = Image.new("RGBA", (g.width + 2 * p, g.height + 2 * p))
+    full.paste(g, (p, p))
+    outside = hard(full.getchannel("A"), 90)
+    ImageDraw.floodfill(outside, (0, 0), 128)           # what the flood can't reach is inside the logo, and gets filled white
+    solid = outside.point(lambda v: 0 if v == 128 else 255)
+    for i in range(edge * k // 2):                      # grow a little at a time, so corners stay round
+        solid = solid.filter(ImageFilter.MaxFilter(3)) if i % 2 else hard(solid.filter(ImageFilter.GaussianBlur(2)))
+    out = Image.new("RGBA", full.size, "#FFFFFF")
+    out.putalpha(solid.filter(ImageFilter.GaussianBlur(2)))
+    out.alpha_composite(full)
+    return out.resize((round(out.width / k), round(out.height / k)), Image.LANCZOS)

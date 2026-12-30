@@ -71,7 +71,9 @@ Each Monday the bot saves headshots for the ten candidates and the week's top 50
 
 Every Thursday from `watch_first` in `config.json` until early May, the bot saves `watch_01.jpg` in that day's posts folder:
 five hitters for Friday to Sunday, never two from the same match. They are ranked by kills a match, adjusted for how
-close the match should be and how well the other team blocks. `watch_candidates.csv` has those five and five more, and
+close the match should be and how well the other team blocks. Each has his roster headshot in a circle, or his team logo if
+the school has no photo or its site turns the bot away. The bot saves headshots for about 25 players, so names can be
+swapped later. The reason under each name is always about the player himself, and no two on a slide are the same kind. Any national rank in it is read from the NCAA's own stat list that morning; if the list can't be read or he isn't on it, he gets a reason without a rank. `watch_candidates.csv` has those five and five more, and
 its `flag` column marks anyone who missed or sat out part of the last match. In 2026 those players missed the
 next weekend 14% to 18% of the time, against 5% for the others. Setters and liberos are not ranked.
 
@@ -84,7 +86,7 @@ Week 1 is the Monday to Sunday of the season's first match.
 ## Positions
 
 The NCAA's box scores get some positions wrong, so player of the week and players to watch use each school's roster page.
-They are saved in `data/positions.csv`, where a row can be fixed by hand (it is looked up again after four weeks).
+They are saved in `data/positions.csv`, where a row can be fixed by hand. Write `fixed` in its `checked` column to keep it, or it is looked up again after four weeks.
 If a page can't be read, the NCAA's position is used and the run log says so.
 
 ## Schools in their first season

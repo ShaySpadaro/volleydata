@@ -1,6 +1,6 @@
 """Who is on each team: nightly box scores plus this season's roster pages."""
 import html, json, re, time, unicodedata, urllib.error, urllib.parse, urllib.request
-from collections import defaultdict
+from collections import Counter, defaultdict
 from datetime import timedelta
 from . import data
 from .data import D, read_csv, write_csv
@@ -72,7 +72,7 @@ TEAM_COLS = ["date", "gid", "team", "sets"] + [n for n, _ in TEAM_STATS]
 
 
 PLAYER_NUMS = ["sets", "kills", "errors", "attacks", "assists", "aces", "serve_errors", "digs", "solos", "block_assists"]
-PLAYER_COLS = ["date", "gid", "team", "player", "pos"] + PLAYER_NUMS
+PLAYER_COLS = ["date", "gid", "team", "player", "pos", "number"] + PLAYER_NUMS
 
 
 def player_rows(b, day, gid):
@@ -84,8 +84,24 @@ def player_rows(b, day, gid):
         for p in t["playerStats"]:
             if p.get("participated") is not False:
                 out.append(dict(date=day, gid=gid, team=names.get(str(t["teamId"]), ""), pos=p.get("position") or "",
+                                number="" if p.get("number") is None else p["number"],
                                 player=f"{p.get('firstName') or ''} {p.get('lastName') or ''}".strip(),
                                 **{n: int(_num(p.get(fields[n]))) for n in PLAYER_NUMS}))
+    return out
+
+
+def fill_names(rows):
+    """Some box scores come with jersey numbers but no names. Takes the name that number has in the team's other matches."""
+    seen, out = defaultdict(Counter), []
+    for r in rows:
+        if r["player"].strip() and r.get("number"):
+            seen[r["date"][:4], r["team"], r["number"]][r["player"]] += 1
+    for r in rows:
+        if not r["player"].strip():
+            top = seen.get((r["date"][:4], r["team"], r.get("number")), Counter()).most_common(1)
+            if top and top[0][1] >= .9 * sum(seen[r["date"][:4], r["team"], r["number"]].values()):
+                r = dict(r, player=top[0][0])
+        out.append(r)
     return out
 
 
