@@ -73,7 +73,7 @@ Every Thursday from `watch_first` in `config.json` until early May, the bot save
 five hitters for Friday to Sunday, never two from the same match. They are ranked by kills a match, adjusted for how
 close the match should be and how well the other team blocks. Each has his roster headshot in a circle, or his team logo if
 the school has no photo or its site turns the bot away. The bot saves headshots for about 25 players, so names can be
-swapped later. The reason under each name is always about the player himself, and no two on a slide are the same kind. `watch_candidates.csv` has those five and five more, and
+swapped later. The reason under each name is always about the player himself, and no two on a slide are the same kind. Any national rank in it is read from the NCAA's own stat list that morning; if the list can't be read or he isn't on it, he gets a reason without a rank. `watch_candidates.csv` has those five and five more, and
 its `flag` column marks anyone who missed or sat out part of the last match. In 2026 those players missed the
 next weekend 14% to 18% of the time, against 5% for the others. Setters and liberos are not ranked.
 

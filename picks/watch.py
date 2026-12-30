@@ -8,7 +8,7 @@ from collections import defaultdict
 from datetime import date, timedelta
 from itertools import product
 from PIL import Image, ImageDraw
-from . import cards as c, headshots, logos, players, positions
+from . import cards as c, headshots, logos, ncaa, players, positions
 from .data import D, ROOT, read_csv, write_csv
 from .sheet import full
 
@@ -40,33 +40,6 @@ def _place(rows, key):
     return {k: i for i, k in enumerate(sorted(rows, key=key), 1)}
 
 
-def season(lines, listed, everyone):
-    """{player: {stat: (place in the country, number)}} from this season's box scores, per set like the NCAA's own lists."""
-    num = lambda v, *cols: sum(float(x[c]) for x in v for c in cols)
-    played = {k: num(v, "sets") for k, v in lines.items()}
-    most = defaultdict(float)
-    for (t, _), n in played.items():
-        most[t] = max(most[t], n)
-    ours = {k: v for k, v in lines.items() if k[0] in listed}
-    regular = [k for k, v in ours.items() if len(v) >= MIN_MATCHES and played[k] >= most[k[0]] * 2 / 3]
-    kills = {k: num(lines[k], "kills") / played[k] for k in regular}
-    swings = {k: num(lines[k], "attacks") for k in regular}
-    table = dict(
-        kills=kills, aces={k: num(lines[k], "aces") / played[k] for k in regular},
-        blocks={k: (num(lines[k], "solos", "block_assists")) / played[k] for k in regular},
-        hitting={k: (num(lines[k], "kills") - num(lines[k], "errors")) / swings[k] for k in regular if kills[k] >= 3 and swings[k]},
-        both={k: sum(float(x["kills"]) >= 10 and float(x["digs"]) >= 10 for x in v) for k, v in ours.items()},
-        total={k: num(v, "kills") for k, v in ours.items()},
-        average={k: num(v, "kills") / len(v) for k, v in ours.items() if len(v) >= MIN_MATCHES},
-        high={k: max(float(x["kills"]) for x in v) for k, v in ours.items()})
-    out = defaultdict(dict)
-    for stat, got in table.items():
-        ordered = sorted((everyone if stat == "high" else got.values()), reverse=True)      # ties share the better place
-        for k, v in got.items():
-            out[k][stat] = ordered.index(v) + 1, v
-    return out
-
-
 def streak(mine, order, floor):
     """His matches in a row, up to the last one, with this many kills. A match without his name in it ends the count."""
     his, n = {x["gid"]: float(x["kills"]) for x in mine}, 0
@@ -77,7 +50,7 @@ def streak(mine, order, floor):
     return n
 
 
-def find(day, games, m, results, rows, totals, listed):
+def find(day, games, m, results, rows, totals, listed, ranks={}):
     """Every regular hitter with a match this weekend, best first, with the facts the reasons are made from."""
     year, today = str(day.year), day.isoformat()
     before = lambda r: r["date"][:4] == year and r["date"] < today
@@ -106,7 +79,6 @@ def find(day, games, m, results, rows, totals, listed):
                          lambda t: -rate(blocks[t]))
     rated = _place([t for t in m.r if t in listed], lambda t: -m.r[t])
     mean = {k: sum(float(x["kills"]) for x in v) / len(v) for k, v in lines.items() if len(v) >= MIN_MATCHES and k[0] in listed}
-    facts = season(lines, listed, [float(r["kills"]) for r in rows if r["gid"] in past])
     order = defaultdict(list)                           # each team's matches in order, with or without names
     for r in sorted(past.values(), key=lambda r: (r["date"], r["gid"])):
         order[r["home"]].append(r["gid"])
@@ -139,7 +111,9 @@ def find(day, games, m, results, rows, totals, listed):
         tally = [x["pos"] for x in mine if x["pos"]]
         out.append(dict(
             team=t, player=names[k], pos=max(set(tally), key=tally.count) if tally else "", score=score, avg=avg, matches=len(mine),
-            facts=facts[k], games=g_out, flag=flag, teams=len(blocks),
+            ranks=ranks.get(k, {}), games=g_out, flag=flag,
+            high=max(float(x["kills"]) for x in mine), total=sum(float(x["kills"]) for x in mine),
+            both=sum(float(x["kills"]) >= 10 and float(x["digs"]) >= 10 for x in mine),
             last={c: float(in_last[c]) for c in ("kills", "errors", "attacks", "aces")} if in_last and newest else None,
             every=len(mine) if len(mine) == len(order[t]) and min(float(x["kills"]) for x in mine) >= 10 else 0,
             runs={str(n): streak(mine, order[t], n) for n in (20, 15)}))
@@ -174,33 +148,24 @@ def _two(x):
 def reasons(p):
     """[(how good, kind, sentence)] that are true for him, the most impressive first (lowest number).
 
-    Only about him: never his team, the other team or how close the match looks (Shay, 2026-12-30)."""
-    out, f, last, country = [], p["facts"], p["last"], p["teams"] >= 30
-    top = lambda stat, most: country and stat in f and f[stat][0] <= most
-    if top("high", 5) and f["high"][1] >= 20:
-        n, v = f["high"]
-        out.append((n, "match", f"{v:.0f} kills in one match, {'the' if n == 1 else _th(n)} most by anyone this season."))
-    elif "high" in f and f["high"][1] >= 20:
-        out.append((9, "match", f"Had {f['high'][1]:.0f} kills in one match this season."))
-    if top("average", 10):
-        n, v = f["average"]
-        out.append((n + .5, "average", f"Averaging {v:.1f} kills per match, " + ("the" if n == 1 else _th(n)) + " most in the country."))
-    if top("total", 10):
-        n, v = f["total"]
-        out.append((n + 1, "total", f"{v:.0f} kills this season, " + ("the" if n == 1 else _th(n)) + " most in the country."))
+    Only about him: never his team, the other team or how close the match looks (Shay, 2026-12-30).
+    A rank only comes from the NCAA's own list, with its number. Without one he gets a reason with no rank."""
+    out, last = [], p["last"]
+    top = lambda stat: stat in p["ranks"] and p["ranks"][stat][0] <= 10
+    if p["high"] >= 20:
+        out.append((3 if p["high"] >= 28 else 5 if p["high"] >= 25 else 8, "match", f"Had {p['high']:.0f} kills in one match this season."))
     if p["every"] >= 5:
         out.append((6, "every", f"10+ kills in all {p['every']} of his matches."))
     for stat, words, extra in (("kills", "kills per set", 0), ("aces", "aces per set", .5), ("blocks", "blocks per set", .5)):
-        if top(stat, 10):
-            n, v = f[stat]
+        if top(stat):
+            n, v = p["ranks"][stat]
             out.append((n + extra, stat, f"Leads the country in {words}, with {_two(v)}." if n == 1
                         else f"{_th(n)} in the country in {words}, with {_two(v)}."))
-    if top("hitting", 10):
-        n, v = f["hitting"]
+    if top("hitting"):
+        n, v = p["ranks"]["hitting"]
         out.append((n + 1, "hitting", f"Hitting {_pct(v)}, {'the' if n == 1 else _th(n)} best of anyone with 3+ kills per set."))
-    if top("both", 5) and f["both"][1] >= 3:
-        n, v = f["both"]
-        out.append((n + 1, "both", f"10+ kills and 10+ digs in {v:.0f} matches" + (". Nobody has done it more." if n == 1 else " this season.")))
+    if p["both"] >= 3:
+        out.append((7, "both", f"10+ kills and 10+ digs in {p['both']} matches this season."))
     if p["runs"]["20"] >= 2:
         out.append((4 - p["runs"]["20"], "run", f"20+ kills in {p['runs']['20']} straight matches."))
     elif p["runs"]["15"] >= 3:
@@ -212,7 +177,9 @@ def reasons(p):
                 f" on {_pct(hit)} hitting" if hit >= .35 else "") + " in his last match."))
         if last["aces"] >= 5:
             out.append((4, "ace match", f"{last['aces']:.0f} aces in his last match."))
-    out.append((20, "plain", f"Averaging {p['avg']:.1f} kills per match."))
+    out.append((10 if p["avg"] >= 15 else 12, "average", f"Averaging {p['avg']:.1f} kills per match."))
+    if p["total"] >= 100:
+        out.append((13, "total", f"{p['total']:.0f} kills this season."))
     return sorted(out)
 
 
@@ -289,7 +256,8 @@ def save(folder, week, chosen, tags, season):
 def make(day, games, m, results, folder, tags, rows=None, totals=None, look_up=True):
     """The slide, its caption, and a list with a few more names. Returns the players on the slide."""
     listed = {r["team"] for r in read_csv(D / f"teams_{day.year}.csv")}
-    ranked = find(day, games, m, results, players.fill_names(rows or read_csv(D / "player_box.csv")), totals or read_csv(D / "team_box.csv"), listed)
+    ranked = find(day, games, m, results, players.fill_names(rows or read_csv(D / "player_box.csv")), totals or read_csv(D / "team_box.csv"), listed,
+                  ncaa.ranks(day) if look_up else {})
     if len(spread(ranked, SHOW)) < SHOW:
         return []
     kept = list({(p["team"], p["player"]): p for p in spread(ranked, LIST) + ranked[:SAVED]}.values())
