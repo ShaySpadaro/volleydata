@@ -142,7 +142,7 @@ def find(day, games, m, results, rows, totals, listed):
             facts=facts[k], games=g_out, flag=flag, teams=len(blocks),
             last={c: float(in_last[c]) for c in ("kills", "errors", "attacks", "aces")} if in_last and newest else None,
             every=len(mine) if len(mine) == len(order[t]) and min(float(x["kills"]) for x in mine) >= 10 else 0,
-            runs={n: streak(mine, order[t], n) for n in (20, 15)}))
+            runs={str(n): streak(mine, order[t], n) for n in (20, 15)}))
     return sorted(out, key=lambda p: -p["score"])
 
 
@@ -201,10 +201,10 @@ def reasons(p):
     if top("both", 5) and f["both"][1] >= 3:
         n, v = f["both"]
         out.append((n + 1, "both", f"10+ kills and 10+ digs in {v:.0f} matches" + (". Nobody has done it more." if n == 1 else " this season.")))
-    if p["runs"][20] >= 2:
-        out.append((4 - p["runs"][20], "run", f"20+ kills in {p['runs'][20]} straight matches."))
-    elif p["runs"][15] >= 3:
-        out.append((6 - p["runs"][15], "run", f"15+ kills in {p['runs'][15]} straight matches."))
+    if p["runs"]["20"] >= 2:
+        out.append((4 - p["runs"]["20"], "run", f"20+ kills in {p['runs']['20']} straight matches."))
+    elif p["runs"]["15"] >= 3:
+        out.append((6 - p["runs"]["15"], "run", f"15+ kills in {p['runs']['15']} straight matches."))
     if last and last["attacks"]:
         hit = (last["kills"] - last["errors"]) / last["attacks"]
         if last["kills"] >= 20 or last["kills"] >= 14 and hit >= .5:
@@ -273,6 +273,10 @@ def draw(week, chosen, season):
 
 def save(folder, week, chosen, tags, season):
     give_reasons(chosen)
+    for p in chosen:
+        if not photo(p, season):
+            print(f"NO HEADSHOT for {p['player']} ({full(p['team'])}): his team logo is in the circle. To use a photo, save it as "
+                  f"{headshots.path(season, p['team'], p['player']).relative_to(ROOT)}")
     c.save([draw(week, chosen, season)], folder, "watch")
     who = ", ".join(f"{p['player']} ({full(p['team'])})" for p in chosen)
     n = {5: "Five"}.get(len(chosen), str(len(chosen)))
@@ -294,6 +298,7 @@ def make(day, games, m, results, folder, tags, rows=None, totals=None, look_up=T
             positions.update(day.year, [(p["team"], p["player"]) for p in kept], day)
         except Exception as e:                          # the NCAA's positions still work
             print(f"  roster positions problem, carrying on: {e!r}")
+        headshots.save_all(day.year, [(p["team"], p["player"]) for p in kept])
     known = positions.table(day.year)
     for p in kept:
         p["pos"] = known.get((p["team"], players.key(p["player"])), p["pos"])

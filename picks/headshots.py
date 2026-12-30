@@ -1,6 +1,6 @@
-"""Roster headshots for the player of the week slide, from each school's own site.
+"""Roster headshots for player of the week and players to watch, from each school's own site.
 
-The nightly run saves them in data/headshots, next to the week's candidates."""
+The bot's run saves them in data/headshots, next to the week's candidates."""
 import html, io, re, time, unicodedata, urllib.error, urllib.parse, urllib.request
 from PIL import Image, ImageDraw, ImageFilter, ImageOps
 from . import logos, players
@@ -120,14 +120,25 @@ def fetch(season, team, player):
     raise ValueError(f"no headshot on {bio}")
 
 
+def _good(f):
+    if not f.exists():
+        return False
+    with Image.open(f) as im:
+        return im.width >= 300
+
+
 def save_all(season, people):
-    """Headshots for these (team, player) pairs. One that fails is skipped, and the slide does without."""
+    """Headshots for these (team, player) pairs. One that fails is skipped, and the slide does without.
+
+    A small one we already have is kept unless the school's site gives a bigger one."""
     got = 0
     for team, player in people:
+        f = path(season, team, player)
         try:
-            got += bool(path(season, team, player).exists() or fetch(season, team, player))
+            got += bool(_good(f) or fetch(season, team, player))
         except Exception as e:
-            print(f"  no headshot for {player}, {team}: {e}")
+            got += f.exists()
+            print(f"  no {'bigger ' if f.exists() else ''}headshot for {player}, {team}: {e}")
     print(f"headshots: {got} of {len(people)}")
 
 
@@ -154,6 +165,8 @@ def circle(photo, size, edge="#FFFFFF", back="#16211C"):
     k = 4
     im = Image.open(photo).convert("RGB")
     x, y, side = _face(im)
+    side = min(side, im.width)                          # stay inside the photo on both sides
+    x = min(max(x, side / 2), im.width - side / 2)
     box = tuple(round(v) for v in (x - side / 2, y - side / 2, x + side / 2, y + side / 2))
     big = Image.new("RGB", (box[2] - box[0], box[3] - box[1]), back)
     big.paste(im, (-box[0], -box[1]))
