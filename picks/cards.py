@@ -10,6 +10,7 @@ PER_SLIDE, MAX_SLIDES = 3, 20                       # Instagram allows 20 slides
 BG, INK, MUTE, LINE = "#0A0F0D", "#FFFFFF", "#9CA8A2", "#22312A"
 SOFT, FAINT = "#C5CEC9", "#74817A"                 # stat names, stat labels
 TOP, BOTTOM, LOGO = 222, 1246, 112
+NCAA = 42                                          # height of the NCAA Volleyball logo in the footer
 NAMES = {"CUI": "Concordia Irvine", "FDU": "Fairleigh Dickinson", "UMES": "Md. Eastern Shore",
          "Southern California": "USC"}
 
@@ -171,7 +172,10 @@ def pages(cfg, title, day, games, result=False):
                 d.line((M, TOP + j * h, W - M, TOP + j * h), fill=LINE, width=3)
         for j, g in enumerate(chunk):
             _match(im, d, g, known, palette, TOP + j * h, h, result)
-        d.text((W / 2, 1274), cfg["handle"], font=font(36, "SemiBold"), fill=MUTE, anchor="mm")
+        d.text((M, 1276), cfg["handle"], font=font(36, "SemiBold"), fill=MUTE, anchor="lm")
+        ncaa = Image.open(ROOT / "brand" / "ncaa_volleyball_on_dark.png").convert("RGBA")
+        ncaa = ncaa.resize((round(ncaa.width * NCAA / ncaa.height), NCAA), Image.LANCZOS)
+        im.paste(ncaa, (W - M - ncaa.width, round(1276 - NCAA / 2)), ncaa)
         out.append(im)
     return out
 
