@@ -165,7 +165,7 @@ def draw(day, ranked, photo=None):
         who = f"{q['player']}, {full(q['team'])}"
         d.text((c.M, yy), who, font=c.fit(d, who, 26, room, "Medium"), fill=c.MUTE, anchor="lm")
         d.text((c.W - c.M, yy), t, font=c.font(26, "Medium"), fill=c.MUTE, anchor="rm")
-    d.text((mid, 1276), "@volleydata", font=c.font(32, "SemiBold"), fill=c.MUTE, anchor="mm")
+    c.footer(im)
     return im
 
 

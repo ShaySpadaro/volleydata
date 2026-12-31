@@ -199,7 +199,7 @@ def draw(day, rank, rec, stats, prev, unrated, cols=None, title=None, note=None,
         for q, line in enumerate(lines):
             d.text((x1, 1235 + 25 * (q - (len(lines) - 1) / 2)), line, fill=c.MUTE, anchor="rm",
                    font=c.fit(d, line, 27 if len(lines) == 1 else 25, x1 - tx - 8, "Medium"))
-        d.text((c.W / 2, 1281), "@volleydata", font=c.font(30, "SemiBold"), fill=c.MUTE, anchor="mm")
+        c.footer(im, y=1280, size=30, high=32)
         out.append(im)
     return out
 

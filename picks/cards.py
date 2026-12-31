@@ -150,6 +150,14 @@ def _match(im, d, g, known, palette, y, h, result):
             d.text((W / 2, y + 278), "Stat leaders not available", font=font(28, "Medium"), fill=FAINT, anchor="mm")
 
 
+def footer(im, handle="@volleydata", y=1276, size=36, high=NCAA):
+    """The bottom line of every slide: the handle on the left, the NCAA Volleyball logo on the right."""
+    ImageDraw.Draw(im).text((M, y), handle, font=font(size, "SemiBold"), fill=MUTE, anchor="lm")
+    g = Image.open(ROOT / "brand" / "ncaa_volleyball_on_dark.png").convert("RGBA")
+    g = g.resize((round(g.width * high / g.height), high), Image.LANCZOS)
+    im.paste(g, (W - M - g.width, round(y - high / 2)), g)
+
+
 def pages(cfg, title, day, games, result=False):
     known, palette = logos.slugs(), colors.table()
     per = PER_SLIDE
@@ -172,10 +180,7 @@ def pages(cfg, title, day, games, result=False):
                 d.line((M, TOP + j * h, W - M, TOP + j * h), fill=LINE, width=3)
         for j, g in enumerate(chunk):
             _match(im, d, g, known, palette, TOP + j * h, h, result)
-        d.text((M, 1276), cfg["handle"], font=font(36, "SemiBold"), fill=MUTE, anchor="lm")
-        ncaa = Image.open(ROOT / "brand" / "ncaa_volleyball_on_dark.png").convert("RGBA")
-        ncaa = ncaa.resize((round(ncaa.width * NCAA / ncaa.height), NCAA), Image.LANCZOS)
-        im.paste(ncaa, (W - M - ncaa.width, round(1276 - NCAA / 2)), ncaa)
+        footer(im, cfg["handle"])
         out.append(im)
     return out
 

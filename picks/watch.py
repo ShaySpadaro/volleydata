@@ -234,7 +234,7 @@ def draw(week, chosen, season):
             d.text((right - 62, gy), t, font=f, fill=c.SOFT, anchor="rs")
             d.text((right, gy), f"{date.fromisoformat(g['date']):%a}", font=small, fill=c.MUTE, anchor="rs")
         d.text((x, y + 126), p["why"], font=c.fit(d, p["why"], 26, right - x, "Medium"), fill=c.SOFT, anchor="ls")
-    d.text((mid, 1274), "@volleydata", font=c.font(32, "SemiBold"), fill=c.MUTE, anchor="mm")
+    c.footer(im)
     return im
 
 
