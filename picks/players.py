@@ -2,7 +2,7 @@
 import html, json, re, time, unicodedata, urllib.error, urllib.parse, urllib.request
 from collections import Counter, defaultdict
 from datetime import timedelta
-from . import data
+from . import data, fullrosters
 from .data import D, read_csv, write_csv
 
 BOX_HASH = "4320484382257c2a7ac3be318db2dee09a7fb74029448825c285d5dbdda365ae"
@@ -314,10 +314,13 @@ def update_rosters(season, today):
     for r in rows:
         if int(r["season"]) == season:
             known[r["team"]].add(key(r["player"]))
+    full, names_only = defaultdict(list), []
+    for r in read_csv(D / "full_rosters.csv"):
+        full[r["season"], r["team"]].append(r)
     ok, bad = [], []
     for r in read_csv(D / "roster_pages.csv"):
-        t = r["team"]
-        if checked.get(t, "") > old:
+        t, this = r["team"], (str(season), r["team"])
+        if checked.get(t, "") > old and this in full:
             continue
         try:
             raw = _page(r["url"])
@@ -326,6 +329,13 @@ def update_rosters(season, today):
             listed = page_players(raw)
             if not 8 <= len(listed) <= 45:
                 raise ValueError(f"found {len(listed)} player links, expected 8 to 45")
+            try:
+                everyone = fullrosters.read(raw, page_names(raw))
+                full[this] = [dict(season=season, team=t, checked=today.isoformat(), **p) for p in everyone]
+                if not any(p["pos"] for p in everyone):
+                    names_only.append(t)
+            except Exception as e:                          # only for show, so it never stops the ratings
+                print(f"  {t}: full roster problem, carrying on: {e!r}")
             found, loose = roster_match(t, page_names(raw), last, names, known)
             found = sorted(found)
             if not any(k in last.get(t, {}) for k in found):
@@ -340,6 +350,9 @@ def update_rosters(season, today):
             bad.append(f"{t} ({e})")
         time.sleep(0.5)
     write_csv(path, rows, ROSTER_COLS)
+    write_csv(D / "full_rosters.csv", [p for k in sorted(full) for p in full[k]], fullrosters.COLS)
+    print(f"full rosters: {sum(k[0] == str(season) for k in full)} teams saved"
+          + (f", names only for {', '.join(names_only)}" if names_only else ""))
     if ok or bad:
         print(f"rosters: {len(ok)} read, {len(bad)} failed" + ("".join("\n  " + b for b in bad)))
 
