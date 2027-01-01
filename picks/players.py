@@ -171,6 +171,43 @@ def update_boxes(results, today):
     print(f"box scores: {got} new, {len(todo) - got} not available")
 
 
+SET_COLS = ["date", "gid", "home", "away", "sets"]
+
+
+def _set_scores(gid):
+    """(home team, away team, [(home points, away points) for each set]) of one match."""
+    c = data._get(f"https://ncaa-api.henrygd.me/game/{gid}")["contests"][0]
+    names = {bool(t["isHome"]): t["nameShort"] for t in c["teams"]}
+    return names[True], names[False], [(int(x["home"]), int(x["visit"])) for x in c["linescores"] or []]
+
+
+def update_set_scores(results, today):
+    """Points in each set, in data/set_scores.csv as the home team's points first. Only for showing matches.
+    Looks for a missing one for a week, and only saves it if the sets add up to the final score."""
+    rows = read_csv(D / "set_scores.csv")
+    have, since = {r["gid"] for r in rows}, (today - timedelta(days=7)).isoformat()
+    todo = [r for r in results if r.get("gid") and r["gid"] not in have and since <= r["date"] < today.isoformat()]
+    got = fails = 0
+    for r in todo:
+        try:
+            home, away, sets = _set_scores(r["gid"])
+            won = {home: sum(h > a for h, a in sets), away: sum(a > h for h, a in sets)}
+            if won != {r["home"]: int(r["home_sets"]), r["away"]: int(r["away_sets"])}:
+                raise ValueError(f"sets do not add up for {r['away']} at {r['home']}: {sets}")
+            rows.append(dict(date=r["date"], gid=r["gid"], home=home, away=away, sets=" ".join(f"{h}-{a}" for h, a in sets)))
+            got, fails = got + 1, 0
+        except ValueError as e:                             # no set scores for this one yet, or wrong ones
+            print(f"set scores: {e}")
+        except (OSError, KeyError, IndexError, TypeError) as e:
+            fails += 1
+            if fails == 5:
+                print(f"set scores look down, will try again next run: {e!r}")
+                break
+        time.sleep(0.35)
+    write_csv(D / "set_scores.csv", rows, SET_COLS)
+    print(f"set scores: {got} new, {len(todo) - got} not available")
+
+
 def shares():
     """{(season, team): {name key: share of the team's production}} and the display names."""
     out, names = defaultdict(dict), {}
