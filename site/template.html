@@ -169,21 +169,21 @@ td,th{padding:0 4px}thead button{padding:4px 2px;font-size:13px}
 .vs{font-size:22px;gap:8px}.vs img,.vs i{width:42px;height:42px}.vs>div{gap:8px}
 .score{grid-template-columns:1fr}
 .entry{grid-template-columns:minmax(0,1fr)}.entry time{padding:0}
-.av{display:none}.team a.tl{gap:7px}.thead>img,.thead>i{width:76px;height:76px}.facts dd{font-size:27px}.facts{gap:12px 26px}.ros{font-size:17px}.ros td,.ros th{padding:0 8px}.ros .name{position:sticky;left:0;background:var(--bg);min-width:130px;white-space:normal;line-height:1.1}.ros th.name{background:var(--head)}.ros small{display:block;margin:0}.ml li{grid-template-columns:88px 1fr auto;font-size:18px}#ds button{width:74px;height:78px}
+.av{display:none}.team a.tl{gap:7px}.thead>img,.thead>i{width:76px;height:76px}.facts dd{font-size:27px}.facts{gap:12px 26px}.ros{font-size:17px}.ros td,.ros th{padding:0 8px}.ros .name{position:sticky;left:0;background:var(--bg);min-width:130px;white-space:normal;line-height:1.1}.ros th.name{background:var(--head)}.ros small{display:block;margin:0}.ml li{grid-template-columns:88px 1fr auto;font-size:18px}.days{gap:6px}.days>button{width:40px}#ds{gap:5px}#ds button{width:62px;height:60px;font-size:13px}#ds button b{font-size:17px;margin:1px 0}
 .duel{grid-template-columns:1fr 44px 1fr;gap:12px 8px}.duel select{font-size:17px;padding:0 6px}.who{flex-direction:column!important;align-items:start;gap:10px;font-size:18px}.duel>div:last-child .who{align-items:end}.who img,.who i{width:64px;height:64px}.court .bar{height:50px;line-height:50px;font-size:27px}
 }
 </style>
 </head>
 <body>
 <header><div class="wrap"><a href="#blog" aria-label="VolleyData home"><img src="art/logo.svg" alt="VolleyData" width="176" height="36"></a>
-<nav aria-label="Main"><a href="#blog">Blog</a><a href="#picks">Picks</a><a href="#rankings">Rankings</a><a href="#record">Record</a><a href="#matchup">Matchup</a></nav></div></header>
+<nav aria-label="Main"><a href="#blog">Blog</a><a href="#picks">Schedule</a><a href="#rankings">Rankings</a><a href="#record">Record</a><a href="#matchup">Matchup</a></nav></div></header>
 <main>
 <div data-view="blog" data-title="">
 <div class="hero"><div class="wrap"><h1>NCAA men's volleyball, predicted daily.</h1>
 <p>An algorithm rates every D1 and D2 team it has enough matches on, puts a win chance on each match, and keeps score of itself in public.</p>
-<a class="btn" href="#picks" id="cta">See the picks</a></div></div>
+<a class="btn" href="#picks" id="cta">See the schedule</a></div></div>
 <section class="view wrap"><!--POSTS--></section></div>
-<section class="view wrap" data-view="picks" data-title="Picks" hidden><div class="top"><div><h1>Picks</h1></div></div>
+<section class="view wrap" data-view="picks" data-title="Schedule" hidden><div class="top"><div><h1>Schedule</h1></div></div>
 <div class="days"><button id="pv" aria-label="Previous match day">&larr;</button><div id="ds" aria-label="Pick a day"></div><button id="nx" aria-label="Next match day">&rarr;</button></div>
 <div class="dayhead"><h2 id="pt"></h2><p class="lead" id="pl"></p></div><div id="pb"></div></section>
 
@@ -191,7 +191,7 @@ td,th{padding:0 4px}thead button{padding:4px 2px;font-size:13px}
 <div class="thead" id="th"></div><div class="tabs" role="tablist" id="tt"><button role="tab" id="t-r" aria-controls="tr">Roster</button><button role="tab" id="t-m" aria-controls="tm">Schedule</button></div>
 <div class="tsec" id="tr" role="tabpanel" aria-labelledby="t-r"></div><div class="tsec" id="tm" role="tabpanel" aria-labelledby="t-m"></div></section>
 
-<section class="view wrap" data-view="match" data-title="Match" hidden><a class="back" id="gb" href="#picks">Back to picks</a>
+<section class="view wrap" data-view="match" data-title="Match" hidden><a class="back" id="gb" href="#picks">Back to schedule</a>
 <div id="gh"></div><div id="gd" aria-live="polite"></div></section>
 
 <section class="view wrap" data-view="rankings" data-title="Rankings" hidden>
@@ -435,9 +435,9 @@ const views=[...document.querySelectorAll('[data-view]')];
 function go(first){let h=location.hash.slice(1);const m=h.match(/^matchup-(.+)-vs-(.+)$/);
  if(m){const[a,b]=m.slice(1).map(k=>byName.find(t=>key(t)===k));if(a&&b&&a!==b){ma=a;mb=b}h='matchup'}duel();
  const pd=h.match(/^picks-(\d{4}-\d\d-\d\d)$/);if(pd){if(first===true){history.replaceState(null,'','#picks');show(today)}else if(all.includes(pd[1]))show(pd[1]);else show(today);h='picks'}else if(h==='picks'&&first!==true)open();
- const tk=h.match(/^team-([^/]+)(\/schedule)?$/);if(tk){const t=Object.keys(V.teams).find(t=>T(t).d&&key(t)===tk[1]);h=t?'team':'rankings';if(t){const q=!document.querySelector('[data-view=picks]').hidden;const o=!document.querySelector('[data-view=match]').hidden;if(o){if(!$('gb').hash.startsWith('#team-'+tk[1])){$('tb').href='#'+at;$('tb').textContent='Back to match'}}else if(document.querySelector('[data-view=team]').hidden){$('tb').href=q?'#picks-'+cur:'#rankings';$('tb').textContent=q?'Back to picks':'All teams'}team(t);pane(tk[2]?'schedule':'')}}
+ const tk=h.match(/^team-([^/]+)(\/schedule)?$/);if(tk){const t=Object.keys(V.teams).find(t=>T(t).d&&key(t)===tk[1]);h=t?'team':'rankings';if(t){const q=!document.querySelector('[data-view=picks]').hidden;const o=!document.querySelector('[data-view=match]').hidden;if(o){if(!$('gb').hash.startsWith('#team-'+tk[1])){$('tb').href='#'+at;$('tb').textContent='Back to match'}}else if(document.querySelector('[data-view=team]').hidden){$('tb').href=q?'#picks-'+cur:'#rankings';$('tb').textContent=q?'Back to schedule':'All teams'}team(t);pane(tk[2]?'schedule':'')}}
  if(h.startsWith('match-')){const g=G.find(g=>g.id===h),was=views.find(x=>!x.hidden);h=g?'match':'picks';if(g){const w=was&&was.dataset.view;
-  if(w==='team'&&$('tb').hash==='#'+g.id);else if(w==='team'){$('gb').href='#'+at;$('gb').textContent='Back to '+$('th').querySelector('h1').textContent}else if(w!=='match'){$('gb').href=w==='record'?'#record':'#picks-'+g.date;$('gb').textContent=w==='record'?'Back to record':'Back to picks'}match(g)}}
+  if(w==='team'&&$('tb').hash==='#'+g.id);else if(w==='team'){$('gb').href='#'+at;$('gb').textContent='Back to '+$('th').querySelector('h1').textContent}else if(w!=='match'){$('gb').href=w==='record'?'#record':'#picks-'+g.date;$('gb').textContent=w==='record'?'Back to record':'Back to schedule'}match(g)}}
  const v=views.find(x=>x.dataset.view===h)||views[0],n=v.dataset.view;
  for(const x of views)x.hidden=x!==v;
  const tab=v.classList.contains('article')?'blog':n==='team'?'rankings':n==='match'?'picks':n;
