@@ -1,28 +1,28 @@
 season,team,player,checked
-2027,George Mason,Aidan Weltin,2026-12-25
-2027,George Mason,Alexander Lillie,2026-12-25
-2027,George Mason,Brady Ruth,2026-12-25
-2027,George Mason,David Hill,2026-12-25
-2027,George Mason,Derek Nagel,2026-12-25
-2027,George Mason,Gabe Metcalf,2026-12-25
-2027,George Mason,Jack Lopez,2026-12-25
-2027,George Mason,Jackson Herbert,2026-12-25
-2027,George Mason,Michael Schofield,2026-12-25
-2027,George Mason,Robby Nardoni,2026-12-25
-2027,George Mason,Robert Evangelista,2026-12-25
-2027,George Mason,Sebastian Sanchez,2026-12-25
-2027,George Mason,Stef Kins,2026-12-25
-2027,St. Thomas Aquinas,Alusine Kemokai,2026-12-25
-2027,St. Thomas Aquinas,Arlo Lindkvist,2026-12-25
-2027,St. Thomas Aquinas,Bas van Deventer,2026-12-25
-2027,St. Thomas Aquinas,Bauer Larson,2026-12-25
-2027,St. Thomas Aquinas,Charles Ababio,2026-12-25
-2027,St. Thomas Aquinas,David Weiss,2026-12-25
-2027,St. Thomas Aquinas,Gustavo Reinert,2026-12-25
-2027,St. Thomas Aquinas,Joaquim Petegrosso,2026-12-25
-2027,St. Thomas Aquinas,Kyran Versteegen,2026-12-25
-2027,St. Thomas Aquinas,Rayden Powell,2026-12-25
-2027,St. Thomas Aquinas,Santiago Valenca,2026-12-25
+2027,George Mason,Aidan Weltin,
+2027,George Mason,Alexander Lillie,
+2027,George Mason,Brady Ruth,
+2027,George Mason,David Hill,
+2027,George Mason,Derek Nagel,
+2027,George Mason,Gabe Metcalf,
+2027,George Mason,Jack Lopez,
+2027,George Mason,Jackson Herbert,
+2027,George Mason,Michael Schofield,
+2027,George Mason,Robby Nardoni,
+2027,George Mason,Robert Evangelista,
+2027,George Mason,Sebastian Sanchez,
+2027,George Mason,Stef Kins,
+2027,St. Thomas Aquinas,Alusine Kemokai,
+2027,St. Thomas Aquinas,Arlo Lindkvist,
+2027,St. Thomas Aquinas,Bas van Deventer,
+2027,St. Thomas Aquinas,Bauer Larson,
+2027,St. Thomas Aquinas,Charles Ababio,
+2027,St. Thomas Aquinas,David Weiss,
+2027,St. Thomas Aquinas,Gustavo Reinert,
+2027,St. Thomas Aquinas,Joaquim Petegrosso,
+2027,St. Thomas Aquinas,Kyran Versteegen,
+2027,St. Thomas Aquinas,Rayden Powell,
+2027,St. Thomas Aquinas,Santiago Valenca,
 2027,BYU,AJ Cottle,2027-01-01
 2027,BYU,Bernardo Adam,2027-01-01
 2027,BYU,Chase Valentine,2027-01-01
@@ -35,6 +35,7 @@ season,team,player,checked
 2027,BYU,Tennison Lighthall,2027-01-01
 2027,BYU,Trevor Herget,2027-01-01
 2027,Ball St.,Bobby Clapp,2027-01-01
+2027,Ball St.,Braydon Savitski-lynde,2027-01-01
 2027,Ball St.,Daniel Fabikovic,2027-01-01
 2027,Ball St.,Jacob Surette,2027-01-01
 2027,Ball St.,Jason Harris,2027-01-01
@@ -182,6 +183,7 @@ season,team,player,checked
 2027,Emmanuel (GA),Christian Colon-Baez,2027-01-01
 2027,Emmanuel (GA),Elek Cumming,2027-01-01
 2027,Emmanuel (GA),Greg Bodus,2027-01-01
+2027,Emmanuel (GA),Joshua Crowley,2027-01-01
 2027,Emmanuel (GA),Luke Wilson,2027-01-01
 2027,Emmanuel (GA),Robert Hege,2027-01-01
 2027,Emmanuel (GA),Truman Tran,2027-01-01
@@ -202,6 +204,7 @@ season,team,player,checked
 2027,FDU,Laydon Biro,2027-01-01
 2027,FDU,Michael Ogorzalek,2027-01-01
 2027,FDU,Randy Delgado,2027-01-01
+2027,FDU,RayJan Suarez Palacios,2027-01-01
 2027,FDU,Timothy Smith,2027-01-01
 2027,FDU,Troy Markle,2027-01-01
 2027,FDU,Vinil Shah,2027-01-01
@@ -306,6 +309,7 @@ season,team,player,checked
 2027,Loyola Chicago,Alex Smits van oyen,2027-01-01
 2027,Loyola Chicago,Ayden Deslauriers,2027-01-01
 2027,Loyola Chicago,Ben Winokur,2027-01-01
+2027,Loyola Chicago,Gavin O'brien,2027-01-01
 2027,Loyola Chicago,Jake Read,2027-01-01
 2027,Loyola Chicago,Lukas Anderson,2027-01-01
 2027,Loyola Chicago,Owen Smith,2027-01-01
@@ -386,6 +390,7 @@ season,team,player,checked
 2027,Mount Olive,Jake Bedoya,2027-01-01
 2027,Mount Olive,Jordan Brockman,2027-01-01
 2027,Mount Olive,Lucas Olszewski,2027-01-01
+2027,Mount Olive,Lucca Sant'Anna,2027-01-01
 2027,Mount Olive,Luke Fredekind,2027-01-01
 2027,Mount Olive,Maksim Kazanov,2027-01-01
 2027,Mount Olive,Nikilas Blumenstock,2027-01-01
@@ -426,7 +431,9 @@ season,team,player,checked
 2027,Ohio St.,Christian Teresi,2027-01-01
 2027,Ohio St.,Daniel Henwood Rodriguez,2027-01-01
 2027,Ohio St.,Drew Hudson,2027-01-01
+2027,Ohio St.,Eliel Salva-Torres,2027-01-01
 2027,Ohio St.,Ian Nolte,2027-01-01
+2027,Ohio St.,Nathan Flayter,2027-01-01
 2027,Ohio St.,Owen Pickering,2027-01-01
 2027,Ohio St.,Tyler Tharpe,2027-01-01
 2027,Penn St.,Bennett Wilson,2027-01-01
@@ -438,6 +445,7 @@ season,team,player,checked
 2027,Penn St.,Kyle Fagan,2027-01-01
 2027,Penn St.,Matija Grbic,2027-01-01
 2027,Penn St.,Matthew Luoma,2027-01-01
+2027,Penn St.,Michael Schwob,2027-01-01
 2027,Penn St.,Nate Egerstrom,2027-01-01
 2027,Penn St.,Peter Chriss,2027-01-01
 2027,Penn St.,Sean Harvey,2027-01-01
@@ -477,6 +485,7 @@ season,team,player,checked
 2027,Purdue Fort Wayne,Jean Paul Gonzalez,2027-01-01
 2027,Purdue Fort Wayne,Kaden Fosdick,2027-01-01
 2027,Purdue Fort Wayne,Logan Muir,2027-01-01
+2027,Purdue Fort Wayne,Mitchell Croft,2027-01-01
 2027,Purdue Fort Wayne,Owen Banner,2027-01-01
 2027,Purdue Fort Wayne,Raul Papaleo Jr.,2027-01-01
 2027,Purdue Fort Wayne,Ryan Uridel,2027-01-01
@@ -512,6 +521,7 @@ season,team,player,checked
 2027,Roberts Wesleyan,Jordan Hoover,2027-01-01
 2027,Roberts Wesleyan,Kaidan Krchniak,2027-01-01
 2027,Roberts Wesleyan,Landon Brouwer,2027-01-01
+2027,Roberts Wesleyan,Liam O'Keefe,2027-01-01
 2027,Roberts Wesleyan,Nate Worden,2027-01-01
 2027,Roberts Wesleyan,Patrick Bodecker,2027-01-01
 2027,Roberts Wesleyan,Paul Fillion,2027-01-01
@@ -536,6 +546,7 @@ season,team,player,checked
 2027,Roosevelt,Braxton McGonigle,2027-01-01
 2027,Roosevelt,Christian Reddaway,2027-01-01
 2027,Roosevelt,Erik Gonzalez,2027-01-01
+2027,Roosevelt,Joseph Watkins,2027-01-01
 2027,Roosevelt,Keawe Ayau,2027-01-01
 2027,Roosevelt,Martino Bertagnoli,2027-01-01
 2027,Roosevelt,Simone Augugliaro,2027-01-01
@@ -552,6 +563,7 @@ season,team,player,checked
 2027,Sacred Heart,Jack Krausz,2027-01-01
 2027,Sacred Heart,Jaron Popp,2027-01-01
 2027,Sacred Heart,Jonathan Snider,2027-01-01
+2027,Sacred Heart,Jonathan Talbot-Jones,2027-01-01
 2027,Sacred Heart,Joshua Krzikalla,2027-01-01
 2027,Sacred Heart,Quinton Toney,2027-01-01
 2027,Sacred Heart,Zachary Wulff,2027-01-01
@@ -600,6 +612,7 @@ season,team,player,checked
 2027,UC Irvine,Filippos Chrysostomou,2027-01-01
 2027,UC Irvine,Georgi Binev,2027-01-01
 2027,UC Irvine,Kobe Brown,2027-01-01
+2027,UC Irvine,Lucas Winn,2027-01-01
 2027,UC Irvine,Micah Goss,2027-01-01
 2027,UC Irvine,Micah Tumas,2027-01-01
 2027,UC Irvine,Nicolas Restrepo,2027-01-01
@@ -645,6 +658,7 @@ season,team,player,checked
 2027,UCLA,Gavin Chambers,2027-01-01
 2027,UCLA,Grayson Bradford,2027-01-01
 2027,UCLA,Jaidin Russell,2027-01-01
+2027,UCLA,Josh Ewert,2027-01-01
 2027,UCLA,Luca Curci,2027-01-01
 2027,UCLA,Marek Turner,2027-01-01
 2027,UCLA,Matthew Thornton,2027-01-01
