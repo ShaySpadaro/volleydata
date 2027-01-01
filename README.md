@@ -35,6 +35,9 @@ Nicknames (Nate for Nathan) and joined names (Salva-Torres, O'Brien) are matched
 when exactly one player from last season fits and his old team does not still list him. The log shows those as "listed as".
 A short or long form it doesn't know can be added to `NICKNAMES` in `picks/players.py`.
 
+`data/full_rosters.csv` has everyone on those pages, freshmen included, with number, position, class and height. It is only
+for showing rosters and never changes a rating.
+
 ### Out for the season
 Add a row to `data/out_for_season.csv` for a player who will miss the whole season, with the NCAA's short team name:
 
