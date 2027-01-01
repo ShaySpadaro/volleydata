@@ -299,7 +299,7 @@ def out_for_season(season, known):
             played[r["team"]].add(r["player"])
     known, notes = dict(known), []
     for r in rows:
-        team, player = r["team"].strip(), r["player"].strip()
+        team, player = (r["team"] or "").strip(), (r["player"] or "").strip()
         label, who = f"{player} ({team})", slug_parts(player)
         listed = known.get((season, team))
         hit = [k for k in listed or () if k == key(player)] or [
