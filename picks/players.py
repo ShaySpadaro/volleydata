@@ -138,6 +138,9 @@ def update_boxes(results, today):
     rows, lead, totals = read_csv(path), read_csv(D / "leaders.csv"), read_csv(D / "team_box.csv")
     lines = read_csv(D / "player_box.csv")
     done = set(json.loads(log.read_text())) if log.exists() else set()
+    gone = {r["gid"] for r in rows} - {r["gid"] for r in data.official_boxes(rows)}      # listed as an exhibition after its stats came in
+    rows, lead, totals, lines = ([r for r in x if r["gid"] not in gone] for x in (rows, lead, totals, lines))
+    done -= gone                                            # loaded again if it is ever taken off the list
     todo = [r for r in results if r.get("gid") and r["gid"] not in done]
     fresh = (today - timedelta(days=5)).isoformat()
     got, row_of_fails = 0, []

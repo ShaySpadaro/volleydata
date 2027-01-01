@@ -104,8 +104,44 @@ def manual_games(day):
     return out
 
 
+def exhibitions():
+    """{(date, both teams)} typed into data/exhibitions.csv. The NCAA feed does not say which matches are exhibitions."""
+    return {(r["date"].strip(), frozenset((r["team"].strip(), r["opponent"].strip())))
+            for r in read_csv(D / "exhibitions.csv") if r.get("date") and r.get("team") and r.get("opponent")}
+
+
+def official(rows):
+    """Matches or picks without the exhibitions. Only that exact date is skipped, so the same teams can play for real the next day."""
+    skip = exhibitions()
+    return [r for r in rows if (r["date"], frozenset((r["home"], r["away"]))) not in skip]
+
+
+def official_boxes(rows):
+    """The same for box score rows, which have one team each: a match counts as listed when both of its teams are."""
+    skip, match = exhibitions(), {}
+    for r in rows:
+        match.setdefault((r["date"], r["gid"]), set()).add(r["team"])
+    return [r for r in rows if (r["date"], frozenset(match[r["date"], r["gid"]])) not in skip]
+
+
+def exhibition_notes(day, games):
+    """A listed exhibition that is not in the feed while one of its teams plays someone else that day: maybe a name typed differently."""
+    day, out = day.isoformat(), []
+    for d, pair in exhibitions():
+        if d == day and not any({g["home"], g["away"]} == pair for g in games):
+            out += [f"{' and '.join(sorted(pair))} is listed as an exhibition, but the feed has {g['away']} at {g['home']}. "
+                    "If that is the same match, fix the name in data/exhibitions.csv."
+                    for g in games if {g["home"], g["away"]} & pair]
+    return out
+
+
 def games_on(day):
-    """NCAA feed plus manual rows. A manual row corrects the feed's version of that match."""
+    """Every match on a date that counts."""
+    return official(all_games_on(day))
+
+
+def all_games_on(day):
+    """NCAA feed plus manual rows, exhibitions included. A manual row corrects the feed's version of that match."""
     games = fetch_day(day)
     for m in manual_games(day):
         same = next((g for g in games if {g["home"], g["away"]} == {m["home"], m["away"]}), None)
@@ -139,7 +175,7 @@ def update_results(through):
     keep = [r for r in have if r["date"] < start.isoformat() or r["date"] > through.isoformat()]
     new = []
     for day in _season_days(start, through):
-        for g in games_on(day):
+        for g in all_games_on(day):           # kept in the file, so a wrongly listed exhibition can be undone
             if g["final"] and 3 in (g["home_sets"], g["away_sets"]) and g["home_sets"] != g["away_sets"]:
                 new.append(g)
         time.sleep(0.4)
@@ -150,7 +186,8 @@ def update_results(through):
 
 
 def all_results():
-    return read_csv(D / "history.csv") + read_csv(D / "results.csv")
+    """Every result that counts. Exhibitions are left out here, not in the files."""
+    return official(read_csv(D / "history.csv") + read_csv(D / "results.csv"))
 
 
 def new_programs():
