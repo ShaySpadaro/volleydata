@@ -183,8 +183,17 @@ def make():
     lineups = {}
     for r in read_csv(D / "boxes.csv"):
         lineups.setdefault(r["gid"], {}).setdefault(r["team"], set()).add(players.key(r["player"]))
-    m = model.build(results, today.isoformat(), shares, players.rosters(), lineups, data.new_programs())
-    m.start_season(today.year + (today.month >= 11))
+    season = today.year + (today.month >= 11)
+    known, out_notes = players.rosters(), []
+    try:
+        known, out_notes = players.out_for_season(season, known)
+    except Exception as e:                              # a bad row never stops today's picks
+        print(f"out for season problem, carrying on: {e!r}")
+        out_notes = [f"data/out_for_season.csv could not be read: {e!r}"]
+    for n in out_notes:
+        print(f"out for season: {n}")
+    m = model.build(results, today.isoformat(), shares, known, lineups, data.new_programs())
+    m.start_season(season)
     save_rankings(m)
     folder = ROOT / "posts" / today.isoformat()
     if sheet.due(today, CFG) and not (folder / "rankings_caption.txt").exists():
@@ -222,7 +231,7 @@ def make():
         unseen = None
     log.write_text(json.dumps(dict(
         ran_at=now.isoformat(timespec="minutes"), date=today.isoformat(), results=got,
-        picks_today=sum(p["date"] == today.isoformat() for p in picks), new_teams=unseen,
+        picks_today=sum(p["date"] == today.isoformat() for p in picks), new_teams=unseen, out_for_season=out_notes,
         yesterday_without_result=[f"{p['away']} at {p['home']}" for p in picks
                                   if p["date"] == yday.isoformat() and p["hit"] is None]), indent=1))
 

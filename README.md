@@ -24,12 +24,25 @@ Starting each season with no history was tested too, and got 75.1% on 2026.
 Last season is only the starting point. Every result changes both teams' ratings the next morning.
 `data/rankings.csv` shows the current order.
 
-It does not know about injuries or freshmen. Adjusting for regulars who missed the last match was tested and made
+It does not know about freshmen, or about injuries unless a player is out for the whole season (see below). Adjusting for regulars who missed the last match was tested and made
 picks worse, so it is left out.
 
 ### Rosters
 `data/roster_pages.csv` lists each team's roster page. The run log says which ones could not be read. Fix the link,
 or leave it: for those teams the bot learns the roster from their first two box scores.
+
+### Out for the season
+Add a row to `data/out_for_season.csv` for a player who will miss the whole season, with the NCAA's short team name:
+
+    2027,Ball St.,First Last
+
+He then counts as not returning, the same way the model was trained. It stays that way when the roster page is checked
+again, and locked picks never change. To undo it, delete the row. Each row gets a note in the run log and `last_run.json`.
+
+It is ignored for anyone who has already played this season. Taking points off for a regular lost midway was tested on
+14 players in 2026: 163 of 194 picks right instead of 165, with slightly better percentages. Too little to go on.
+The preseason version is thin too: 13 players who missed 2022 to 2025 and came back. Counting them out got 267 of 325,
+counting them as healthy 266, with slightly better percentages.
 
 ## Setup
 1. Put these files in a GitHub repo.
