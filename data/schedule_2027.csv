@@ -10,7 +10,7 @@ Ball St.,2027-01-29,home,Tusculum
 Ball St.,2027-02-04,home,Rockhurst
 Ball St.,2027-02-05,home,North Greenville
 Ball St.,2027-02-10,home,Ohio St.
-Ball St.,2027-02-11,neutral,Northern Ky.
+Ball St.,2027-02-11,home,Northern Ky.
 Ball St.,2027-02-18,away,McKendree
 Ball St.,2027-02-19,away,Lindenwood
 Ball St.,2027-02-26,away,Purdue Fort Wayne
@@ -54,16 +54,16 @@ BYU,2027-04-17,home,Pacific
 BYU,2027-04-23,home,UCLA
 BYU,2027-04-24,home,UCLA
 CSUN,2027-01-07,neutral,Pacific
-CSUN,2027-01-08,away,CUI
+CSUN,2027-01-08,neutral,CUI
 CSUN,2027-01-09,neutral,NJIT
-CSUN,2027-01-15,neutral,Northern Ky.
+CSUN,2027-01-15,home,Northern Ky.
 CSUN,2027-01-20,home,Jessup
 CSUN,2027-01-22,home,Merrimack
 CSUN,2027-01-27,home,Vanguard
 CSUN,2027-01-29,away,Cal Lutheran
 CSUN,2027-02-04,away,Fort Valley St.
 CSUN,2027-02-05,home,FDU
-CSUN,2027-02-06,away,Queens (NC)
+CSUN,2027-02-06,neutral,Queens (NC)
 CSUN,2027-02-10,home,Southern California
 CSUN,2027-02-12,home,UCLA
 CSUN,2027-02-19,home,Menlo
@@ -167,7 +167,7 @@ Purdue Fort Wayne,2027-01-30,away,Roberts Wesleyan
 Purdue Fort Wayne,2027-02-05,home,Rockhurst
 Purdue Fort Wayne,2027-02-06,home,North Greenville
 Purdue Fort Wayne,2027-02-11,home,Ohio St.
-Purdue Fort Wayne,2027-02-12,neutral,Northern Ky.
+Purdue Fort Wayne,2027-02-12,home,Northern Ky.
 Purdue Fort Wayne,2027-02-18,away,Lindenwood
 Purdue Fort Wayne,2027-02-19,away,McKendree
 Purdue Fort Wayne,2027-02-26,home,Ball St.
@@ -200,7 +200,7 @@ Lindenwood,2027-02-27,home,Loyola Chicago
 Lindenwood,2027-03-04,away,Northern Ky.
 Lindenwood,2027-03-06,away,Ohio St.
 Lindenwood,2027-03-12,away,McKendree
-Lindenwood,2027-03-18,home,Ohio St.
+Lindenwood,2027-03-18,neutral,Ohio St.
 Lindenwood,2027-03-20,neutral,Northern Ky.
 Lindenwood,2027-03-25,away,Ball St.
 Lindenwood,2027-03-27,away,Purdue Fort Wayne
@@ -212,7 +212,7 @@ Long Beach St.,2027-01-08,home,St. Thomas Aquinas
 Long Beach St.,2027-01-09,home,Lindenwood
 Long Beach St.,2027-01-13,home,Ball St.
 Long Beach St.,2027-01-15,home,Princeton
-Long Beach St.,2027-01-22,home,Fort Valley St.
+Long Beach St.,2027-01-22,neutral,Fort Valley St.
 Long Beach St.,2027-01-23,away,Penn St.
 Long Beach St.,2027-01-29,home,CUI
 Long Beach St.,2027-02-03,away,UCLA
@@ -267,7 +267,7 @@ LIU,2027-04-24,home,UMES
 Loyola Chicago,2027-01-08,home,Roosevelt
 Loyola Chicago,2027-01-09,home,Daemen
 Loyola Chicago,2027-01-16,neutral,UCLA
-Loyola Chicago,2027-01-17,away,Southern California
+Loyola Chicago,2027-01-17,neutral,Southern California
 Loyola Chicago,2027-01-22,home,UC Santa Barbara
 Loyola Chicago,2027-01-23,home,Quincy
 Loyola Chicago,2027-01-29,home,Hawaii
@@ -287,7 +287,7 @@ Loyola Chicago,2027-03-26,away,Queens (NC)
 Loyola Chicago,2027-03-27,away,Queens (NC)
 Loyola Chicago,2027-04-01,away,Ball St.
 Loyola Chicago,2027-04-03,away,Purdue Fort Wayne
-Loyola Chicago,2027-04-08,neutral,Northern Ky.
+Loyola Chicago,2027-04-08,home,Northern Ky.
 Loyola Chicago,2027-04-10,home,Ohio St.
 Loyola Chicago,2027-04-15,home,Lindenwood
 Loyola Chicago,2027-04-17,home,McKendree
@@ -340,9 +340,9 @@ Merrimack,2027-04-16,home,Manhattan
 Merrimack,2027-04-17,home,Manhattan
 Merrimack,2027-04-23,home,D'Youville
 Merrimack,2027-04-24,home,D'Youville
-NJIT,2027-01-07,away,UC Irvine
+NJIT,2027-01-07,neutral,UC Irvine
 NJIT,2027-01-08,away,UC Santa Barbara
-NJIT,2027-01-09,away,CSUN
+NJIT,2027-01-09,neutral,CSUN
 NJIT,2027-01-15,home,Lewis
 NJIT,2027-01-16,home,Rockhurst
 NJIT,2027-01-22,home,Manhattan
@@ -357,10 +357,10 @@ NJIT,2027-02-19,home,Harvard
 NJIT,2027-02-20,home,Harvard
 NJIT,2027-02-27,home,George Mason
 NJIT,2027-03-05,away,FDU
-NJIT,2027-03-12,away,Long Beach St.
+NJIT,2027-03-12,neutral,Long Beach St.
 NJIT,2027-03-13,away,UMES
 NJIT,2027-03-19,home,Princeton
-NJIT,2027-03-26,home,North Greenville
+NJIT,2027-03-26,neutral,North Greenville
 NJIT,2027-03-27,away,George Mason
 NJIT,2027-04-02,away,Princeton
 NJIT,2027-04-09,home,Penn St.
@@ -385,8 +385,8 @@ Northern Ky.,2027-02-27,away,Queens (NC)
 Northern Ky.,2027-03-04,home,Lindenwood
 Northern Ky.,2027-03-06,home,McKendree
 Northern Ky.,2027-03-12,neutral,Defiance
-Northern Ky.,2027-03-18,away,McKendree
-Northern Ky.,2027-03-20,away,Lindenwood
+Northern Ky.,2027-03-18,neutral,McKendree
+Northern Ky.,2027-03-20,neutral,Lindenwood
 Northern Ky.,2027-03-27,home,Charleston (WV)
 Northern Ky.,2027-04-01,away,Ohio St.
 Northern Ky.,2027-04-03,home,Ohio St.
@@ -396,9 +396,9 @@ Northern Ky.,2027-04-15,home,Ball St.
 Northern Ky.,2027-04-17,home,Purdue Fort Wayne
 Ohio St.,2027-01-08,home,Tusculum
 Ohio St.,2027-01-09,home,Tusculum
-Ohio St.,2027-01-16,away,Southern California
-Ohio St.,2027-01-17,away,Stanford
-Ohio St.,2027-01-29,away,Southern California
+Ohio St.,2027-01-16,neutral,Southern California
+Ohio St.,2027-01-17,neutral,Stanford
+Ohio St.,2027-01-29,neutral,Southern California
 Ohio St.,2027-01-30,neutral,UCLA
 Ohio St.,2027-02-06,home,Penn St.
 Ohio St.,2027-02-10,away,Ball St.
@@ -411,9 +411,9 @@ Ohio St.,2027-03-04,home,McKendree
 Ohio St.,2027-03-06,home,Lindenwood
 Ohio St.,2027-03-13,home,Queens (NC)
 Ohio St.,2027-03-14,home,Queens (NC)
-Ohio St.,2027-03-18,away,Lindenwood
+Ohio St.,2027-03-18,neutral,Lindenwood
 Ohio St.,2027-03-20,away,McKendree
-Ohio St.,2027-04-01,neutral,Northern Ky.
+Ohio St.,2027-04-01,home,Northern Ky.
 Ohio St.,2027-04-03,away,Northern Ky.
 Ohio St.,2027-04-08,away,Lewis
 Ohio St.,2027-04-10,away,Loyola Chicago
@@ -423,7 +423,7 @@ Penn St.,2027-01-06,home,Roberts Wesleyan
 Penn St.,2027-01-08,home,Ball St.
 Penn St.,2027-01-15,away,Lindenwood
 Penn St.,2027-01-16,away,Lindenwood
-Penn St.,2027-01-21,home,Merrimack
+Penn St.,2027-01-21,home,Fort Valley St.
 Penn St.,2027-01-23,home,Long Beach St.
 Penn St.,2027-01-29,home,UCLA
 Penn St.,2027-01-30,home,Southern California
@@ -437,6 +437,7 @@ Penn St.,2027-02-27,away,Harvard
 Penn St.,2027-03-06,away,Loyola Chicago
 Penn St.,2027-03-07,away,Lewis
 Penn St.,2027-03-12,away,Hawaii
+Penn St.,2027-03-13,neutral,Fort Valley St.
 Penn St.,2027-03-20,home,Daemen
 Penn St.,2027-03-27,home,North Greenville
 Penn St.,2027-04-09,away,NJIT
@@ -500,12 +501,12 @@ Queens (NC),2027-01-29,home,UC San Diego
 Queens (NC),2027-01-31,home,Barton
 Queens (NC),2027-02-04,home,FDU
 Queens (NC),2027-02-05,away,Fort Valley St.
-Queens (NC),2027-02-06,away,CSUN
+Queens (NC),2027-02-06,neutral,CSUN
 Queens (NC),2027-02-12,away,Lewis
 Queens (NC),2027-02-13,away,Lewis
 Queens (NC),2027-02-19,home,Missouri S&T
-Queens (NC),2027-02-26,neutral,Northern Ky.
-Queens (NC),2027-02-27,neutral,Northern Ky.
+Queens (NC),2027-02-26,home,Northern Ky.
+Queens (NC),2027-02-27,home,Northern Ky.
 Queens (NC),2027-03-03,home,Pepperdine
 Queens (NC),2027-03-05,away,Purdue Fort Wayne
 Queens (NC),2027-03-06,away,Purdue Fort Wayne
@@ -551,8 +552,8 @@ Sacred Heart,2027-04-24,away,Penn St.
 Stanford,2027-01-08,home,Emmanuel (GA)
 Stanford,2027-01-09,home,McKendree
 Stanford,2027-01-13,home,LIU
-Stanford,2027-01-16,away,Ball St.
-Stanford,2027-01-17,home,Ohio St.
+Stanford,2027-01-16,neutral,Ball St.
+Stanford,2027-01-17,neutral,Ohio St.
 Stanford,2027-01-23,home,Simpson (CA)
 Stanford,2027-01-30,away,Vanguard
 Stanford,2027-02-04,away,Hawaii
@@ -579,7 +580,7 @@ Stanford,2027-04-22,away,Pacific
 Stanford,2027-04-24,home,Pacific
 UC Irvine,2027-01-07,neutral,NJIT
 UC Irvine,2027-01-08,neutral,Pacific
-UC Irvine,2027-01-09,away,CUI
+UC Irvine,2027-01-09,neutral,CUI
 UC Irvine,2027-01-13,home,Harvard
 UC Irvine,2027-01-15,away,Pepperdine
 UC Irvine,2027-01-22,away,Vanguard
@@ -609,7 +610,7 @@ UC San Diego,2027-01-08,away,Southern California
 UC San Diego,2027-01-10,home,Princeton
 UC San Diego,2027-01-12,home,Harvard
 UC San Diego,2027-01-15,home,Barton
-UC San Diego,2027-01-17,neutral,Northern Ky.
+UC San Diego,2027-01-17,home,Northern Ky.
 UC San Diego,2027-01-20,home,BYU
 UC San Diego,2027-01-22,home,BYU
 UC San Diego,2027-01-28,away,Catawba
@@ -634,8 +635,8 @@ UC San Diego,2027-04-16,away,UC Santa Barbara
 UC San Diego,2027-04-23,away,Hawaii
 UC San Diego,2027-04-24,away,Hawaii
 UC Santa Barbara,2027-01-07,home,CUI
-UC Santa Barbara,2027-01-08,neutral,NJIT
-UC Santa Barbara,2027-01-09,away,Pacific
+UC Santa Barbara,2027-01-08,home,NJIT
+UC Santa Barbara,2027-01-09,home,Pacific
 UC Santa Barbara,2027-01-13,home,Princeton
 UC Santa Barbara,2027-01-21,away,Lewis
 UC Santa Barbara,2027-01-22,away,Loyola Chicago
@@ -660,10 +661,10 @@ UC Santa Barbara,2027-04-23,home,UC Irvine
 UC Santa Barbara,2027-04-24,away,UC Irvine
 UCLA,2027-01-08,home,Lindenwood
 UCLA,2027-01-16,neutral,Loyola Chicago
-UCLA,2027-01-17,away,Ball St.
+UCLA,2027-01-17,neutral,Ball St.
 UCLA,2027-01-23,home,CUI
 UCLA,2027-01-29,away,Penn St.
-UCLA,2027-01-30,away,Ohio St.
+UCLA,2027-01-30,neutral,Ohio St.
 UCLA,2027-02-03,home,Long Beach St.
 UCLA,2027-02-05,away,Long Beach St.
 UCLA,2027-02-12,away,CSUN
@@ -743,9 +744,9 @@ Hawaii,2027-04-23,home,UC San Diego
 Hawaii,2027-04-24,home,UC San Diego
 Southern California,2027-01-08,home,UC San Diego
 Southern California,2027-01-10,home,Harvard
-Southern California,2027-01-16,home,Ohio St.
+Southern California,2027-01-16,neutral,Ohio St.
 Southern California,2027-01-17,neutral,Loyola Chicago
-Southern California,2027-01-29,away,Ohio St.
+Southern California,2027-01-29,neutral,Ohio St.
 Southern California,2027-01-30,away,Penn St.
 Southern California,2027-02-03,away,UC Irvine
 Southern California,2027-02-05,home,UC Irvine
@@ -767,8 +768,8 @@ Southern California,2027-04-15,away,UCLA
 Southern California,2027-04-17,home,UCLA
 Southern California,2027-04-22,away,Pepperdine
 Southern California,2027-04-24,home,Pepperdine
-Pacific,2027-01-07,away,CSUN
-Pacific,2027-01-08,away,UC Irvine
+Pacific,2027-01-07,neutral,CSUN
+Pacific,2027-01-08,neutral,UC Irvine
 Pacific,2027-01-09,away,UC Santa Barbara
 Pacific,2027-01-13,away,Menlo
 Pacific,2027-01-15,home,Jessup
@@ -906,7 +907,7 @@ Benedict,2027-04-16,away,Central St. (OH)
 Benedict,2027-04-17,away,Central St. (OH)
 Catawba,2027-01-08,home,Fort Valley St.
 Catawba,2027-01-09,away,Barton
-Catawba,2027-01-09,away,Edward Waters
+Catawba,2027-01-09,neutral,Edward Waters
 Catawba,2027-01-14,home,Roosevelt
 Catawba,2027-01-15,home,North Greenville
 Catawba,2027-01-20,home,Belmont Abbey
@@ -959,8 +960,8 @@ Central St. (OH),2027-04-17,home,Benedict
 Central St. (OH),2027-04-23,away,Fort Valley St.
 Central St. (OH),2027-04-24,away,Fort Valley St.
 CUI,2027-01-07,away,UC Santa Barbara
-CUI,2027-01-08,away,CSUN
-CUI,2027-01-09,away,UC Irvine
+CUI,2027-01-08,neutral,CSUN
+CUI,2027-01-09,neutral,UC Irvine
 CUI,2027-01-14,home,Barton
 CUI,2027-01-16,home,Springfield
 CUI,2027-01-23,away,UCLA
@@ -1139,11 +1140,13 @@ Erskine,2027-04-17,away,King (TN)
 Fort Valley St.,2027-01-08,away,Catawba
 Fort Valley St.,2027-01-15,home,Erskine
 Fort Valley St.,2027-01-16,home,Emmanuel (GA)
+Fort Valley St.,2027-01-21,away,Penn St.
 Fort Valley St.,2027-01-27,away,Emmanuel (GA)
 Fort Valley St.,2027-02-04,home,CSUN
 Fort Valley St.,2027-02-05,home,Queens (NC)
 Fort Valley St.,2027-02-06,home,FDU
 Fort Valley St.,2027-03-11,away,Hawaii
+Fort Valley St.,2027-03-13,neutral,Penn St.
 Fort Valley St.,2027-03-19,away,Kentucky St.
 Fort Valley St.,2027-03-20,away,Kentucky St.
 Fort Valley St.,2027-03-31,away,Benedict
@@ -1273,7 +1276,7 @@ Lewis,2027-03-18,home,Loyola Chicago
 Lewis,2027-04-01,away,Purdue Fort Wayne
 Lewis,2027-04-03,away,Ball St.
 Lewis,2027-04-08,home,Ohio St.
-Lewis,2027-04-09,neutral,Northern Ky.
+Lewis,2027-04-09,home,Northern Ky.
 Lewis,2027-04-15,home,McKendree
 Lewis,2027-04-17,home,Lindenwood
 Lincoln Memorial,2027-01-12,away,Indiana Wesleyan University
@@ -1475,7 +1478,7 @@ North Greenville,2027-03-19,away,Mount Olive
 North Greenville,2027-03-20,away,Barton
 North Greenville,2027-03-24,home,Erskine
 North Greenville,2027-03-25,away,George Mason
-North Greenville,2027-03-26,away,NJIT
+North Greenville,2027-03-26,neutral,NJIT
 North Greenville,2027-03-27,away,Penn St.
 North Greenville,2027-03-31,home,Lees-McRae
 North Greenville,2027-04-03,home,King (TN)
@@ -1514,7 +1517,7 @@ Quincy,2027-04-10,away,Missouri S&T
 Quincy,2027-04-16,home,Southwest Baptist
 Quincy,2027-04-17,home,Southwest Baptist
 Roberts Wesleyan,2027-01-06,away,Penn St.
-Roberts Wesleyan,2027-01-07,away,Ball St.
+Roberts Wesleyan,2027-01-07,neutral,Ball St.
 Roberts Wesleyan,2027-01-15,away,FDU
 Roberts Wesleyan,2027-01-16,away,Manhattan
 Roberts Wesleyan,2027-01-20,home,Daemen
@@ -1604,7 +1607,7 @@ Southwest Baptist,2027-01-29,neutral,Avila
 Southwest Baptist,2027-01-30,neutral,Cent. Christian (KS)
 Southwest Baptist,2027-01-30,neutral,Hastings
 Southwest Baptist,2027-02-05,neutral,Avila
-Southwest Baptist,2027-02-06,away,Edward Waters
+Southwest Baptist,2027-02-06,neutral,Edward Waters
 Southwest Baptist,2027-02-12,home,Cent. Christian (KS)
 Southwest Baptist,2027-02-18,home,Mission University
 Southwest Baptist,2027-03-05,home,Maryville (MO)
@@ -1673,13 +1676,12 @@ UC Merced,2027-01-07,neutral,McKendree
 UC Merced,2027-01-11,home,Emmanuel (GA)
 UC Merced,2027-01-15,home,Simpson (CA)
 UC Merced,2027-01-16,home,Simpson (CA)
-UC Merced,2027-01-23,away,Edward Waters
+UC Merced,2027-01-23,neutral,Edward Waters
 UC Merced,2027-01-23,neutral,Queens (NC)
 UC Merced,2027-01-24,home,UMES
 UC Merced,2027-01-27,home,Pacific
 UC Merced,2027-01-29,away,Pacific
 UC Merced,2027-02-05,home,Hope Int'l
-UC Merced,2027-02-12,home,Manhattan
 UC Merced,2027-02-15,home,UC San Diego
 UC Merced,2027-02-26,home,Stanford
 UC Merced,2027-02-27,home,Stanford
