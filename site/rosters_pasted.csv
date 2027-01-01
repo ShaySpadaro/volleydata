@@ -1,0 +1,65 @@
+team,number,player,pos,year,height,checked
+George Mason,1,Aidan Weltin,PIN,Jr.,"6'8""",2027-01-01
+George Mason,2,Derrick Campbell,S,Fr.,"6'4""",2027-01-01
+George Mason,3,Brady Ruth,MB,So.,"6'5""",2027-01-01
+George Mason,4,Robert Evangelista,OH,Sr.,"6'4""",2027-01-01
+George Mason,5,Sebastian Sanchez,PIN,Sr.,"6'6""",2027-01-01
+George Mason,6,Aldis Kins,L,Fr.,"5'10""",2027-01-01
+George Mason,7,Alexander Lillie,MB,Jr.,"6'8""",2027-01-01
+George Mason,9,Alex Venes,S,So.,"6'4""",2027-01-01
+George Mason,11,Gabe Metcalf,S,Sr.,"6'3""",2027-01-01
+George Mason,12,Michael Schofield,OH,Jr.,"6'7""",2027-01-01
+George Mason,13,Jackson Herbert,OPP,Sr.,"6'4""",2027-01-01
+George Mason,14,Patrick Verdes,OH,Fr.,"6'6""",2027-01-01
+George Mason,15,Jack Lopez,OH,Jr.,"6'5""",2027-01-01
+George Mason,17,Derek Nagel,OPP,Sr.,"6'10""",2027-01-01
+George Mason,19,Stef Kins,L,Jr.,"6'2""",2027-01-01
+George Mason,20,Brodie Heshler,MB,Fr.,"6'7""",2027-01-01
+George Mason,21,Wyatt Berchtold,OH,Fr.,"6'4""",2027-01-01
+George Mason,22,David Hill,MB,Jr.,"6'7""",2027-01-01
+George Mason,23,Robby Nardoni,L,R-Sr.,"5'9""",2027-01-01
+George Mason,27,Logan Jalosinski,OH,Fr.,"6'4""",2027-01-01
+St. Thomas Aquinas,1,Kristiyan Ivanov,MB,Fr.,"6'6""",2027-01-01
+St. Thomas Aquinas,2,Andrew Mahoney,OH,Fr.,"6'3""",2027-01-01
+St. Thomas Aquinas,3,Falk Eidsaa Tjetland,S,Fr.,"6'2""",2027-01-01
+St. Thomas Aquinas,4,Lucas Hills,L,Fr.,"5'9""",2027-01-01
+St. Thomas Aquinas,5,Will Goldfine,L,Gr.,"5'8""",2027-01-01
+St. Thomas Aquinas,6,Rayden Powell,OH,Jr.,"6'3""",2027-01-01
+St. Thomas Aquinas,7,Enzo Bazzarello,MB,Fr.,"6'2""",2027-01-01
+St. Thomas Aquinas,8,Bernardo Carvalho,OH,Fr.,"6'2""",2027-01-01
+St. Thomas Aquinas,9,Kyran Versteegen,OH,Sr.,"6'3""",2027-01-01
+St. Thomas Aquinas,10,Arlo Lindkvist,S,So.,"6'2""",2027-01-01
+St. Thomas Aquinas,11,Emir Cosic,MB,Fr.,"6'6""",2027-01-01
+St. Thomas Aquinas,12,Joaquim Petegrosso,OH,Jr.,"6'2""",2027-01-01
+St. Thomas Aquinas,13,Jake Jeran,RS,So.,"6'0""",2027-01-01
+St. Thomas Aquinas,14,Lennart Elmrich,OPP,Fr.,"6'7""",2027-01-01
+St. Thomas Aquinas,15,David Weiss,MB,Sr.,"6'7""",2027-01-01
+St. Thomas Aquinas,16,Santiago Valença,OH/OPP,Jr.,"6'4""",2027-01-01
+St. Thomas Aquinas,17,Bauer Larson,OPP,R-Jr.,"6'5""",2027-01-01
+St. Thomas Aquinas,18,Alusine Kemokai,MB,Jr.,"6'2""",2027-01-01
+St. Thomas Aquinas,19,Luis Werth,OH,Fr.,"6'3""",2027-01-01
+St. Thomas Aquinas,21,Anthony Fedor,L,Jr.,"6'6""",2027-01-01
+St. Thomas Aquinas,23,Gustavo Reinert,OH,So.,"6'4""",2027-01-01
+St. Thomas Aquinas,24,Bas van Deventer,L,So.,"6'2""",2027-01-01
+St. Thomas Aquinas,25,Pedro Oliveira,MB,So.,"6'6""",2027-01-01
+St. Thomas Aquinas,27,Bruno Carvalho,L,Fr.,"5'7""",2027-01-01
+St. Thomas Aquinas,28,Brandon Fontanez,S,Fr.,"5'11""",2027-01-01
+St. Thomas Aquinas,29,Johannes Sandvik,OH,Fr.,"6'5""",2027-01-01
+St. Thomas Aquinas,30,Flavio Tavares,OPP,Fr.,"6'3""",2027-01-01
+Dominican (NY),1,Ivaylo Todorov,L,Jr.,"5'10""",2027-01-01
+Dominican (NY),2,Shido Amakata,L,So.,"5'8""",2027-01-01
+Dominican (NY),3,Seth Terry,S,R-Fr.,"5'9""",2027-01-01
+Dominican (NY),5,Tobias Marandet,MB,So.,"6'6""",2027-01-01
+Dominican (NY),6,Ayden Shaw,OH,Sr.,"6'5""",2027-01-01
+Dominican (NY),7,Marc Gabriel Callejas,S,Fr.,"6'1""",2027-01-01
+Dominican (NY),8,Gavin Tate,OH,Sr.,"6'5""",2027-01-01
+Dominican (NY),9,Dennis Ancheta,L,Sr.,"5'9""",2027-01-01
+Dominican (NY),10,Jaiden Wilcox,S,Sr.,"6'1""",2027-01-01
+Dominican (NY),11,Jacob Davidson,OPP,Sr.,"6'5""",2027-01-01
+Dominican (NY),14,Phillip Kurisko,OPP,Sr.,"6'1""",2027-01-01
+Dominican (NY),15,Carsen Gore,OPP,R-Jr.,"6'5""",2027-01-01
+Dominican (NY),18,Hunter Paio,MB,Jr.,"6'8""",2027-01-01
+Dominican (NY),22,Phinehas Wiley,OH,Sr.,"6'5""",2027-01-01
+Dominican (NY),23,Tommaso Falchi,MB/OPP,Sr.,"6'6""",2027-01-01
+Dominican (NY),32,Luke Gavin-Ruple,MB,Jr.,"6'10""",2027-01-01
+Dominican (NY),33,Andrew Rose,S,So.,"6'2""",2027-01-01

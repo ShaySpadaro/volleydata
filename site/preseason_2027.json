@@ -1,0 +1,623 @@
+[
+{
+"team": "Hawaii",
+"pts": 1868,
+"matches": 27,
+"w": 24,
+"l": 3,
+"sos": 0.7517,
+"back": 0.8445
+},
+{
+"team": "UCLA",
+"pts": 1823,
+"matches": 26,
+"w": 21,
+"l": 5,
+"sos": 0.7731,
+"back": 0.5069
+},
+{
+"team": "Pepperdine",
+"pts": 1794,
+"matches": 26,
+"w": 20,
+"l": 6,
+"sos": 0.7601,
+"back": 0.6854
+},
+{
+"team": "Ball St.",
+"pts": 1766,
+"matches": 28,
+"w": 23,
+"l": 5,
+"sos": 0.7154,
+"back": 0.5584
+},
+{
+"team": "Long Beach St.",
+"pts": 1738,
+"matches": 27,
+"w": 19,
+"l": 8,
+"sos": 0.7652,
+"back": 0.4902
+},
+{
+"team": "Southern California",
+"pts": 1712,
+"matches": 26,
+"w": 19,
+"l": 7,
+"sos": 0.6858,
+"back": 0.6698
+},
+{
+"team": "BYU",
+"pts": 1671,
+"matches": 26,
+"w": 17,
+"l": 9,
+"sos": 0.7196,
+"back": 0.5666
+},
+{
+"team": "UC Irvine",
+"pts": 1667,
+"matches": 27,
+"w": 16,
+"l": 11,
+"sos": 0.7487,
+"back": 0.5705
+},
+{
+"team": "Penn St.",
+"pts": 1664,
+"matches": 26,
+"w": 19,
+"l": 7,
+"sos": 0.6445,
+"back": 0.758
+},
+{
+"team": "Loyola Chicago",
+"pts": 1654,
+"matches": 27,
+"w": 17,
+"l": 10,
+"sos": 0.7556,
+"back": 0.4154
+},
+{
+"team": "Purdue Fort Wayne",
+"pts": 1635,
+"matches": 25,
+"w": 17,
+"l": 8,
+"sos": 0.6677,
+"back": 0.9795
+},
+{
+"team": "UC Santa Barbara",
+"pts": 1634,
+"matches": 25,
+"w": 13,
+"l": 12,
+"sos": 0.7857,
+"back": 0.8984
+},
+{
+"team": "Lewis",
+"pts": 1584,
+"matches": 27,
+"w": 16,
+"l": 11,
+"sos": 0.697,
+"back": 0.7058
+},
+{
+"team": "NJIT",
+"pts": 1561,
+"matches": 27,
+"w": 19,
+"l": 8,
+"sos": 0.5656,
+"back": 0.992
+},
+{
+"team": "Lindenwood",
+"pts": 1559,
+"matches": 25,
+"w": 13,
+"l": 12,
+"sos": 0.7359,
+"back": 0.6751
+},
+{
+"team": "CSUN",
+"pts": 1553,
+"matches": 27,
+"w": 16,
+"l": 11,
+"sos": 0.629,
+"back": 0.8206
+},
+{
+"team": "Ohio St.",
+"pts": 1547,
+"matches": 25,
+"w": 13,
+"l": 12,
+"sos": 0.7078,
+"back": 0.4936
+},
+{
+"team": "Stanford",
+"pts": 1522,
+"matches": 29,
+"w": 15,
+"l": 14,
+"sos": 0.6364,
+"back": 0.4932
+},
+{
+"team": "Maryville (MO)",
+"pts": 1520,
+"matches": 26,
+"w": 22,
+"l": 4,
+"sos": 0.2858,
+"back": 0.8275
+},
+{
+"team": "CUI",
+"pts": 1501,
+"matches": 26,
+"w": 13,
+"l": 13,
+"sos": 0.6253,
+"back": 0.7742
+},
+{
+"team": "George Mason",
+"pts": 1490,
+"matches": 25,
+"w": 14,
+"l": 11,
+"sos": 0.585,
+"back": 0.7401
+},
+{
+"team": "Rockhurst",
+"pts": 1489,
+"matches": 28,
+"w": 20,
+"l": 8,
+"sos": 0.3754,
+"back": 0.626
+},
+{
+"team": "Charleston (WV)",
+"pts": 1461,
+"matches": 27,
+"w": 17,
+"l": 10,
+"sos": 0.4896,
+"back": 0.604
+},
+{
+"team": "Northern Ky.",
+"pts": 1446,
+"matches": 27,
+"w": 13,
+"l": 14,
+"sos": 0.6132,
+"back": 0.8689
+},
+{
+"team": "Belmont Abbey",
+"pts": 1442,
+"matches": 26,
+"w": 20,
+"l": 6,
+"sos": 0.3147,
+"back": 0.6873
+},
+{
+"team": "Roberts Wesleyan",
+"pts": 1441,
+"matches": 28,
+"w": 20,
+"l": 8,
+"sos": 0.3712,
+"back": 0.8974
+},
+{
+"team": "Missouri S&T",
+"pts": 1415,
+"matches": 27,
+"w": 20,
+"l": 7,
+"sos": 0.3016,
+"back": 0.2826
+},
+{
+"team": "Jessup",
+"pts": 1411,
+"matches": 15,
+"w": null,
+"l": null,
+"sos": null,
+"back": null
+},
+{
+"team": "Catawba",
+"pts": 1409,
+"matches": 27,
+"w": 20,
+"l": 7,
+"sos": 0.2835,
+"back": 0.8024
+},
+{
+"team": "UC San Diego",
+"pts": 1402,
+"matches": 29,
+"w": 10,
+"l": 19,
+"sos": 0.6857,
+"back": 0.0612
+},
+{
+"team": "LIU",
+"pts": 1395,
+"matches": 29,
+"w": 18,
+"l": 11,
+"sos": 0.4,
+"back": 0.587
+},
+{
+"team": "McKendree",
+"pts": 1388,
+"matches": 27,
+"w": 9,
+"l": 18,
+"sos": 0.6888,
+"back": 0.0962
+},
+{
+"team": "UMES",
+"pts": 1386,
+"matches": 30,
+"w": 20,
+"l": 10,
+"sos": 0.328,
+"back": 0.2185
+},
+{
+"team": "Queens (NC)",
+"pts": 1386,
+"matches": 27,
+"w": 8,
+"l": 19,
+"sos": 0.7074,
+"back": 0.8452
+},
+{
+"team": "Vanguard",
+"pts": 1375,
+"matches": 23,
+"w": 10,
+"l": 13,
+"sos": 0.5736,
+"back": 0.5569
+},
+{
+"team": "Mount Olive",
+"pts": 1374,
+"matches": 20,
+"w": 13,
+"l": 7,
+"sos": 0.3154,
+"back": 0.4037
+},
+{
+"team": "Princeton",
+"pts": 1374,
+"matches": 23,
+"w": 9,
+"l": 14,
+"sos": 0.6284,
+"back": 0.5293
+},
+{
+"team": "St. Thomas Aquinas",
+"pts": 1362,
+"matches": 25,
+"w": 17,
+"l": 8,
+"sos": 0.2907,
+"back": 0.4169
+},
+{
+"team": "Manhattan",
+"pts": 1357,
+"matches": 24,
+"w": 14,
+"l": 10,
+"sos": 0.3617,
+"back": 0.8057
+},
+{
+"team": "Menlo",
+"pts": 1344,
+"matches": 21,
+"w": 10,
+"l": 11,
+"sos": 0.4795,
+"back": 0.3793
+},
+{
+"team": "Tusculum",
+"pts": 1333,
+"matches": 25,
+"w": 13,
+"l": 12,
+"sos": 0.4079,
+"back": null
+},
+{
+"team": "Roosevelt",
+"pts": 1326,
+"matches": 25,
+"w": 13,
+"l": 12,
+"sos": 0.4134,
+"back": 0.4398
+},
+{
+"team": "Lincoln Memorial",
+"pts": 1316,
+"matches": 24,
+"w": 13,
+"l": 11,
+"sos": 0.3358,
+"back": 0.2634
+},
+{
+"team": "Fort Valley St.",
+"pts": 1299,
+"matches": 18,
+"w": 12,
+"l": 6,
+"sos": 0.2437,
+"back": null
+},
+{
+"team": "Sacred Heart",
+"pts": 1298,
+"matches": 27,
+"w": 10,
+"l": 17,
+"sos": 0.5243,
+"back": 0.5616
+},
+{
+"team": "FDU",
+"pts": 1294,
+"matches": 26,
+"w": 12,
+"l": 14,
+"sos": 0.3973,
+"back": 0.4846
+},
+{
+"team": "Dominican (NY)",
+"pts": 1261,
+"matches": 18,
+"w": null,
+"l": null,
+"sos": null,
+"back": 0.6875
+},
+{
+"team": "Daemen",
+"pts": 1257,
+"matches": 28,
+"w": 11,
+"l": 17,
+"sos": 0.4405,
+"back": 0.4822
+},
+{
+"team": "Harvard",
+"pts": 1239,
+"matches": 25,
+"w": 5,
+"l": 20,
+"sos": 0.6179,
+"back": 0.5436
+},
+{
+"team": "Barry",
+"pts": 1227,
+"matches": 13,
+"w": 8,
+"l": 5,
+"sos": 0.204,
+"back": 0.1664
+},
+{
+"team": "Merrimack",
+"pts": 1218,
+"matches": 25,
+"w": 10,
+"l": 15,
+"sos": 0.3349,
+"back": 0.548
+},
+{
+"team": "Barton",
+"pts": 1206,
+"matches": 28,
+"w": 13,
+"l": 15,
+"sos": 0.2944,
+"back": 0.874
+},
+{
+"team": "Southwest Baptist",
+"pts": 1200,
+"matches": 25,
+"w": 14,
+"l": 11,
+"sos": 0.2336,
+"back": 0.6939
+},
+{
+"team": "North Greenville",
+"pts": 1200,
+"matches": 25,
+"w": 8,
+"l": 17,
+"sos": 0.4199,
+"back": null
+},
+{
+"team": "Emmanuel (GA)",
+"pts": 1181,
+"matches": 28,
+"w": 10,
+"l": 18,
+"sos": 0.3006,
+"back": 0.4513
+},
+{
+"team": "Quincy",
+"pts": 1177,
+"matches": 29,
+"w": 11,
+"l": 18,
+"sos": 0.4069,
+"back": 0.1487
+},
+{
+"team": "Lees-McRae",
+"pts": 1174,
+"matches": 27,
+"w": 11,
+"l": 16,
+"sos": 0.2665,
+"back": 0.6731
+},
+{
+"team": "Erskine",
+"pts": 1167,
+"matches": 25,
+"w": 10,
+"l": 15,
+"sos": 0.2663,
+"back": 0.3154
+},
+{
+"team": "P.R.-Rio Piedras",
+"pts": 1163,
+"matches": 3,
+"w": null,
+"l": null,
+"sos": null,
+"back": null
+},
+{
+"team": "Central St. (OH)",
+"pts": 1158,
+"matches": 27,
+"w": 11,
+"l": 16,
+"sos": 0.3011,
+"back": null
+},
+{
+"team": "Benedict",
+"pts": 1143,
+"matches": 21,
+"w": 12,
+"l": 9,
+"sos": 0.1411,
+"back": null
+},
+{
+"team": "UC Merced",
+"pts": 1124,
+"matches": 25,
+"w": 5,
+"l": 20,
+"sos": 0.4814,
+"back": 0.4897
+},
+{
+"team": "Jamestown",
+"pts": 1088,
+"matches": 28,
+"w": 8,
+"l": 20,
+"sos": 0.3234,
+"back": null
+},
+{
+"team": "King (TN)",
+"pts": 1077,
+"matches": 26,
+"w": 10,
+"l": 16,
+"sos": 0.1985,
+"back": 0.3872
+},
+{
+"team": "Edward Waters",
+"pts": 1067,
+"matches": 26,
+"w": 9,
+"l": 17,
+"sos": 0.2113,
+"back": 0.4241
+},
+{
+"team": "American Int'l",
+"pts": 1027,
+"matches": 21,
+"w": 4,
+"l": 17,
+"sos": 0.3157,
+"back": null
+},
+{
+"team": "D'Youville",
+"pts": 1023,
+"matches": 27,
+"w": 4,
+"l": 23,
+"sos": 0.3384,
+"back": 0.5956
+},
+{
+"team": "Newberry",
+"pts": 1007,
+"matches": 18,
+"w": 4,
+"l": 14,
+"sos": 0.2934,
+"back": null
+},
+{
+"team": "Kentucky St.",
+"pts": 966,
+"matches": 26,
+"w": 5,
+"l": 21,
+"sos": 0.2704,
+"back": null
+}
+]
