@@ -200,16 +200,76 @@ def same_person(a, b):
     return bool(a and b and a[1] == b[1] and (a[0] == b[0] or a[0][:3] == b[0][:3]))
 
 
-def page_players(raw):
-    """Names from the page's player links. Staff have a different kind of link."""
+# Short and long forms of the same first name, and spellings that schools and the NCAA mix up.
+NICKNAMES = [set(g.split()) for g in (
+    "alex alexander alexandre alejandro", "andrew andy drew", "anthony tony", "ben benjamin benji", "bill billy will william",
+    "bob bobby rob robert", "brad bradley", "cam cameron", "charles charlie chuck", "chris christopher", "dan daniel danny",
+    "dave david", "dom dominic dominick", "ed eddie edward", "eli elijah", "ethan etan", "frank francis", "gabe gabriel",
+    "greg gregory", "jack john johnny", "jake jacob", "james jim jimmy", "jeff jeffrey", "joe joseph joey", "jon jonathan",
+    "josh joshua", "ken kenneth kenny", "lucas luke lukas", "matt matthew", "max maxwell maximilian", "mike michael mikey",
+    "mitch mitchell", "nate nathan nathaniel", "nick nicholas nicolas", "pat patrick", "pete peter", "phil philip phillip",
+    "ray raymond", "sam samuel sammy", "steve steven stephen", "theo theodore", "tim timothy", "tom thomas tommy",
+    "tristan tristen", "ty tyler", "vince vincent", "zach zachary zack zac zak")]
+
+
+def same_first(a, b):
+    return a == b or any(a in g and b in g for g in NICKNAMES)
+
+
+def joined(tokens):
+    """The whole name as one word, so Salva-Torres is Salvatorres and O'Brien is O-Brien."""
+    return "".join(w for w in tokens if w not in SUFFIX)
+
+
+def is_returner(player, listed):
+    """Is a teammate from last season this listed player? Loose, because the two are on the same team."""
+    a, b = slug_parts(player), name_parts(listed)
+    if joined(words(player)) == joined(listed) or same_person(a, b):
+        return True
+    if not a or not b or not (same_first(a[0], b[0]) or a[0][:3] == b[0][:3]):
+        return False
+    return b[1] in words(str(player).replace("-", " "))[1:] or a[1] in listed[1:]     # one of two last names left out
+
+
+def roster_match(team, pages, last, names, known):
+    """(last season's players who are on this team now, how each loosely matched transfer was listed).
+    pages: names on the roster page, last: {team: {player: share}}, known: {team: players already on its roster this season}"""
+    mine = last.get(team, {})
+    found, loose, home = set(), {}, defaultdict(set)
+    for t, d in last.items():
+        for k in d:
+            home[k].add(t)
+    for n in pages:
+        back = {k for k in mine if is_returner(names[k], n)}
+        part = name_parts(n)
+        exact = {k for k in home if k not in mine and (slug_parts(names[k]) == part or joined(words(names[k])) == joined(n))}
+        found |= back | exact
+        if back or exact or not part:
+            continue
+        # A nickname is only trusted for a transfer if one player fits and his old team does not still list him.
+        near = {k for k in home if k not in mine and (slug_parts(names[k]) or ("", ""))[1] == part[1]
+                and same_first(slug_parts(names[k])[0], part[0])}
+        if len(near) == 1 and not any(near <= known.get(t, set()) for t in home[next(iter(near))]):
+            found |= near
+            loose[next(iter(near))] = " ".join(n)
+    return found, loose
+
+
+def page_names(raw):
+    """Names from the page's player links, as tuples of words. Staff have a different kind of link."""
     out = set()
     for slug in re.findall(r"/roster/(?:player/)?([a-z][a-z0-9.'%-]+)(?:/\d+)?/?[\"'?\\]", raw, re.I):
         if slug.lower() not in NOT_PLAYERS:
-            n = name_parts(re.findall("[a-z]+", unicodedata.normalize(
+            n = tuple(re.findall("[a-z]+", unicodedata.normalize(
                 "NFKD", urllib.parse.unquote(slug)).encode("ascii", "ignore").decode().lower().replace("'", "")))
-            if n:
+            if name_parts(n):
                 out.add(n)
     return out
+
+
+def page_players(raw):
+    """First and last names from the page's player links."""
+    return {name_parts(n) for n in page_names(raw)}
 
 
 def slug_parts(player):
@@ -247,7 +307,10 @@ def update_rosters(season, today):
     old = (today - timedelta(days=7)).isoformat()
     prev, names = shares()
     last = {t: d for (s, t), d in prev.items() if s == season - 1}
-    known = [k for d in last.values() for k in d]
+    known = defaultdict(set)
+    for r in rows:
+        if int(r["season"]) == season:
+            known[r["team"]].add(key(r["player"]))
     ok, bad = [], []
     for r in read_csv(D / "roster_pages.csv"):
         t = r["team"]
@@ -260,14 +323,14 @@ def update_rosters(season, today):
             listed = page_players(raw)
             if not 8 <= len(listed) <= 45:
                 raise ValueError(f"found {len(listed)} player links, expected 8 to 45")
-            found = sorted({k for k in known if any(same_person(slug_parts(names[k]), n) for n in listed)
-                            and (k in last.get(t, {}) or slug_parts(names[k]) in listed)})
+            found, loose = roster_match(t, page_names(raw), last, names, known)
+            found = sorted(found)
             if not any(k in last.get(t, {}) for k in found):
                 raise ValueError("no returning players found, page may not be readable")
             rows = [x for x in rows if not (int(x["season"]) == season and x["team"] == t)]
             rows += [dict(season=season, team=t, player=names[k], checked=today.isoformat()) for k in found]
             back = sum(last[t].get(k, 0) for k in found)
-            new = [names[k] for k in found if k not in last[t]]
+            new = [names[k] + (f" (listed as {loose[k]})" if k in loose else "") for k in found if k not in last[t]]
             print(f"  {t}: {len(listed)} listed, {back:.0%} of last year back" + (f", in: {', '.join(new)}" if new else ""))
             ok.append(t)
         except (OSError, ValueError) as e:
@@ -300,11 +363,11 @@ def out_for_season(season, known):
     known, notes = dict(known), []
     for r in rows:
         team, player = (r["team"] or "").strip(), (r["player"] or "").strip()
-        label, who = f"{player} ({team})", slug_parts(player)
+        label, who = f"{player} ({team})", tuple(words(player.replace("-", " ")))
         listed = known.get((season, team))
         hit = [k for k in listed or () if k == key(player)] or [
-            k for k in listed or () if same_person(slug_parts(names.get(k, "")), who)]
-        if any(key(n) == key(player) or same_person(slug_parts(n), who) for n in played[team]):
+            k for k in listed or () if is_returner(names.get(k, ""), who)]
+        if any(key(n) == key(player) or is_returner(n, who) for n in played[team]):
             notes.append(f"{label}: has played in {season}, so nothing was changed")
         elif not listed:
             notes.append(f"{label}: no {season} roster for that team, so nothing was changed. Check the team name")
