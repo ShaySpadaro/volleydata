@@ -1,5 +1,5 @@
 {
- "ran_at": "2027-01-01T04:26-05:00",
+ "ran_at": "2027-01-01T14:51-05:00",
  "date": "2027-01-01",
  "results": [
   "2026-12-31",
@@ -8,5 +8,9 @@
  ],
  "picks_today": 0,
  "new_teams": [],
+ "out_for_season": [
+  "Nathan Flayter (Ohio St.): counted as out, 19% of a team's production in 2026"
+ ],
+ "exhibition_notes": [],
  "yesterday_without_result": []
 }
