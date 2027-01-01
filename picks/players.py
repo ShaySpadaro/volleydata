@@ -283,3 +283,36 @@ def rosters():
     for r in read_csv(D / "rosters.csv"):
         out[int(r["season"]), r["team"]].add(key(r["player"]))
     return dict(out)
+
+
+def out_for_season(season, known):
+    """Rosters without the players in data/out_for_season.csv, and a note on each row for that season.
+    Only for players who miss the whole season. One who has played this season stays in: taking points off
+    for losing a regular midway did not make the 2026 picks better."""
+    rows = [r for r in read_csv(D / "out_for_season.csv") if str(r["season"]).strip() == str(season)]
+    if not rows:
+        return known, []
+    prod, names = shares()
+    played = defaultdict(set)
+    for r in read_csv(D / "boxes.csv"):
+        if r["date"][:4] == str(season):
+            played[r["team"]].add(r["player"])
+    known, notes = dict(known), []
+    for r in rows:
+        team, player = r["team"].strip(), r["player"].strip()
+        label, who = f"{player} ({team})", slug_parts(player)
+        listed = known.get((season, team))
+        hit = [k for k in listed or () if k == key(player)] or [
+            k for k in listed or () if same_person(slug_parts(names.get(k, "")), who)]
+        if any(key(n) == key(player) or same_person(slug_parts(n), who) for n in played[team]):
+            notes.append(f"{label}: has played in {season}, so nothing was changed")
+        elif not listed:
+            notes.append(f"{label}: no {season} roster for that team, so nothing was changed. Check the team name")
+        elif len(hit) != 1:
+            notes.append(f"{label}: " + ("more than one player fits, use the full name" if hit else
+                         f"not on the {season} roster with stats from {season - 1}, so nothing was changed. Check the spelling"))
+        else:
+            known[season, team] = listed - {hit[0]}
+            share = next((d[hit[0]] for (s, t), d in prod.items() if s == season - 1 and hit[0] in d), 0)
+            notes.append(f"{label}: counted as out, {share:.0%} of a team's production in {season - 1}")
+    return known, notes
