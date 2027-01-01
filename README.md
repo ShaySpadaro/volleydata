@@ -38,6 +38,11 @@ A short or long form it doesn't know can be added to `NICKNAMES` in `picks/playe
 `data/full_rosters.csv` has everyone on those pages, freshmen included, with number, position, class and height. It is only
 for showing rosters and never changes a rating.
 
+### Match stats
+`data/player_box.csv` has every player's line and `data/team_box.csv` the team totals for each match, from the NCAA's box scores.
+`data/set_scores.csv` has the points in each set, home team first. All three fill in by themselves the morning after a match.
+They are only for showing matches; a match typed in by hand has none.
+
 ### Out for the season
 Add a row to `data/out_for_season.csv` for a player who will miss the whole season, with the NCAA's short team name:
 

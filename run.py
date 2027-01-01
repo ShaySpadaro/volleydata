@@ -163,7 +163,8 @@ def make():
         for step in (lambda: players.update_boxes(results, today),
                      lambda: players.update_rosters(upcoming, today),
                      lambda: logos.update(data.fetch_day(today)),
-                     lambda: colors.update(results), teamstats.update):
+                     lambda: colors.update(results), teamstats.update,
+                     lambda: players.update_set_scores(results, today)):
             try:
                 step()
             except Exception as e:                      # picks still go out without player data
