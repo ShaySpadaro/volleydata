@@ -129,7 +129,7 @@ def exhibition_notes(day, games):
     day, out = day.isoformat(), []
     for d, pair in exhibitions():
         if d == day and not any({g["home"], g["away"]} == pair for g in games):
-            out += [f"{' and '.join(sorted(pair))} is listed as an exhibition, but the feed has {g['away']} at {g['home']}. "
+            out += [f"{' and '.join(sorted(pair))} are listed as an exhibition, but the feed has {g['away']} at {g['home']}. "
                     "If that is the same match, fix the name in data/exhibitions.csv."
                     for g in games if {g["home"], g["away"]} & pair]
     return out
