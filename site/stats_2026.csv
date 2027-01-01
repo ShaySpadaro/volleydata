@@ -1,0 +1,1234 @@
+team,player,pos,sets,kills,errors,attacks,assists,aces,serve_errors,digs,solos,block_assists
+Ball St.,Braydon Savitski-Lynde,MB,87,126,23,208,22,12,37,15,4,64
+Ball St.,Ryan Louis,OPP,104,331,101,730,18,35,76,115,7,80
+Ball St.,Jacob Surette,MB,72,74,6,115,3,9,49,20,3,55
+Ball St.,Will Patterson,MB,50,69,10,118,8,6,14,12,3,56
+Ball St.,Tyler Windt,OH,60,10,8,30,3,2,9,18,1,1
+Ball St.,Patrick Rogers,OH,104,414,100,786,25,48,95,166,1,60
+Ball St.,Adir Ben Shloosh,L,84,0,0,2,14,0,1,42,0,0
+Ball St.,Griffin Satterfield,S,35,7,3,21,130,3,10,10,0,3
+Ball St.,Wil Basilio,OH,101,205,69,456,25,21,42,147,1,59
+Ball St.,Lucas Machado,S,103,95,18,175,1025,25,57,143,3,72
+UC San Diego,Keegan Cook,L,95,1,0,4,9,0,0,105,0,0
+UC San Diego,Josh Ewert,OH,99,186,85,400,13,34,101,79,0,19
+UC San Diego,John Luers,S,82,20,5,38,741,17,41,100,3,36
+UC San Diego,Tyler Stewart,S,34,2,0,4,1,0,12,5,0,0
+UC San Diego,Luke Chandler,OPP,80,170,70,377,9,14,39,56,2,37
+UC San Diego,Ethan Hornyak,MB,53,0,0,0,0,1,13,4,0,1
+UC San Diego,Evan Boyle,L,101,0,1,3,14,0,0,87,0,0
+UC San Diego,Leo Pravednikov,OH,93,223,101,527,32,26,58,92,2,42
+UC San Diego,Leo Wiemelt,MB,43,39,11,79,2,3,17,12,4,40
+UC San Diego,Peter Selcho,MB,87,99,25,177,11,15,49,20,3,74
+UC San Diego,Sebastiano Sani,OH,100,352,134,754,20,38,119,106,7,47
+Jessup,Riley Petesch,OPP,41,23,16,62,6,2,11,11,0,3
+Jessup,Jan Lopuch,OH,88,243,107,589,32,32,81,96,11,23
+Jessup,Logan Marks,L,82,3,1,7,20,0,3,118,0,0
+Jessup,Clement Osahon Jr.,OPP,89,180,48,324,4,9,67,23,15,59
+Jessup,Jonas Mueller,OH,82,232,99,562,18,13,56,89,3,22
+Jessup,Jacob Knudsen,OH,79,98,69,287,24,9,45,96,2,17
+Jessup,Owen Henning,MB,88,126,29,244,5,8,55,46,7,39
+Jessup,Colin Marks,S,88,38,15,96,809,23,84,139,7,33
+Jessup,Carter Depue,OPP,18,52,23,125,4,3,15,33,1,11
+UC Santa Barbara,Cole Schobel,S,95,87,22,168,864,36,80,158,4,32
+UC Santa Barbara,Ben Pearson,OH,49,82,36,185,8,15,35,59,0,19
+UC Santa Barbara,Dylan Pilkvist,MB,73,47,23,126,6,20,34,43,5,60
+UC Santa Barbara,Mikey Denver,MB,47,31,7,69,4,0,9,15,1,42
+UC Santa Barbara,Owen Loncar,OH,26,20,14,52,0,3,19,6,0,5
+UC Santa Barbara,Ashton Saint,OH,1,0,0,0,0,0,0,0,0,0
+UC Santa Barbara,Ryan Pilkvist,MB,3,3,0,6,0,1,2,0,0,2
+UC Santa Barbara,Andreas Schuetz,OH,7,1,3,6,0,3,2,0,0,2
+UC Santa Barbara,George Bruening,OH,90,331,133,764,18,18,45,105,8,56
+UC Santa Barbara,Joe Wallace,L/DS,76,0,0,3,35,0,0,102,0,0
+UC Santa Barbara,Raglan Kear,OH,5,8,4,16,0,2,6,8,0,2
+Kentucky St.,Jamal Gray,L,76,24,33,121,83,6,9,176,0,3
+Kentucky St.,D'Angelo Coleman,OH,53,29,33,108,6,5,4,48,0,3
+Kentucky St.,Jailen Jones,OH,22,8,8,28,1,1,6,6,0,1
+Kentucky St.,Charles Ababio,OPP,49,145,107,393,9,2,38,74,4,13
+Kentucky St.,Jeramiah Wilmond,S,3,0,0,2,0,0,4,0,1,0
+Kentucky St.,Jamir Patterson,DB,62,127,91,434,12,12,23,62,5,9
+Kentucky St.,Ryker Noteboom,OH,51,83,75,295,17,6,23,63,4,10
+Kentucky St.,Jacob Herman,MB,76,41,26,111,6,2,35,20,4,31
+Kentucky St.,Raider Paja,DB,5,2,0,4,12,0,2,2,0,0
+Kentucky St.,Jackson Moffitt,OH,74,71,61,231,401,21,68,101,3,24
+D'Youville,Dempsey Ptaszkiewicz,MB,49,50,17,112,5,5,26,15,15,22
+D'Youville,Luk Markwardt,OH,47,86,76,279,2,7,44,49,3,10
+D'Youville,Ty Parker,MB,75,136,81,341,3,17,57,47,6,34
+D'Youville,Samuel Pizarro-amaya,OPP,28,42,26,124,2,6,17,32,2,11
+D'Youville,Andrew Haber,S,47,8,7,26,328,5,19,57,2,11
+D'Youville,Skyler Tutor,OH,47,71,57,237,5,12,42,41,2,7
+D'Youville,Jaden Webster,MB,44,39,17,88,3,1,35,11,6,25
+D'Youville,Cleveland Brown Jr,L,73,4,2,19,45,0,0,166,0,0
+D'Youville,Ethan Robinson,OH,68,257,104,600,17,7,39,100,12,32
+D'Youville,Deeraj Varma,OH,39,63,52,198,5,2,21,26,1,4
+D'Youville,Peyton Planz,S,39,15,7,36,259,5,12,44,1,12
+Roberts Wesleyan,Gavin Terp,MB,90,135,41,286,6,13,38,36,5,39
+Roberts Wesleyan,Jordan Hoover,MB,88,194,46,357,4,12,71,34,19,103
+Roberts Wesleyan,Landon Brouwer,S,94,31,11,96,931,26,96,173,6,41
+Roberts Wesleyan,Liam O'Keefe,DB,24,0,0,0,4,0,0,12,0,0
+Roberts Wesleyan,Paul Fillion,OH,79,179,81,421,9,9,49,116,4,37
+Roberts Wesleyan,Ryan DeJohn,OH,96,325,136,794,26,17,52,131,8,39
+Roberts Wesleyan,Jayce Moore,OH,87,198,81,530,8,23,51,107,1,30
+Roberts Wesleyan,Noah Liousfi,MB,23,20,7,42,2,4,18,8,1,20
+Roberts Wesleyan,Kaidan Krchniak,OH,27,13,7,31,1,3,16,10,0,1
+Roberts Wesleyan,Patrick Bodecker,MB,24,24,18,60,2,5,11,20,1,8
+Roberts Wesleyan,Moises Jimenez,L,98,2,2,20,66,0,0,243,0,0
+Roberts Wesleyan,Griffin Monrad,OPP,54,66,31,154,1,12,35,29,1,16
+Ohio St.,Tyler Tharpe,OPP,32,24,10,46,0,0,9,5,0,8
+Ohio St.,Christian Teresi,S,27,3,3,6,11,4,13,2,0,0
+Ohio St.,Owen Pickering,OH,40,54,12,116,13,3,22,40,0,9
+Ohio St.,Daniel Hurley,OH,69,162,56,369,11,31,74,78,3,34
+Ohio St.,Drew Hudson,L,94,0,1,4,69,0,0,197,0,0
+Ohio St.,Daniel Henwood Rodriguez,S,94,41,14,103,940,32,59,136,1,50
+Ohio St.,Shane Wetzel,OPP,84,296,118,635,15,33,70,144,1,40
+Ohio St.,Stanislaw Chacinski,OH,90,264,116,605,32,25,95,111,2,41
+Ohio St.,Aaron Grimm,MB,79,110,19,206,3,6,28,24,4,54
+Ohio St.,Eliel Salva-Torres,MB,90,154,26,256,8,14,77,22,6,88
+Ohio St.,Jack O'Riordan,OH,10,14,9,40,0,2,7,9,1,5
+Ohio St.,Brady Jones,MB,60,35,12,67,2,6,25,9,1,20
+Central St. (OH),Preston Smith,OH,70,97,72,276,9,8,48,73,6,12
+Central St. (OH),Jayden Durrah,OH,34,16,17,58,2,3,24,14,2,1
+Central St. (OH),Bradley Patrick,S,50,8,4,40,317,10,20,40,2,5
+Central St. (OH),Prince Michael Trimuel,MB,45,48,16,98,1,4,39,6,5,26
+Central St. (OH),Benjamin Latham,L,89,1,0,11,62,0,0,262,0,0
+Central St. (OH),Jaedyn Harris,OH,89,258,129,609,9,28,72,82,6,27
+Central St. (OH),Toulmin Williams IV,MB,89,227,116,551,14,30,45,117,5,27
+Central St. (OH),Simon Falayi,MB,85,195,45,339,1,11,80,22,11,42
+Harvard,Zach Berty,OH,79,200,113,546,22,9,59,108,6,23
+Harvard,Brian Thomas,MB,68,96,25,202,0,5,24,16,9,49
+Harvard,Adrian Shevchuk,S,33,16,4,42,230,4,21,57,2,9
+Harvard,Thomas Phung,L,67,0,1,4,37,0,0,114,0,0
+Harvard,Quinn Bishop,OH,74,128,87,379,25,26,71,99,8,23
+Harvard,Owen Woolbert,MB,81,184,72,398,5,17,53,48,9,65
+Harvard,Sawyer Nichols,OH,75,202,102,572,16,17,57,113,3,39
+Harvard,Kai Gan,S,57,16,4,44,399,9,18,64,2,20
+Harvard,Eric Su,L,52,0,0,1,5,0,2,30,0,0
+UC Irvine,Micah Tumas,S,57,14,0,22,66,3,7,10,0,3
+UC Irvine,Micah Goss,MB,115,176,54,338,10,27,62,48,5,75
+UC Irvine,Trevor Clark,MB,109,222,35,369,13,14,68,36,18,88
+UC Irvine,William D'Arcy,OPP,122,347,124,795,12,25,70,125,2,66
+UC Irvine,Andon Kiriakou,OPP,109,121,65,301,26,18,55,148,2,22
+UC Irvine,Aidan Rigg,S,27,7,3,18,79,5,12,12,0,2
+UC Irvine,Andrej Jokanovic,OH,123,419,141,998,46,50,103,183,8,54
+UC Irvine,Aidan Schulten,S,65,8,2,17,108,6,16,18,0,3
+UC Irvine,Cameron Kosty,S,111,64,20,159,965,24,66,118,5,52
+UC Irvine,Shane Aitken,L,112,0,1,8,63,0,0,222,0,0
+UC Irvine,Andreas Brinck,OH,74,103,46,268,14,6,29,61,0,22
+Vanguard,Micah Sybesma,MB,72,113,31,220,3,30,63,35,9,43
+Vanguard,Cole Oliver,OH,88,223,114,522,24,37,76,94,2,26
+Vanguard,Matthew Pimentel,MB,7,7,1,11,0,0,6,1,0,1
+Vanguard,Brock Henderson,S,59,30,11,60,407,4,33,50,4,17
+Vanguard,Logan Freemon,OPP,89,205,90,539,36,22,65,137,6,37
+Vanguard,Grant Veldman,OH,89,245,96,560,13,33,97,132,4,31
+Vanguard,Braddock Duckworth,MB,77,84,34,187,5,2,25,32,8,57
+Vanguard,Koa Laboy,OH,18,10,10,28,2,1,3,6,0,1
+Vanguard,Jenson Wright,L,68,0,1,4,6,0,0,29,0,0
+Vanguard,Grant Dvorak,S,2,0,0,0,0,0,2,0,0,0
+Vanguard,Jacob Bayston,L,82,1,2,4,24,0,0,131,0,0
+Rockhurst,Lucas Tran,OPP,66,199,88,469,6,19,53,69,3,32
+Rockhurst,Tyler Zippay,S,76,11,8,39,734,42,49,93,3,19
+Rockhurst,Shay Spadaro,OH,98,306,135,701,42,48,90,160,2,43
+Rockhurst,Will Sutphen,MB,57,107,63,265,4,14,21,54,5,22
+Rockhurst,Nathan Jacques,S,42,13,8,37,283,12,25,31,3,15
+Rockhurst,Ryan Collins,L,93,3,1,8,21,0,2,152,0,0
+Rockhurst,Jackson Daugherty,L,56,0,1,2,5,0,0,43,0,0
+Rockhurst,Trent Massey,OH,62,70,28,179,11,7,12,70,3,10
+Rockhurst,Aron DeRoy,MB,98,165,31,278,5,6,16,56,13,69
+Rockhurst,Wesley Yusk,MB,95,133,26,252,5,15,47,18,16,72
+CSUN,Joao Favarim,MB,48,55,16,107,2,2,11,11,1,38
+CSUN,Braden Pool-Harris,L,34,0,0,0,10,0,0,42,0,0
+CSUN,Grayson Albers,OH,74,122,18,199,5,15,58,30,5,40
+CSUN,Chris Karnezis,L,73,0,0,1,37,0,0,94,0,0
+CSUN,Shane Nhem,OPP,73,87,21,159,5,2,24,20,3,53
+CSUN,Owen Douphner,S,96,71,22,167,904,21,86,119,6,56
+CSUN,Joao Avila,OH,82,103,55,246,49,11,46,133,2,25
+CSUN,Jalen Phillips,OPP,79,312,106,658,12,18,81,82,7,38
+CSUN,Hank Kaufman,OH,57,115,48,276,17,6,16,54,2,17
+CSUN,Boaz Serson,OH,52,10,6,20,2,6,20,8,0,1
+Maryville (MO),Luke Martinez,MB,46,68,22,134,6,4,31,13,7,34
+Maryville (MO),Tristan Benbow,MB,48,76,19,157,8,8,32,15,4,23
+Maryville (MO),AJ Robateau,MB,83,150,28,260,6,2,14,33,17,50
+Maryville (MO),Ethan Tran,OPP,74,7,4,20,86,2,18,51,0,3
+Maryville (MO),Makai Nzioki,OPP,33,63,38,143,2,6,25,23,0,17
+Maryville (MO),Zac Clark,L,82,2,2,8,24,0,0,186,0,0
+Maryville (MO),Jake Usher,S,87,72,23,176,788,21,76,142,5,27
+Maryville (MO),Makai Scott,OH,86,330,125,706,43,18,21,147,3,24
+Maryville (MO),Aiden Whitemountain,L,16,34,18,85,4,3,13,25,0,3
+Maryville (MO),Peter Soczewka,OH,33,38,18,91,3,3,11,13,0,4
+Maryville (MO),Jayden Rookhuyzen,OH,60,96,51,264,13,4,9,86,1,27
+Hawaii,Tread Rosenthal,S,111,98,22,187,1196,36,85,163,13,77
+Hawaii,Kristian Titriyski,OPP,68,267,111,530,8,18,55,77,3,40
+Hawaii,Finn Kearney,OH,111,38,8,75,10,13,32,25,0,3
+Hawaii,Trevell Jordan,MB,87,118,20,191,5,0,9,18,8,61
+Hawaii,Louis Sakanoko,OH,112,357,106,720,62,34,97,149,5,63
+Hawaii,Quintin Greenidge,L,113,3,1,4,49,0,0,234,0,0
+Hawaii,Adrien Roure,OH,110,322,104,707,53,43,91,151,2,56
+Hawaii,Justin Todd,OH,94,119,35,207,4,29,62,40,9,90
+Hawaii,Kainoa Wade,OPP,114,218,47,416,11,28,56,90,4,30
+Loyola Chicago,Brad Bell,MB,60,58,21,119,3,2,15,13,3,43
+Loyola Chicago,Daniel Fabikovic,OH,100,279,98,644,31,20,42,136,3,63
+Loyola Chicago,Aidan Klein,MB,99,207,36,316,3,28,85,21,11,90
+Loyola Chicago,Lukas Anderson,OPP,97,5,4,11,1,14,31,10,0,1
+Loyola Chicago,JJ Sowa,L,101,0,0,6,57,0,0,186,0,0
+Loyola Chicago,Jake Read,OH,41,39,13,115,5,2,18,30,3,11
+Loyola Chicago,Bryce Robbins,OH,42,42,11,87,2,3,10,9,1,9
+Loyola Chicago,Ayden DesLauriers,OH,81,0,0,0,0,3,29,6,0,0
+Loyola Chicago,Ryan McElligott,S,66,31,11,70,692,27,68,84,1,39
+Loyola Chicago,Wil Hatch,MB,8,1,0,1,0,0,0,0,0,1
+Loyola Chicago,Aleksandar Sosa,OPP,52,223,71,465,8,15,56,49,0,26
+Harvard,Kailan Gan,S,8,5,1,14,49,1,4,7,1,2
+Harvard,Oliver Doty,MB,34,22,11,64,4,7,7,12,2,24
+NJIT,Daniel Latkowski,MB,91,135,29,252,3,14,74,15,11,84
+NJIT,Adam Uryniuk,S,50,5,1,13,72,5,22,20,0,3
+NJIT,Bruno Figueiredo,S,88,28,10,62,864,11,22,132,2,42
+NJIT,Andre Aleixo,OH,94,264,123,636,25,32,63,146,7,40
+NJIT,Harrison Girard,OH,59,13,20,67,7,5,19,26,0,11
+NJIT,Alexander Heins,MB,10,8,2,21,0,0,1,1,2,9
+NJIT,Diego Lopez,OH,94,1,0,6,67,0,0,173,0,0
+NJIT,Parker Moorhead,OH,60,123,55,294,7,12,33,71,2,16
+NJIT,Ron Tidhar,L,47,0,0,0,8,0,0,22,0,1
+NJIT,Gustavo Chrcanovic,OH,33,41,21,97,4,8,21,29,1,9
+NJIT,Wiktor Nowak,MB,91,372,148,818,6,22,75,112,6,53
+NJIT,Andrew Fedmasu,MB,6,3,6,11,0,0,4,3,1,0
+Missouri S&T,Nate Meyer,OH,83,300,66,618,17,24,56,142,10,45
+Missouri S&T,Camden Seaver,OH,45,89,28,191,3,5,32,63,1,11
+Missouri S&T,Zachary Carff,OH,49,70,28,206,4,9,23,72,2,15
+Missouri S&T,Aaron Sallade,OPP,80,270,87,601,4,14,44,124,5,47
+Missouri S&T,Grant Edmonds,S,80,8,7,35,847,13,58,115,4,30
+Missouri S&T,Caleb Rohlwing,MB,78,127,20,219,3,16,49,23,10,69
+Missouri S&T,Aris Maurukas,OH,41,4,0,5,0,1,15,1,0,1
+Missouri S&T,Tyler Johnwick,MB,79,141,16,241,7,11,19,41,8,53
+Missouri S&T,Bartosz Chmielewski,L,82,2,0,2,35,0,0,186,0,0
+CUI,Connor Orrock,S,59,3,1,9,107,5,23,21,0,4
+CUI,David Mansilla,OPP,18,35,13,87,1,1,6,18,0,6
+CUI,Paul Schulteis,MB,74,106,31,209,8,28,55,30,4,40
+CUI,Joseph Nunez,L,76,0,0,0,16,0,0,106,0,0
+CUI,Aidan Case,S,46,5,2,12,229,2,8,28,3,15
+CUI,Logan Whitaker,OH,58,162,95,405,7,23,60,60,4,15
+CUI,Nathan Habermas,MB,78,80,24,163,5,12,40,20,7,44
+CUI,Kai Vogel,OH,57,52,25,136,7,16,36,37,0,2
+CUI,Christian Galoppo,OPP,75,218,84,519,26,11,75,97,3,26
+CUI,Ties Cornelissen,OH,49,128,53,293,14,10,24,61,4,16
+Rockhurst,Bailey McCue,L,45,0,0,1,1,2,3,13,0,0
+Rockhurst,Quentin Huhman,OH,67,179,57,365,13,17,45,77,2,27
+Penn St.,Carter Dittman,OH,25,19,11,52,5,1,8,21,1,4
+Penn St.,Jaxon Herr,S,71,13,7,39,468,3,13,75,1,31
+Penn St.,Ryan Merk,L,111,1,0,6,66,0,0,234,0,0
+Penn St.,Miller Trubey,OPP,16,27,12,69,1,3,10,18,0,4
+Penn St.,Owen Rose,MB,110,142,41,258,12,33,92,41,24,132
+Penn St.,Jaidyn Bethel,OH,54,75,34,187,4,3,24,41,2,28
+Penn St.,Gaige Gabriel,MB,111,145,44,278,10,26,100,40,5,91
+Penn St.,Sean Harvey,OH,108,388,123,806,36,26,41,153,10,68
+Penn St.,Matthew Luoma,OH,85,197,100,471,12,15,40,91,1,48
+Penn St.,Michael Schwob,S,96,17,9,37,571,18,46,87,1,35
+Mount Olive,Jackson Lahey,S,83,37,19,109,754,29,61,147,5,47
+Mount Olive,Jake Bedoya,MB,56,55,20,114,3,6,29,22,3,49
+Mount Olive,Christos Savvidis,OPP,52,48,36,174,8,3,8,54,1,24
+Mount Olive,Maksim Kazanov,MB,79,122,32,243,10,9,22,37,12,70
+Mount Olive,Luca Colombo,L,85,2,0,9,52,1,0,234,0,0
+Mount Olive,Lucas Olszewski,OPP,40,18,9,40,1,4,23,16,0,3
+Mount Olive,Brooks Ignosci,OH,79,205,104,531,12,13,41,117,10,31
+Mount Olive,Kory Grant,OPP,86,275,97,706,12,28,43,152,4,38
+Mount Olive,Matthew Ekberg,OPP,80,197,71,456,6,21,60,67,16,50
+Lincoln Memorial,Zachary Zian,L,75,1,0,6,23,0,0,142,0,0
+Lincoln Memorial,Tyler Hamm,L,37,0,0,2,0,0,0,17,0,0
+Lincoln Memorial,George Stevens,OH,43,92,36,230,10,9,21,45,0,18
+Lincoln Memorial,Axel van Baars,OH,69,213,82,458,21,21,56,123,1,25
+Lincoln Memorial,Colton Mendez,OH,30,56,34,151,8,5,15,37,2,10
+Lincoln Memorial,Johan Negron,OPP,58,191,75,461,8,7,35,84,2,35
+Lincoln Memorial,Roman Mahlerwein,S,28,14,2,29,257,3,14,42,0,6
+Lincoln Memorial,Relja Milosavljevic,MB,73,111,28,217,11,10,56,47,5,58
+Lincoln Memorial,Oisin Walsh,MB,67,74,23,151,7,3,27,17,10,54
+King (TN),Joao Pedro Ribeiro,S,72,24,17,121,605,5,54,129,5,21
+King (TN),Javier Saldivar,L,82,0,2,22,30,0,0,206,0,0
+King (TN),Braxton Chipley,OH,65,1,1,3,4,0,1,41,0,0
+King (TN),Kellen Woolm,MB,75,104,54,244,3,14,53,21,13,35
+King (TN),Alessandro Fermani,OH,78,165,109,502,17,7,51,138,3,15
+King (TN),Carson Pliapol,OH,79,260,142,622,10,17,60,147,8,25
+King (TN),Colton Bueter,OH,72,129,105,533,14,10,41,120,3,14
+King (TN),Trent Benedict,MB,38,39,13,97,0,9,18,21,6,16
+King (TN),Tristan Brassington,S,68,31,30,110,239,9,39,45,1,10
+King (TN),Colin Dargan,OPP,23,34,23,99,3,4,17,22,1,1
+King (TN),Dalton Claiborne,OH,90,148,60,360,8,6,32,68,7,50
+UC Santa Barbara,Ethan Saint,OH,66,187,105,464,9,6,50,84,0,46
+UC Santa Barbara,Jason Walmer,S,65,0,1,7,28,0,0,73,0,0
+UC Santa Barbara,Josh Aruya,MB,68,100,25,176,3,13,45,17,4,58
+UC Santa Barbara,Riggs Guy,OH,91,233,111,607,37,24,60,138,0,42
+Maryville (MO),Ezra Maupin,MB,9,15,2,27,0,1,3,2,2,4
+Maryville (MO),Tyler Sobieralski,OH,53,1,2,4,0,2,13,4,0,0
+Maryville (MO),Alex Engles,L/DS,39,0,0,3,0,0,0,4,0,0
+Maryville (MO),Georgios Kouvaras,OH,8,6,4,14,0,3,1,2,0,1
+Menlo,Xavier Cordova,S,39,76,51,219,27,7,22,49,1,19
+Menlo,Danny Smithers,L,66,0,1,1,18,0,1,112,0,0
+Menlo,Gavin Gonzalez,L,18,11,9,35,0,4,8,14,0,1
+Menlo,Joshua Friedman,S,57,9,14,59,421,11,35,81,2,17
+Menlo,Garrett Hockman,MB,67,60,32,136,12,6,29,23,9,45
+Menlo,Keau Thompson,OPP,45,82,60,227,11,4,10,50,0,8
+Menlo,Ty Carson,OH,13,28,22,83,3,3,8,25,0,7
+Menlo,Mark Ensalaco,OPP,49,86,54,274,8,10,18,42,0,16
+Menlo,Gabriel Ocasio Lopez,S,35,1,2,12,185,2,21,23,1,7
+Menlo,Max Jarrett,MB,46,65,44,155,0,1,12,25,5,32
+Lewis,Gavin Deep,OH,14,0,0,0,0,0,4,4,0,0
+Lewis,Cameron Hoying,S,107,311,130,681,99,39,73,158,8,66
+Lewis,Frederick Krueger-Beer,MB,79,100,22,178,4,5,30,21,8,58
+Lewis,Oguzhan Oguz,OPP,21,75,21,176,3,6,15,19,0,19
+Lewis,Shawn Baggs,MB,90,96,35,197,3,11,33,33,10,96
+Lewis,Diego Estrada,S,101,28,9,79,930,20,53,125,7,30
+Lewis,Daniel Haber,OH,107,320,104,756,37,48,86,136,6,67
+Lewis,Tyler Walenga,OH,95,2,1,6,3,7,12,10,0,0
+Lewis,Nico Paula,L,108,0,1,8,29,0,0,264,0,0
+Lewis,Josh Weyerhaeuser,OPP,34,40,6,60,1,4,8,9,2,20
+Lewis,Deyan Todorov,OH,72,170,61,418,8,11,51,76,4,41
+Pepperdine,Noe Matthey,MB,71,86,10,121,2,5,17,27,7,59
+Pepperdine,Andrej Polomac,S,110,36,16,111,1158,40,90,163,2,39
+Pepperdine,Jacob Reilly,L,112,1,1,9,72,0,0,184,0,1
+Pepperdine,Cole Hartke,OH,105,452,122,937,9,49,99,133,17,68
+Pepperdine,Grant Lamoureux,OH,55,111,30,224,6,27,35,49,1,24
+Pepperdine,Ryan Barnett,OH,106,339,87,680,30,38,104,119,2,54
+Pepperdine,Zach Chapin,L,68,0,0,0,2,6,20,7,0,0
+Pepperdine,Aidan Tune,OH,81,14,0,21,4,9,11,13,0,0
+Pepperdine,James Eadie,MB,107,123,19,212,11,5,17,41,10,97
+Pepperdine,Ford Harman,L,69,10,4,26,8,0,5,32,0,1
+St. Thomas Aquinas,Lourenco Dias,OH,7,0,2,4,1,1,3,1,0,0
+St. Thomas Aquinas,Gustavo Reinert,OH,26,6,8,19,0,0,4,20,0,1
+St. Thomas Aquinas,Alan Santiago,OH,57,76,39,187,4,7,13,41,1,26
+St. Thomas Aquinas,David Weiss,MB,83,76,35,188,7,19,48,29,5,87
+St. Thomas Aquinas,Santiago Valenca,OH,53,73,43,155,5,6,38,42,0,13
+St. Thomas Aquinas,Arlo Lindkvist,S,25,0,0,0,21,3,5,6,0,0
+St. Thomas Aquinas,Ylan Tapper,OH,30,52,38,137,4,4,20,33,0,10
+St. Thomas Aquinas,Ivaylo Todorov,L,86,2,0,7,53,0,0,146,0,0
+St. Thomas Aquinas,Marcus Franck,S,86,40,12,88,713,14,51,131,5,25
+St. Thomas Aquinas,Jakob Schwarz,OPP,79,192,106,477,14,18,39,98,1,30
+St. Thomas Aquinas,Kyran Versteegen,OH,84,344,134,795,30,16,48,98,5,59
+St. Thomas Aquinas,Luis Grath,MB,83,139,34,235,8,12,63,37,7,49
+BYU,Connor Oldani,OH,112,346,91,774,13,26,80,129,8,73
+BYU,Gavin Chambers,MB,110,108,31,184,1,9,19,24,13,89
+BYU,Trent Moser,OH,104,331,119,647,17,14,101,97,6,66
+BYU,Ian Little,OPP,36,24,12,57,3,6,15,15,0,8
+BYU,AJ Cottle,MB,90,157,30,256,3,6,35,28,9,88
+BYU,Teilon-Jonathan Tufuga,OH,104,211,84,461,21,40,55,89,4,24
+BYU,Tyler Herget,S,108,21,17,74,1100,23,67,162,2,40
+BYU,Trevor Herget,OH,86,144,57,300,9,18,54,61,0,26
+BYU,Jackson Fife,L,106,2,1,7,59,0,0,173,0,0
+Long Beach St.,Daniil Hershtynovich,OPP,72,138,38,315,7,20,56,65,1,42
+Long Beach St.,Alex Kandev,OH,73,161,70,355,13,37,53,66,3,43
+Long Beach St.,Connor Bloom,OH,77,126,35,273,12,10,27,63,1,22
+Long Beach St.,Kellen Larson,L,108,0,1,3,39,0,0,191,0,2
+Long Beach St.,Ben Braun,MB,84,113,20,184,8,10,13,27,6,84
+Long Beach St.,Jake Pazanti,S,94,41,16,79,865,20,56,135,3,34
+Long Beach St.,Jackson Cryst,MB,108,149,28,234,4,50,111,24,9,109
+Long Beach St.,Wojciech Gajek,OPP,78,215,83,417,4,36,74,70,1,49
+Long Beach St.,Skyler Varga,OH,104,333,101,724,52,49,94,136,6,71
+Lindenwood,Caden Whiteside,OH,95,228,101,511,9,20,94,90,5,18
+Lindenwood,Amir Grant,MB,90,155,29,267,8,9,32,31,19,55
+Lindenwood,Owen Walsh,MB,88,154,36,274,14,29,70,38,12,34
+Lindenwood,Luke Kraft,OPP,85,266,106,585,7,41,88,99,4,29
+Lindenwood,Brendan Louthain,OH,73,215,97,433,12,38,80,79,3,35
+Lindenwood,Lincoln Geist,L,95,1,2,3,70,0,0,174,0,0
+Lindenwood,Zach Solomon,S,91,29,21,97,917,54,89,141,5,24
+UC San Diego,Will Bartelt,OH,3,1,1,3,0,0,0,0,0,0
+UC San Diego,Jim Garrison,MB,90,127,15,207,3,6,38,24,7,68
+UC San Diego,Cameron Wurl,S,72,19,7,40,345,7,17,47,3,27
+UC San Diego,Aidan Powell,OH,27,6,3,12,0,0,8,8,0,2
+Daemen,Aidan White,OH,77,157,74,397,14,13,25,65,7,20
+Daemen,Patrick Mullen,MB,91,334,146,806,15,35,99,131,4,42
+Daemen,Billy Wieberg,OH,93,246,126,606,20,37,75,134,7,32
+Daemen,Maverick O'Neil,MB,96,134,53,252,11,5,45,39,30,68
+Daemen,Jake Basinski,OH,18,0,0,0,0,1,7,1,0,0
+Daemen,Jariel Giraud,S,93,22,8,86,849,15,57,150,3,38
+Daemen,Peter Leicht,OH,93,116,36,239,9,19,67,21,13,65
+Daemen,Johnaustin Bly,OH,87,51,37,140,22,12,26,61,1,5
+Daemen,Jack Rooney,OH,17,21,16,62,3,3,12,11,0,2
+Daemen,Kyle Zelasko,DB,93,0,1,14,54,0,0,204,0,0
+UCLA,Cameron Thorne,MB,104,208,46,318,7,18,69,36,10,85
+UCLA,David Decker,OPP,108,267,86,535,11,54,112,117,3,62
+UCLA,Sean Kelly,OH,110,396,96,753,30,39,80,150,5,57
+UCLA,Trent Taliaferro,S,70,3,1,6,43,4,32,10,0,2
+UCLA,Micah Wong Diallo,MB,93,147,32,230,9,12,20,37,7,71
+UCLA,Andrew Rowan,S,109,36,9,66,1239,57,124,123,3,53
+UCLA,Chris Connelly,L,109,0,2,4,40,0,0,193,0,0
+UCLA,Zach Rama,OH,106,386,119,803,45,18,74,130,5,46
+McKendree,Rolen Lively,MB,107,187,28,349,3,16,49,33,10,85
+McKendree,Nathan Flayter,S,107,79,29,234,1081,35,108,227,8,40
+McKendree,Bryce Wetjen,OH,107,375,165,813,11,36,112,170,7,71
+McKendree,Sam Hoskin,OH,100,301,76,721,26,25,54,166,3,37
+McKendree,Will Klimek,MB,105,85,34,214,6,11,40,19,9,71
+McKendree,Yadiel Diaz,L/DS,107,0,1,6,77,0,0,196,0,0
+McKendree,Jack Morikawa,S,98,1,0,1,11,3,16,7,0,0
+McKendree,Boone Felts,OH,85,36,20,85,5,10,32,39,2,3
+McKendree,Tyler Tripp,L,97,243,85,616,30,23,78,173,1,49
+McKendree,Antonio Medina,L,16,0,0,0,0,0,0,0,0,0
+Kentucky St.,Jeramiah Miko Wilmond,MB,56,34,19,87,4,1,31,19,1,23
+Hawaii,Ofeck Hazan,MB,68,59,10,102,6,4,5,25,10,52
+Purdue Fort Wayne,Hunter Hopkins,S,86,26,9,71,853,4,28,127,2,32
+Purdue Fort Wayne,Andrew Mayer,L,90,0,1,4,31,1,2,149,0,0
+Purdue Fort Wayne,Vincent Spadoni,OH,24,44,24,95,7,9,19,23,0,3
+Purdue Fort Wayne,Kaden Fosdick,MB,71,65,20,137,4,18,55,30,5,47
+Purdue Fort Wayne,Raul Papaleo Jr.,L,25,0,0,0,0,0,2,15,0,0
+Purdue Fort Wayne,Logan Muir,OPP,73,268,103,558,12,35,100,83,5,44
+Purdue Fort Wayne,Brody McAfee,MB,52,91,13,161,3,6,28,16,2,33
+Purdue Fort Wayne,Owen Banner,OPP,78,214,89,473,18,17,73,83,5,39
+Missouri S&T,Owen Price,L,50,1,1,2,3,0,0,14,0,0
+North Greenville,Nick Tangney,OH,49,26,5,59,1,2,3,15,1,4
+North Greenville,Scottee McDaniel,L,86,6,2,23,23,0,2,105,0,1
+North Greenville,Logan Taylor,S,2,0,0,3,19,0,3,5,0,1
+North Greenville,Andrew Copp,S,88,35,21,115,840,6,35,131,7,29
+North Greenville,Yoriano Velez Vega,OH,88,297,146,705,15,28,75,158,9,50
+North Greenville,Thomas Roper,OH,84,193,89,557,23,8,50,150,2,21
+North Greenville,Corey Long,OH,28,4,3,11,0,3,7,3,0,0
+North Greenville,Logan Keothavy,OH,90,219,90,600,23,27,70,161,11,27
+North Greenville,Connor Kemp,L/DS,84,0,1,5,20,0,0,134,0,0
+North Greenville,Landon Richter,MB,85,152,59,320,7,7,32,21,16,72
+North Greenville,Jacob Koch,MB,83,85,26,189,3,1,10,40,19,42
+Roberts Wesleyan,Connor Latta,OH,18,23,15,65,1,0,11,7,1,8
+Roberts Wesleyan,Andrew Howe,S,29,2,1,9,75,8,15,17,1,5
+D'Youville,Isaiah Tinsley,OH,13,7,14,50,3,3,13,12,0,2
+D'Youville,Andrew Vensko,S,21,1,3,8,77,0,17,14,0,3
+Manhattan,Chase Marston,OPP,10,15,11,37,0,2,7,7,0,6
+Manhattan,Utpal Chand,L,36,0,0,0,5,0,0,43,0,0
+Manhattan,Drew Blonski,S,91,61,15,126,875,16,40,119,3,40
+Manhattan,Kasen Owens,OH,89,224,87,586,28,26,57,113,6,21
+Manhattan,Kai Patchell,OH,88,185,96,466,11,9,58,76,8,53
+Manhattan,Max Larcheid,MB,68,97,25,186,4,9,27,37,7,51
+Manhattan,Logan Mainka,OH,72,0,0,1,7,0,1,31,0,0
+Manhattan,Blake Perkins,OPP,33,62,25,153,3,9,22,31,0,14
+Manhattan,Wojtek Nowak,OH,83,206,87,488,38,31,52,142,7,32
+Manhattan,Sam Morreale,OH,53,57,35,141,4,6,19,33,2,7
+George Mason,Stef Kins,L,105,0,1,8,28,0,0,113,0,0
+George Mason,Hayden Karpinski,OH,11,24,15,51,1,1,9,10,0,3
+George Mason,Derek Nagel,OPP,34,0,0,0,0,2,10,2,0,0
+George Mason,Georgi Zahariev,S,101,69,11,136,971,24,71,152,7,53
+George Mason,Liam French,OH,5,15,5,28,2,1,8,4,0,0
+George Mason,Jackson Herbert,OPP,82,156,68,383,14,17,52,143,1,25
+George Mason,Alexander Lillie,MB,100,166,48,299,11,15,56,26,17,84
+George Mason,Sebastian Sanchez,OH,18,43,29,95,0,5,14,19,1,4
+George Mason,Gabe Metcalf,S,17,4,0,15,111,0,8,19,0,2
+George Mason,Robby Nardoni,L,97,0,0,7,32,0,0,143,0,0
+George Mason,Brady Ruth,MB,7,6,3,14,0,0,3,1,0,2
+George Mason,Robert Evangelista,OH,103,285,127,684,23,12,71,126,2,47
+George Mason,Elijah Lazor,MB,97,105,29,211,11,7,19,25,12,67
+Catawba,Ryan Ferguson,S,26,0,1,4,57,1,6,11,0,1
+Catawba,Max Adkisson,L,98,2,0,6,59,0,0,218,0,0
+Catawba,Kristian Smith,S,72,22,13,65,701,24,62,118,1,39
+Catawba,John Clinton,OH,78,112,53,319,9,17,52,101,4,30
+Catawba,Logan Neitzel,MB,95,138,38,278,7,11,14,44,11,77
+Catawba,Anders Christianson,OH,102,234,129,616,7,15,66,130,0,58
+Catawba,John Cordray,OH,14,45,14,121,2,1,6,18,0,6
+Catawba,Justin Arrowood,OH,102,397,200,938,20,35,93,169,7,51
+Catawba,Kekona Ulu,OH,40,55,40,148,4,6,24,31,0,14
+Catawba,Wyatt Eastin,MB,98,145,46,282,8,12,31,40,10,73
+Vanguard,Colin Such,MB,3,3,4,11,0,1,4,4,0,0
+Vanguard,Willy Wang,S,52,10,2,27,364,9,25,56,1,11
+Lindenwood,Nick Dvorak,MB,9,11,4,26,1,4,6,2,1,3
+Lindenwood,Brendan Schoeberl,L,63,0,0,0,2,0,3,4,0,0
+Ball St.,Jason Harris,OH,20,24,13,44,2,2,9,6,0,2
+Queens (NC),Chance Shampine,OH,81,175,95,492,22,22,61,130,3,16
+Queens (NC),Caden Ledbetter,MB,49,59,20,136,3,0,17,11,2,17
+Queens (NC),Carson Strawbridge,OH,50,30,18,104,6,4,23,18,0,7
+Queens (NC),Connor Dell,OPP,53,76,57,236,5,4,21,58,2,11
+Queens (NC),Reed Shuey,MB,61,91,25,167,4,5,26,31,11,33
+Queens (NC),Torin Stewart,L/DS,51,0,0,1,7,0,2,36,0,0
+Queens (NC),Jack Anderson,S,76,8,2,15,66,6,26,18,0,2
+Queens (NC),Casey Maas,OH,92,276,111,713,12,13,58,116,4,22
+Queens (NC),Kaden Saurer,OH,63,154,63,401,14,19,41,107,6,22
+Queens (NC),Chris Peters,OH,74,1,0,5,19,0,1,45,0,1
+Queens (NC),Caleb Williams,OPP,40,17,4,31,169,8,26,35,1,2
+Queens (NC),Britton Skousen,L/DS,94,0,0,3,20,0,1,103,0,0
+Queens (NC),Nathan Vaupel,MB,50,78,19,134,1,6,16,13,11,30
+Queens (NC),Charlie Podgorny,S,74,24,13,64,610,6,46,114,9,22
+Tusculum,Adam Svendsen,OH,49,108,62,274,8,7,36,56,4,22
+Tusculum,Brody Morrison,S,12,4,0,5,60,3,2,10,0,7
+Tusculum,Morgan Makovec,MB,86,215,24,355,10,27,77,36,17,68
+Tusculum,Reef Mathis,OH,79,246,110,588,17,10,26,97,18,25
+Tusculum,Aiden Roper,OH,85,184,86,470,16,13,56,130,15,28
+Tusculum,Riley Wisniakowski,S,89,45,15,102,813,27,50,162,8,39
+Tusculum,Ty Keeble,L,81,0,0,5,22,0,0,68,0,0
+Tusculum,Caleb Hammann,MB,85,59,18,132,8,10,29,34,16,64
+Tusculum,Cooper Sadleir,OH,20,30,18,84,1,1,13,18,2,15
+Tusculum,Patrick Gresham,L,77,0,0,7,26,0,1,109,0,0
+Merrimack,Kyle Standage,L,73,1,1,21,36,0,0,193,0,0
+Merrimack,Reece Lindstrom,S,64,43,3,94,569,14,28,98,3,25
+Merrimack,Max Tkachev,OH,70,189,97,550,14,21,51,106,3,17
+Merrimack,Kyle Wagner,L,31,0,0,1,3,2,1,32,0,0
+Merrimack,Blake Taschner,S,73,101,73,304,114,13,39,142,2,30
+Merrimack,Dallas Birkenbeuel,OH,76,275,147,694,7,25,83,128,3,21
+Merrimack,Jack Johnson,MB,71,58,30,161,13,12,46,56,2,42
+Merrimack,Nathaniel Venegas,MB,35,34,13,80,1,2,15,8,1,19
+Dominican (NY),Luke Gavin-Ruple,MB,27,19,10,43,1,3,10,3,5,16
+Dominican (NY),Carsen Gore,OPP,38,4,7,30,0,5,17,10,1,0
+Dominican (NY),Phinehas Wiley,OH,47,164,64,393,7,11,24,73,1,18
+Dominican (NY),Alejandro Miranda,L,52,1,0,6,18,0,0,105,0,0
+Dominican (NY),Tommaso Falchi,MB,51,90,31,239,8,7,19,55,4,27
+Dominican (NY),Seth Terry,S,45,5,4,32,359,4,26,70,0,6
+Dominican (NY),Ayden Shaw,OH,52,121,89,355,6,13,38,94,3,11
+Dominican (NY),Jackson Shaw,OH,34,64,38,184,4,4,12,40,3,11
+Kentucky St.,Aiden Anestor,MB,5,0,0,1,6,0,2,5,0,2
+Kentucky St.,Jalen Finch,MB,19,3,1,11,0,1,7,4,2,9
+CSUN,Noah Douphner,OH,58,92,46,203,8,7,28,35,2,15
+CSUN,Nir Eitan,MB,6,7,0,10,1,1,3,0,0,4
+CSUN,Logan Spencer,S,4,2,0,3,20,0,2,2,0,3
+CSUN,Santiago Mendoza,OH,5,5,2,11,1,1,2,3,0,0
+CSUN,Niall Finnegan,MB,8,7,0,9,1,0,1,1,0,2
+CSUN,Jordan Lucas,OH,63,149,65,342,17,8,22,74,1,16
+Southern California,Thiago Zamprogno,MB,48,58,7,88,3,3,11,11,3,22
+Southern California,Kahale Clini,OH,21,17,11,35,8,4,11,17,0,8
+Southern California,Eamon Rigdon,OPP,10,0,0,0,0,1,2,0,0,0
+Southern California,Caleb Blanchette,S,93,11,6,30,830,7,23,147,1,32
+Southern California,Ryan Sprague,S,64,0,0,1,55,3,3,22,0,3
+Southern California,Christian Connell,OH,43,62,28,133,11,5,13,36,1,8
+Southern California,Tyler Robinson,MB,20,29,4,42,2,0,4,2,1,10
+Southern California,Wesley Smith,MB,83,137,23,229,7,3,21,32,22,68
+Southern California,Sterling Foley,OH,83,223,66,471,37,24,87,90,8,48
+Southern California,Kale Cochran,OH,12,1,1,4,0,0,1,0,0,0
+Southern California,Noah Roberts,OH,62,114,45,299,6,11,24,40,2,35
+Southern California,Dillon Klein,OH,99,385,123,770,38,35,105,141,9,55
+Southern California,Brad Pan,L/DS,44,0,0,0,1,0,0,19,0,0
+Southern California,Johnny Dykstra,L/DS,103,0,0,1,35,0,0,172,0,0
+St. Thomas Aquinas,Bas van Deventer,L,40,1,0,1,5,0,0,16,0,0
+St. Thomas Aquinas,Alusine Kemokai,MB,2,1,0,2,0,0,0,0,0,1
+St. Thomas Aquinas,Joaquin La Jara,S,37,0,0,0,84,1,6,14,0,1
+Menlo,Alexandre Ferdani,OH,49,109,56,272,5,5,31,61,1,13
+Menlo,Mathias Durfee,OPP,46,105,60,260,1,17,32,34,1,21
+Stanford,Evan Porter,L/DS,79,0,0,0,23,0,0,173,0,0
+Stanford,Nate Clinton,OH,36,60,27,153,4,10,21,46,1,18
+Stanford,Carson Kneisl,OH,46,8,1,16,1,4,17,4,0,2
+Stanford,Theo Snoey,OH,44,124,53,290,11,6,39,55,1,12
+Stanford,Erik Ask,OH,30,45,25,108,2,0,10,15,0,9
+Stanford,Alex Rottman,OH,73,170,70,435,17,8,36,74,2,45
+Stanford,Moses Wagner,OPP,85,283,123,648,9,21,43,107,5,59
+Stanford,Ryan Gant,S,22,2,1,7,113,1,13,13,0,0
+Stanford,Gray Mandelbaum,MB,8,12,2,22,0,2,1,2,0,2
+Stanford,Reed Wainwright,MB,26,24,6,58,0,3,14,3,2,21
+Stanford,Kaumana Carreira,MB,76,93,21,199,5,1,14,25,7,65
+Stanford,Luke Morrison,OPP,58,21,5,35,1,5,20,17,0,2
+Stanford,Luke McFall,MB,74,112,27,190,1,15,55,14,3,62
+Stanford,Kai Schmitt,L/DS,25,0,0,0,11,0,0,34,0,0
+Stanford,Theoren Brouillette,S,49,7,0,15,290,11,32,51,5,10
+Lewis,Cole Sweitzer,OH,86,92,37,243,14,13,46,54,1,26
+BYU,Bernardo Adam,OH,34,0,0,0,3,0,0,21,0,0
+BYU,Kyle Zediker,S,12,7,0,11,104,2,9,12,0,6
+Long Beach St.,Dane Hillis,OH,50,3,1,7,1,0,5,8,0,2
+Long Beach St.,Ryan Peluso,OPP,54,0,0,0,8,2,7,3,0,0
+Charleston (WV),Max Nissen,OH,67,198,87,460,16,7,29,72,1,33
+Charleston (WV),Dimitris Manikas,MB,45,27,10,63,5,3,5,16,6,23
+Charleston (WV),Lucas Torres,OH,68,215,105,434,18,21,55,96,4,32
+Charleston (WV),Pavlin Ivanov,MB,73,83,24,172,5,3,22,28,6,69
+Charleston (WV),Joonatan Salpakari,OH,79,126,65,325,33,19,38,98,1,18
+Charleston (WV),Joshua Karshna,L,19,0,0,3,1,0,0,15,0,0
+Charleston (WV),Xander Bomert,OPP,41,109,62,230,3,0,7,43,4,17
+Charleston (WV),Luke Atkinson,S,15,1,0,4,71,0,3,10,0,6
+Charleston (WV),Erel Bardah,MB,21,13,4,23,1,6,2,3,1,18
+Charleston (WV),Braxton Francis,MB,87,121,28,217,8,23,83,30,5,64
+Charleston (WV),Samuel Alo,OH,53,99,51,224,11,10,35,50,0,14
+Charleston (WV),Mikolaj Daszkiewicz,L,76,2,0,12,8,0,0,85,0,0
+Charleston (WV),Conrad Spidsø,OPP,52,151,80,358,7,12,36,76,2,24
+Charleston (WV),Yotam Briger,S,86,20,7,49,807,9,28,144,4,52
+Lees-McRae,Austin Beaird,OH,90,107,73,285,9,12,39,60,0,9
+Lees-McRae,Hayden Connor,L/DS,81,0,0,1,0,7,8,13,0,0
+Lees-McRae,Ben Fincham,MB,99,242,131,602,13,29,80,118,3,46
+Lees-McRae,Davide Nicolini,OH,100,270,121,696,29,45,103,148,3,30
+Lees-McRae,Jaylen Tolliver,OH,64,76,29,164,3,3,18,9,3,28
+Lees-McRae,Abdirahman Ahmed,S,98,72,40,198,765,32,96,126,10,41
+Lees-McRae,Jadon Ciriacks,OH,99,150,94,444,24,18,46,91,2,17
+Lees-McRae,Ben Ratliff-Becher,L/DS,101,1,2,17,56,0,0,233,0,0
+Lees-McRae,Thiago Da Silva,S,18,3,2,15,111,1,4,32,0,4
+Lees-McRae,Evan Harris,MB,103,155,45,341,6,8,25,47,6,72
+Lees-McRae,Cody Hurt,S,19,0,1,1,0,0,4,3,0,0
+Purdue Fort Wayne,Carlo Huisden,OH,74,190,89,472,22,11,60,112,7,29
+Purdue Fort Wayne,Casey Lyons,OPP,56,72,34,155,10,5,21,11,5,48
+Queens (NC),Brody Fox,OH,4,0,2,2,0,0,1,0,0,0
+Fort Valley St.,Taviian Martin,MB,105,160,63,400,12,13,45,58,25,70
+Fort Valley St.,Jeremy Jacob Gray,,52,28,27,104,9,0,8,35,0,4
+Fort Valley St.,Keaton Long,,95,166,94,406,18,22,59,112,9,33
+Fort Valley St.,Muhammad Mbaye,,96,148,35,259,20,13,33,50,8,55
+Fort Valley St.,Constantine Ononye,,76,2,1,6,20,0,0,93,0,0
+Fort Valley St.,Jeffrey Gaston,,4,6,3,9,42,0,4,7,0,4
+Fort Valley St.,Isaiah Fedd,OH,93,335,147,668,25,33,66,125,6,30
+Fort Valley St.,Logan Eaton,,55,2,1,11,113,4,20,25,0,1
+Fort Valley St.,Logan Rogers,,102,96,57,266,612,37,78,143,4,45
+Daemen,Lucas Pynn,DB,68,0,2,5,2,0,3,23,0,0
+UCLA,Luca Curci,OH,17,12,5,34,2,2,11,3,1,5
+UCLA,Christopher Hersh,MB,34,24,10,47,3,4,20,11,1,30
+UCLA,Spencer Graves,MB,37,1,0,1,0,0,4,3,0,2
+UCLA,Grayson Bradford,OH,49,16,9,39,1,4,19,11,0,4
+CUI,Troy Fleming,OH,33,22,9,36,0,0,5,18,0,3
+CUI,Matt Fisher,S,51,13,7,30,437,2,17,66,1,21
+Rockhurst,Nate Barton,OPP,12,23,8,44,1,7,10,10,0,5
+Erskine,Ethan Frank,,13,17,7,45,1,1,5,3,1,2
+Erskine,Ty Tumblin,OPP,6,7,5,21,0,0,1,5,0,0
+Erskine,Colin Fahey,MB,86,155,41,316,10,17,33,33,18,37
+Erskine,Jordan Stoll,OPP,58,118,81,344,5,6,28,76,1,11
+Erskine,True Bauer,OH,83,254,155,631,8,23,71,134,4,30
+Erskine,Tyler Kuehl,MB,85,151,23,274,11,9,15,49,24,46
+Erskine,Mikey Widmyer,L,85,0,1,15,48,0,0,150,0,0
+Erskine,Ricardo Rivera,S,15,7,2,12,120,3,9,20,0,5
+Erskine,Gino Briglio,S,71,22,7,51,668,26,53,148,2,15
+Erskine,Logyn Wells,OH,68,125,67,411,11,12,29,99,0,11
+Erskine,Jacob Mullen,OH,42,96,61,262,3,5,39,69,2,13
+Newberry,Alexander Arbez,OH,33,34,21,123,5,1,5,27,1,4
+Newberry,Timothy Cox,OH,62,137,63,346,7,10,49,126,6,6
+Newberry,Brady Gilmore,L/DS,25,0,0,0,0,0,3,10,0,0
+Newberry,Tibulo Smith,S,27,9,3,35,121,3,9,16,1,1
+Newberry,Presston Anderson,OH,67,167,66,451,18,7,40,108,10,11
+Newberry,Ignacio Rodriguez,MB,68,70,21,159,6,13,27,34,5,24
+Newberry,Lucas Nieves,OH,67,178,79,530,6,23,34,122,9,22
+Newberry,Carson Kramer,MB,46,40,16,106,7,11,29,18,5,20
+Newberry,Greyson Crumpton,S,57,18,14,100,449,8,12,67,4,9
+Queens (NC),Rylan Colman,MB,40,55,18,98,2,2,11,17,4,18
+Queens (NC),Adamah Jackson,MB,6,8,0,9,1,1,2,1,1,0
+Queens (NC),Eric Beuke,MB,10,6,3,11,0,1,5,2,0,2
+Queens (NC),Joe Sharpe,OH,7,4,4,18,1,2,6,9,0,1
+Queens (NC),Roger Fredrickson,OH,24,15,10,38,1,1,3,7,0,3
+Lees-McRae,Vincent Pradarelli,MB,17,2,4,12,0,0,4,2,0,5
+LIU,Roei Horovitz,S,20,3,2,13,187,2,5,34,0,7
+LIU,Titus Brown,OH,14,14,14,40,0,4,5,6,0,3
+LIU,Max Cherin,MB,18,20,3,45,0,2,4,17,1,7
+LIU,Ike Vernon,OH,75,292,111,681,15,18,69,99,3,43
+LIU,Drew McNellis,MB,42,36,15,82,1,4,26,13,3,34
+LIU,Heston Cabinian,OH,91,235,96,573,22,9,56,167,7,41
+LIU,Kale Spencer,OH,97,309,118,697,59,35,76,179,5,30
+LIU,Lucas Ramos,OH,35,50,28,135,6,3,15,31,0,13
+LIU,Isaac Benka,MB,75,67,22,154,10,11,22,28,10,49
+LIU,Slater Fuhrman,L,94,0,1,3,25,0,0,199,0,0
+Lewis,Piotr Wymoczyl,MB,19,12,4,27,1,4,3,2,1,10
+Lewis,Gauthier Brozak,OH,43,26,21,75,5,9,22,15,0,6
+Lewis,Tyler Vasquez,L,62,0,0,1,1,0,0,3,0,0
+Roosevelt,Simone Augugliaro,,61,119,46,263,17,15,26,77,0,7
+Roosevelt,Martino Bertagnoli,S,89,53,17,125,751,9,46,124,2,29
+Roosevelt,Andre Cippiciani,,74,106,67,300,13,14,32,84,9,13
+Roosevelt,Kajetan Bieniek,OPP,79,201,141,530,24,26,62,122,5,17
+Roosevelt,Simone Mondin,,94,2,0,9,77,0,0,236,0,0
+Roosevelt,Adrian Gajewski,,27,2,1,8,127,4,24,28,0,3
+Roosevelt,Ashton Stage,,85,71,28,147,1,6,37,22,10,49
+Roosevelt,Mark Zmojdzin,OH,93,355,151,825,10,21,63,111,7,32
+Roosevelt,Jonathan Stovring,,96,171,42,307,15,13,31,53,10,52
+Hawaii,Matthew Wheels,L/DS,15,0,0,0,0,0,0,0,0,0
+Hawaii,Magnus Hettervik,S,26,3,1,7,68,1,7,16,0,1
+Hawaii,Thatcher Fahlbusch,OH,18,13,4,31,1,1,0,6,0,2
+Hawaii,Kai Taylor,OH,39,0,0,0,2,1,12,15,0,0
+Hawaii,Victor Lowe,S,16,2,0,2,28,0,1,5,1,2
+Hawaii,Vladimir Kubr,S,23,0,0,0,5,0,0,1,0,0
+Long Beach St.,Nate Baddeley,OH,9,0,1,2,0,0,1,0,0,1
+Long Beach St.,Island Doty,S,48,2,3,10,246,1,19,47,1,11
+Long Beach St.,Jette Estes,OH,9,0,0,0,0,0,1,0,0,0
+Long Beach St.,Myles Jordan,OH,18,14,5,31,0,0,5,6,0,2
+Long Beach St.,Braedon Marquardt,MB,31,40,6,60,1,3,20,3,4,23
+Princeton,Nolan Kelly,S,93,25,12,63,810,15,17,195,6,51
+Princeton,Owen Mellon,OH,81,280,102,631,17,15,41,107,1,42
+Princeton,Mason Rice,OH,24,50,32,130,3,3,16,18,0,6
+Princeton,Ryan Vena,MB,76,141,61,343,14,17,33,101,3,38
+Princeton,Andrew Werner,OH,91,230,105,584,23,21,64,105,2,40
+Princeton,Ambrose Engling,OH,59,147,57,381,3,9,33,42,0,33
+Princeton,Tristan Whitfield,MB,88,134,29,230,18,6,48,43,11,75
+Princeton,Roan Alviar,L,90,1,0,2,48,0,0,163,0,0
+Princeton,Sebastian Daste,S,37,3,2,5,71,3,14,23,0,3
+Princeton,Jack Phelps,OH,5,0,0,0,1,0,2,1,0,0
+Rockhurst,Enrique Soto,OH,11,17,3,33,1,3,10,4,0,2
+Tusculum,Will Matthews,S,1,0,0,0,0,0,0,0,0,0
+Tusculum,Kai Williams,L/DS,35,0,1,1,4,1,13,6,0,0
+Emmanuel (GA),Greg Bodus,MB,97,61,36,194,781,16,44,140,16,65
+Emmanuel (GA),Elek Cumming,OH,93,184,124,586,10,23,57,150,10,36
+Emmanuel (GA),Matthieu Bataille,MB,81,100,42,224,9,8,27,41,9,51
+Emmanuel (GA),Thijs Van der Wal,OH,85,148,75,457,26,8,52,115,9,22
+Emmanuel (GA),Aidan Feeney,OH,96,374,159,880,12,24,73,151,12,25
+Emmanuel (GA),Oliwer Wrobel,S,16,1,1,2,31,0,7,8,0,2
+Emmanuel (GA),Luke Wilson,OH,64,124,53,296,8,3,44,51,7,31
+Emmanuel (GA),Bo Moore,S,68,2,0,9,8,0,0,30,0,0
+Merrimack,Colt Fuller,OH,17,11,7,32,0,2,8,5,0,0
+Merrimack,Liam Quinn,OPP,4,1,2,9,0,1,1,1,0,0
+George Mason,David Hill,MB,13,15,6,27,1,2,5,7,3,7
+George Mason,Aidan Weltin,OH,96,360,128,917,11,34,88,163,5,42
+Belmont Abbey,Zach Puentes,OH,92,279,84,688,28,26,55,143,6,39
+Belmont Abbey,Jibriel Elhaddad,MB,97,190,46,345,18,3,45,57,11,84
+Belmont Abbey,Leyton Ritchie,MB,80,86,32,197,7,17,40,24,4,58
+Belmont Abbey,Jude Rotondo,OH,22,11,10,47,4,3,13,12,0,4
+Belmont Abbey,Joseph Morris,S,94,84,42,190,930,24,96,137,8,74
+Belmont Abbey,Caden Day,OH,98,321,127,653,26,20,91,150,4,24
+Belmont Abbey,Alejandro Leon,L,99,1,3,7,68,0,0,235,0,0
+Belmont Abbey,Carson Pearce,L,60,0,0,0,0,1,1,5,0,0
+Belmont Abbey,Joseph Rinaldi,L,15,0,0,0,0,0,2,1,0,0
+Belmont Abbey,Logan Erickson,OPP,48,110,40,258,5,7,38,62,0,11
+Belmont Abbey,Aidan Acton,OH,27,2,0,3,0,0,8,3,0,0
+Belmont Abbey,Michael Ratajesak,S,14,0,0,0,0,2,4,0,0,0
+Penn St.,Bennett Wilson,OH,65,77,47,214,10,17,56,77,2,24
+Penn St.,Tristan Hassell,OPP,77,187,65,392,2,15,38,43,5,38
+Penn St.,Zach Stowe,MB,8,1,3,6,0,1,2,0,0,3
+St. Thomas Aquinas,Joaquim Petegrosso,OH,8,2,2,5,1,0,5,1,0,1
+Vanguard,Logan Finley,MB,29,23,17,62,2,7,16,10,0,10
+Rockhurst,Ben Salanski,MB,8,3,0,5,48,1,2,3,0,1
+Rockhurst,Jack McMillen,MB,8,10,1,17,0,3,5,2,1,7
+Rockhurst,Tyler Bittel,MB,11,9,5,21,0,2,0,4,2,8
+Rockhurst,Daniel Mekonen,MB,11,10,6,23,0,2,4,3,0,5
+NJIT,Alex Heins,MB,83,132,27,242,4,6,25,27,12,65
+NJIT,Ian Nguyen,OH,4,4,3,12,0,0,4,4,0,0
+NJIT,Mateusz Bobkowski,OPP,16,7,7,26,0,0,2,4,0,2
+Jessup,Nathan Stone,L,45,0,0,0,2,0,0,11,0,0
+Jessup,Chase Schwab,MB,26,24,5,46,0,4,14,7,0,16
+George Mason,Jack Lopez,OH,36,80,44,178,5,6,28,37,3,13
+Mount Olive,Saxon Fuller,OH,9,3,2,8,0,0,5,0,0,0
+Mount Olive,Lucca Sant'Anna,L,63,0,0,3,3,0,0,7,0,0
+Daemen,Jonas Drum,OH,63,20,10,43,1,2,19,18,1,5
+Daemen,Eddie Kwarciak,OH,40,14,8,45,2,5,15,11,0,4
+FDU,RayJan Suarez Palacios,MB,73,129,38,249,9,15,49,36,18,66
+FDU,Baboloki Prince Silwane,S,66,24,12,90,597,7,32,91,3,25
+FDU,Panagiotis Kourmouzos,MB,74,64,19,116,6,3,10,32,6,52
+FDU,Andrew Michael,MB,36,33,4,60,1,5,24,9,1,19
+FDU,Brandon Pho,S,45,7,7,38,308,6,15,60,0,18
+FDU,Jamal Ellis Carballo,OPP,71,274,153,620,8,33,72,105,4,44
+FDU,Randy Delgado,L,91,2,0,8,35,0,0,176,0,0
+FDU,Vinil Shah,OH,51,117,64,310,10,6,33,46,1,17
+FDU,Dylan McFadden,OH,84,172,72,531,28,14,47,133,6,40
+Missouri S&T,Grogan Kraus,MB,10,5,1,11,0,2,2,1,0,8
+Lincoln Memorial,Georgios Armaos,OH,29,85,45,180,7,6,33,47,0,9
+Lincoln Memorial,Jakub Wiaderny,L,23,0,0,2,1,0,0,17,0,0
+Lincoln Memorial,Cal Shrimplin,OH,13,13,7,21,3,2,5,11,0,0
+Lincoln Memorial,Inbar Shachar,S,61,36,14,79,571,6,35,115,6,25
+Lincoln Memorial,Jordan Dyer,OH,11,17,5,34,0,2,8,11,0,3
+Lincoln Memorial,William Boney,MB,14,23,3,34,3,1,15,6,0,11
+Lincoln Memorial,Marnix Van Megesen,MB,14,22,6,43,2,2,11,5,1,5
+Emmanuel (GA),Robert Hege,MB,48,22,20,81,1,4,21,19,2,18
+Emmanuel (GA),Christian Colon-Baez,OH,14,1,7,15,2,1,6,2,0,0
+King (TN),Brett Lloyd,OPP,48,55,44,219,7,8,16,64,2,11
+Newberry,Jackson Abernathy,OH,11,7,7,21,2,0,1,5,0,0
+Newberry,Ethan Cooke,L/DS,65,0,0,10,23,0,0,73,0,0
+Roosevelt,Braxton McGonigle,,38,25,19,74,2,2,9,33,4,6
+Roosevelt,Yeban Youn,,49,1,0,1,2,1,1,7,0,0
+Barry,Elias Fuhrer,MB,37,47,11,94,0,4,15,18,2,31
+Barry,Tristan Blake,S,28,14,6,43,246,10,24,40,1,12
+Barry,Philip Tein,OH,30,50,26,147,4,9,16,37,0,10
+Barry,Diego Alvarez,OH,17,58,16,121,1,3,8,17,1,5
+Barry,Zachary Jabr,OH,73,200,69,517,7,18,45,94,6,33
+Barry,Bobby Clapp,L,73,0,0,9,47,0,0,198,0,0
+Barry,Jeremy Ferreira,MB,76,92,29,176,8,21,80,32,21,50
+Barry,Said Bennaji,S,29,3,1,7,73,5,15,28,0,1
+Barry,Tomas Pastika,OH,17,30,10,67,1,6,11,11,0,3
+Barry,Travis Potteiger,L,37,0,0,0,7,0,0,18,0,0
+Barry,Maddox Gifford,MB,58,67,11,135,4,13,32,23,15,49
+Barry,Jacob Strnisa,OH,70,272,87,573,8,27,58,98,1,49
+Northern Ky.,Trace Klausing,L,56,0,0,6,5,0,0,76,0,0
+Northern Ky.,Nick Whitley,S,65,26,3,75,430,15,37,87,4,12
+Northern Ky.,Adam Blair,MB,65,111,26,215,4,8,50,22,5,42
+Northern Ky.,Juanmarco Diaz,OH,54,130,50,328,26,6,12,98,1,19
+Northern Ky.,Matt Cosgrove,OH,67,92,50,246,6,9,42,55,5,11
+Northern Ky.,Dax Wittren,MB,16,7,4,25,3,3,5,4,2,3
+Northern Ky.,Zach Jarboe,OH,24,1,2,6,2,2,7,9,0,0
+Northern Ky.,Ryan Peterson,MB,72,65,24,142,8,6,39,20,8,40
+Northern Ky.,Will McElveen,S,76,153,90,378,195,7,65,112,2,33
+Northern Ky.,Griffin Wheatley,OH,64,170,78,451,27,11,35,77,6,19
+St. Thomas Aquinas,Felix Hallernas,OH,3,0,0,0,0,0,0,2,0,0
+Manhattan,Jovan Marjanovic,MB,79,133,39,256,7,7,36,25,6,49
+Manhattan,Ali'itoa Morrissette,L,75,0,0,3,9,1,2,82,0,0
+Charleston (WV),Tyler Roukey,L,44,0,0,1,4,0,0,59,0,0
+Charleston (WV),Kai Cousins,OH,22,37,26,101,3,5,16,17,1,8
+BYU,Cole Hauser,OH,84,25,16,68,2,10,32,22,0,7
+CUI,Myles Henderson,OH,51,91,40,227,10,14,21,46,1,12
+Pepperdine,Ryan Graves,S,17,1,0,1,44,3,2,3,0,2
+Pepperdine,Matt Mazur,OPP,29,35,6,55,2,7,7,11,1,4
+UC Irvine,Beck Weber,MB,47,9,2,22,2,2,5,8,0,23
+UC Santa Barbara,William Lawler,S,4,1,0,1,14,0,2,2,0,1
+Southern California,Cooper Keane,OH,67,146,69,285,7,22,48,76,4,27
+Southern California,Parker Tomkinson,MB,75,118,25,216,4,4,13,26,8,80
+Princeton,Jeremiah Aro,OH,21,16,10,56,3,2,9,9,0,5
+American Int'l,Jamilson Almeida,OH,59,138,97,380,3,10,39,71,2,17
+American Int'l,Dymittry Terra,MB,71,104,37,220,2,7,34,15,8,46
+American Int'l,Connor White,MB,25,23,10,66,1,3,14,6,10,12
+American Int'l,Emil Zhmaidziak,OH,62,145,69,384,7,14,41,54,3,14
+American Int'l,Fabian Lugo,L/DS,74,0,3,26,46,0,0,169,0,0
+American Int'l,Armani Anderson,OH,42,62,31,210,6,3,19,37,2,12
+American Int'l,Willie Lopez Morales,OH,50,70,56,193,1,6,20,42,0,6
+American Int'l,Ray Peralta,OH,40,6,13,33,0,0,12,13,0,0
+American Int'l,Robert Santana,OH,58,136,67,325,15,9,47,73,1,6
+American Int'l,Rian Woods,S,51,5,7,40,348,9,30,80,1,19
+American Int'l,Aidan Miller,S,56,7,1,24,223,8,36,39,0,7
+American Int'l,JoJo Rosario,L/DS,35,1,1,3,27,0,6,11,0,0
+McKendree,Jered Conway,MB,2,3,0,9,0,0,2,1,1,1
+McKendree,Joseph Watkins,OH,10,11,3,22,0,0,5,5,0,4
+Barry,Aaron Martinez,OH,54,117,42,301,11,5,30,46,1,8
+Manhattan,Gabriel Verges,S,7,0,0,0,6,0,0,1,0,0
+Jessup,Rayphe Froese,OH,48,8,6,27,1,1,4,10,0,0
+Jessup,Jake Jensen,MB,8,8,7,23,3,0,4,9,0,2
+Northern Ky.,Drew Palmer,OH,28,36,27,94,10,5,15,19,2,10
+Northern Ky.,Kyle Saurer,S,18,6,2,14,49,0,10,9,0,3
+Ohio St.,Ian Nolte,OH,15,20,5,38,2,3,15,10,0,8
+Loyola Chicago,Tyler Howard,OH,59,93,54,221,3,13,39,48,1,19
+Loyola Chicago,Alex Smits Van Oyen,S,42,4,1,13,391,4,17,58,2,14
+Stanford,Ryan DuRoss,OH,65,23,16,58,1,4,31,12,0,8
+Erskine,Jordan Tan,L,3,0,0,0,0,0,0,0,0,0
+Ball St.,Victor Scherer,L,90,0,0,2,45,0,0,169,0,0
+Lindenwood,Luke Koster,S,6,0,0,2,44,3,4,7,0,2
+Lindenwood,Ty Baumgarth,MB,6,8,0,12,0,0,3,1,1,0
+Menlo,Zane Schwartz,L,2,0,0,0,1,0,0,3,0,0
+Menlo,Kai Van Haaren,OH,30,25,24,92,1,0,10,20,0,9
+Menlo,Owen Altadonna,MB,2,0,2,2,0,0,0,0,0,0
+Edward Waters,Jordan Higgins,MB,71,79,34,170,2,4,38,27,22,28
+Edward Waters,Ryan Garcia,L/DS,30,0,0,0,1,0,0,7,0,0
+Edward Waters,Richard Hendricks,OH,71,181,93,454,15,11,40,123,4,13
+Edward Waters,De'Aundre Williams,OPP,59,175,98,428,6,23,52,62,7,23
+Edward Waters,Jackson Mandell,MB,19,6,6,20,0,1,5,2,3,6
+Edward Waters,Devonte Harmon,OH,26,1,1,8,121,5,23,26,0,2
+Edward Waters,Parfait Mugabo,OH,70,250,99,601,6,30,49,99,7,18
+Edward Waters,Omari Morris,MB,72,56,29,138,4,9,24,29,11,40
+Edward Waters,Caden Houston,S,58,10,6,60,492,15,32,43,1,15
+Edward Waters,Jeremiah Martinez,L/DS,76,12,10,59,32,0,0,150,0,0
+Edward Waters,Tyriq Short,OH,52,17,9,47,4,3,19,29,1,1
+Edward Waters,Matthew Carr,S,32,27,16,88,89,6,15,25,1,5
+Edward Waters,Ricardo Villegas,L/DS,2,0,0,0,0,0,0,0,0,0
+Barton,Sammy DeBilzan,S,79,25,9,85,707,19,52,100,1,28
+Barton,Dominik Limberopoulos,MB,69,70,24,159,3,12,42,34,8,45
+Barton,Miguel Smurl,OH,79,65,63,209,5,9,21,52,5,12
+Barton,Abel Davalos,OH,88,0,0,3,17,0,0,153,0,0
+Barton,Ryan Geraci,MB,99,149,43,311,3,18,69,20,33,75
+Barton,Ian Ford,S,30,7,4,21,226,4,17,27,1,10
+Barton,Lawson Hink,OH,96,308,157,796,11,16,58,170,5,23
+Barton,Max Bayer,OH,98,20,16,67,138,9,14,133,0,8
+Barton,Miles Weaver,OH,46,76,30,241,5,3,27,62,2,11
+Barton,Jose Ruiz,L,37,0,0,2,7,1,0,42,0,0
+Barton,Cooper Edwards,OH,40,1,1,7,0,1,4,7,0,0
+Barton,Logan Patterson,MB,55,90,24,165,3,14,32,10,9,24
+Barton,Jacob Martinez,OH,99,278,130,764,6,22,58,155,5,46
+Stanford,Jacob Little-Phillips,S,62,16,5,36,485,14,46,61,2,19
+Barton,Luke Deppe,OH,39,68,33,190,10,2,31,54,2,14
+Loyola Chicago,Oskar Berg Mikkelsen,MB,48,73,10,110,2,9,19,9,3,41
+FDU,Eli Nelson,OH,19,21,7,45,5,3,10,18,0,4
+FDU,Joao Petrucci da Silva,OH,25,37,31,114,4,2,14,21,0,8
+FDU,Diego Diaz,L,43,1,0,2,3,0,0,33,0,0
+Sacred Heart,Jack Krausz,OH,64,55,33,138,6,12,23,20,1,7
+Sacred Heart,Ivo Dubs,OPP,19,32,17,84,2,1,10,11,3,6
+Sacred Heart,Aleksa Mandic,OH,87,298,117,713,24,46,62,109,1,22
+Sacred Heart,Gian Paolo Pido,L,43,0,0,1,12,0,2,37,0,0
+Sacred Heart,Harryzen Soares,L,89,2,2,14,24,0,0,183,0,0
+Sacred Heart,Armaan Dosanjh,S,90,24,11,58,780,8,27,134,6,30
+Sacred Heart,Quinton Toney,OH,9,7,3,20,0,1,1,6,0,0
+Sacred Heart,Carter Lyons,OPP,41,38,26,125,2,3,8,41,2,19
+Sacred Heart,Joshua Krzikalla,OH,19,16,13,47,3,0,8,11,0,3
+Sacred Heart,Austin Buchanan,S,19,18,6,39,7,1,15,9,2,18
+Sacred Heart,Alec Niemczyk,MB,13,13,3,28,0,1,6,3,1,10
+Sacred Heart,Petr Beranek,OH,66,201,75,510,13,18,36,89,7,18
+FDU,Laydon Biro,OH,69,209,79,446,18,14,52,88,2,9
+FDU,Donald Smith,OPP,9,13,6,39,0,0,3,11,0,3
+FDU,Michael Ogorzalek,MB,24,27,5,51,1,2,13,2,6,13
+Sacred Heart,Ben Lillie,MB,10,6,1,11,2,0,0,2,1,1
+Sacred Heart,Zach Flynn,OPP,63,147,64,389,5,7,43,66,6,44
+Princeton,Simon Xiao,L,42,0,0,0,3,0,0,12,0,0
+Princeton,Ethan Wells,MB,71,76,18,135,4,6,23,27,6,53
+Lindenwood,Jake Schreiner,OH,19,36,16,81,2,2,21,22,0,6
+Lindenwood,Colin Shin,MB,3,6,1,10,0,0,1,1,1,0
+Quincy,Tomas Badan,MB,70,113,33,239,13,25,49,29,20,55
+Quincy,Bauer Larson,OH,66,141,83,406,4,19,32,76,9,29
+Quincy,Pawel Tuz,S,41,27,9,62,345,3,22,76,2,16
+Quincy,Barnabas Fenyvesi,OH,69,188,69,478,16,25,52,70,5,22
+Quincy,Zackary Zdrojeski,OH,63,122,50,359,12,14,19,93,4,15
+Quincy,Alex Barkley,OH,26,33,12,102,6,4,15,21,1,5
+Quincy,Trey Severson,S,30,20,11,52,205,2,11,50,0,10
+Quincy,Isaiah Travis,MB,76,100,41,200,4,18,46,25,13,33
+Quincy,Dylan Feely,S,14,5,2,13,102,3,5,17,0,2
+Quincy,Jade Breckheimer,L,60,0,1,4,20,0,0,105,0,0
+Quincy,Andrew Lichtenberger,L/DS,13,0,0,0,3,0,0,13,0,0
+American Int'l,Victor Alamo,OH,7,9,4,26,1,0,3,2,1,1
+LIU,Owen Holowecky,S,85,26,13,85,763,9,26,112,8,41
+LIU,Nathan MacDonald,L,62,0,0,1,2,0,0,10,0,0
+Erskine,Dorian Sepulveda Garcia,L,54,0,0,1,16,1,0,42,0,0
+UMES,Kenyon Haynes,S,79,29,14,84,830,14,33,132,2,35
+UMES,Chase Valentine,MB,92,203,64,363,13,23,65,54,20,97
+UMES,Andre Mills,OPP,76,247,99,569,10,28,34,117,3,48
+UMES,Edward Isaiah Piloton Jr,L,73,1,0,5,16,0,0,48,0,0
+UMES,Marcellus Owens,OH,60,54,17,119,6,12,37,23,5,31
+UMES,Joshua Hightower,OH,75,198,55,446,13,6,28,91,4,28
+UMES,Tristan Rowley,OH,71,208,70,447,10,20,50,87,5,26
+UMES,Jarrett Key,L,74,0,0,3,19,0,0,125,0,0
+Catawba,Cam Reeder,OPP,9,2,5,14,0,0,1,3,0,3
+Purdue Fort Wayne,Joaquin Jones,S,6,2,1,3,44,2,2,4,0,2
+Purdue Fort Wayne,Ethan Skalski,OPP,30,75,33,167,2,10,19,27,2,16
+Charleston (WV),Marton Zarka,S,26,3,1,9,146,6,14,17,0,5
+Ball St.,Marty Canavan,OPP,42,24,7,46,1,6,14,8,0,2
+Ball St.,Daniel Gunther,MB,41,54,8,81,1,5,20,7,4,30
+Maryville (MO),Aidan Whitemountain,L,65,123,56,337,30,6,19,103,3,14
+UCLA,Brogan Glenn,L,12,0,0,1,3,0,0,6,0,0
+UCLA,Jaidin Russell,OPP,11,3,4,8,0,1,4,1,0,6
+UCLA,Filippos Chrysostomou,OH,11,8,3,11,0,3,3,2,0,2
+Fort Valley St.,Danyel Mayo,,1,0,1,2,0,0,0,0,0,0
+Fort Valley St.,Jamari Griffin,,81,141,63,352,18,16,33,78,7,20
+Fort Valley St.,Jeremyah Gaston,,22,6,6,26,124,0,11,27,1,3
+Erskine,Giancarlo Rodriguez,L,6,0,0,0,0,0,3,4,0,0
+UMES,Curtis Tom,S,27,8,5,19,167,4,15,23,0,9
+UMES,Nikilas Blumenstock,MB,37,44,12,101,2,0,20,9,7,24
+UMES,Tavion Ford,OH,32,56,21,138,7,4,20,30,0,11
+Southwest Baptist,Colton DeVlieger,S,24,3,4,19,106,1,7,25,0,7
+Southwest Baptist,Jr Kosechequetah,OPP,25,56,23,148,3,3,24,34,2,9
+Southwest Baptist,Keahi Kaneakua,S,51,18,4,45,479,4,30,99,1,10
+Southwest Baptist,Caulin Owen,MB,8,13,8,33,2,1,5,8,0,2
+Southwest Baptist,Evan Strahlendorf,OH,63,152,59,398,13,21,37,105,0,20
+Southwest Baptist,Jeremiah Crecelius,OPP,64,60,17,135,4,10,27,26,11,38
+Southwest Baptist,Callen Taylor,OH,2,0,3,5,0,0,2,0,0,0
+Southwest Baptist,Donel Sengele,OH,51,134,73,372,6,10,37,62,6,24
+Southwest Baptist,Silas Riggins,MB,64,77,18,152,5,13,49,24,6,49
+Southwest Baptist,Lucas Phelan,,57,210,106,529,11,12,49,89,2,22
+Southwest Baptist,Pedro Quiles,OH,6,0,0,0,0,0,3,2,0,0
+Southwest Baptist,Jayse Hayashi,L/DS,31,0,0,1,4,0,0,15,0,0
+Southwest Baptist,Nelson Castellanos,S,58,3,0,8,43,0,0,121,0,0
+Newberry,Austyn Turley,L/DS,47,0,0,1,4,0,0,40,0,0
+Edward Waters,Kandrew Morrison,OPP,9,3,3,12,0,0,6,1,0,1
+Edward Waters,Nick Glenn,L/DS,26,0,0,1,1,3,6,4,0,0
+Emmanuel (GA),Josh Staehler,L/DS,89,0,2,9,60,0,0,233,0,0
+Northern Ky.,Devlin Biggs,OH,22,25,19,77,4,3,10,9,1,4
+Northern Ky.,Samuel Grozdic,OH,2,3,2,6,0,0,2,2,0,0
+Northern Ky.,Leo Trespeces-Winck,OH,46,1,0,3,5,0,2,48,0,0
+Northern Ky.,Grant Simer,OPP,14,11,9,27,1,1,4,2,0,2
+Northern Ky.,Chase Alyea,MB,20,16,5,35,0,2,10,0,0,7
+Ball St.,Dante Cayaban,MB,15,7,3,13,0,1,5,1,1,4
+Charleston (WV),Krzysztof Buszek,OH,7,2,4,7,1,0,3,3,0,0
+Manhattan,Collin Carroll,OH,31,11,3,24,0,1,10,10,0,3
+Loyola Chicago,Josh Schellinger,OH,80,247,83,504,22,21,45,104,1,36
+Pepperdine,Jose Gomez,OH,77,188,65,371,22,28,70,71,3,33
+Sacred Heart,Jonathan Talbot-Jones,MB,2,2,0,6,0,0,0,0,1,1
+Sacred Heart,Kristofers Klavins,S,10,0,1,4,54,0,2,12,1,3
+Sacred Heart,Zachary Wulff,MB,6,9,2,13,0,1,4,1,1,2
+Sacred Heart,Canaan Neary,OPP,3,5,1,9,0,0,3,1,0,1
+Sacred Heart,Jack Chow,OH,22,35,17,110,5,2,14,19,1,9
+Sacred Heart,Brennan Hoelperl,S,25,5,2,11,56,5,10,7,0,1
+Lewis,Zach Pekol,MB,1,1,0,1,0,0,0,0,0,0
+Lewis,Ezra Boecking,OH,13,1,0,4,1,0,1,0,0,0
+Lewis,Preston Fixemer,MB,8,11,4,21,0,1,3,0,1,1
+Quincy,Ryne Jacobsen,OH,19,20,6,42,2,4,12,13,1,6
+Central St. (OH),CHRISTOPHER DEMETRIOU,S,51,10,6,52,477,20,49,49,4,16
+Central St. (OH),Deegan Symes,OH,27,30,26,82,3,3,25,10,0,9
+UC Merced,George Buljan,L,60,1,0,2,17,0,0,38,0,0
+UC Merced,Max Niederberger,MB,34,38,8,64,3,2,12,8,2,15
+UC Merced,Kaleb Cole,OPP,44,92,69,257,7,12,34,57,2,14
+UC Merced,Toby Miller,S,51,31,14,77,358,5,24,68,1,19
+UC Merced,Achilles Huang,,35,25,11,65,2,2,17,24,0,6
+UC Merced,Joel Toves,,25,0,1,4,114,3,12,22,0,1
+UC Merced,Jozef Lingenfelter,OH,36,73,34,194,9,3,21,45,5,12
+UC Merced,Colin Ryan,MB,44,28,19,88,1,11,40,10,1,9
+UC Merced,Pomaikainokeakua Kahaulelio,L,40,0,0,0,5,0,0,37,0,0
+UC Merced,Sean Ethan Blas,L,13,0,0,0,2,0,4,11,0,0
+UC Merced,Mason Stokes,OH,63,152,72,425,22,12,35,61,4,8
+UC Merced,Daniel Del Grande,MB,39,27,8,75,4,3,10,5,7,16
+Vanguard,Caleb Peters,S,3,0,0,2,5,0,0,2,0,0
+Fort Valley St.,Jaeden Barnes,,82,0,2,4,19,0,0,99,0,0
+Fort Valley St.,De'vonte Payton,OPP,35,18,8,49,2,1,7,20,4,8
+Merrimack,Nick Tidik,MB,69,125,27,278,6,8,62,31,8,55
+FDU,Timothy Smith,OH,7,6,9,24,1,2,1,4,0,2
+NJIT,Sid Ganapathy,MB,3,1,0,3,0,0,2,1,0,0
+Loyola Chicago,Gavin O'Brien,MB,7,0,0,0,0,0,0,0,0,0
+BYU,Max Philippe,MB,40,40,3,63,3,6,18,11,5,35
+UC Irvine,Lucas Winn,MB,28,13,2,27,0,1,8,5,1,14
+UC Merced,Donovan Guglielmana,OH,36,37,30,125,7,5,21,31,0,0
+UC Merced,Cody Krohn,,12,2,0,5,27,2,2,4,1,2
+UC Merced,Braeden Lilomaiava,,13,1,0,5,0,0,2,7,0,0
+UC Merced,Kam Owens,MB,5,2,1,6,0,0,0,0,0,1
+Fort Valley St.,Jonathan Matthews,OH,49,29,14,75,1,5,15,21,2,7
+Fort Valley St.,Cooper Engbrecht,,22,8,3,26,0,3,6,6,3,7
+Sacred Heart,Jonathan Snider,OH,2,2,3,6,0,0,1,2,0,0
+Central St. (OH),Hayden Honchul,MB,7,3,3,9,0,0,5,1,0,1
+FDU,Jackson Pool,MB,10,2,1,7,1,0,3,0,1,3
+Dominican (NY),Jaiden Wilcox,S,14,5,5,21,96,4,10,14,2,4
+Dominican (NY),Hunter Paio,MB,36,52,14,104,2,2,14,12,6,21
+Hawaii,Alex Parks,MB,16,0,0,0,0,0,0,1,2,2
+Barton,Xander Hammer,OH,33,0,0,0,5,1,5,15,0,0
+Barton,Jackson Fowler,OH,13,28,21,75,0,6,14,16,1,3
+Charleston (WV),Marco Kost,OPP,45,12,6,33,0,7,18,18,0,1
+BYU,Evan Olmstead,L,6,0,0,0,0,0,0,0,0,0
+Tusculum,Teagan Clement,OH,14,0,0,0,3,0,2,8,0,0
+Tusculum,Greyson Ervin,OH,11,28,14,66,0,1,11,16,1,1
+Tusculum,Tyler Morrison,MB,13,13,10,29,0,1,11,7,0,18
+Tusculum,Ian Johnson,OH,26,24,17,99,4,2,18,32,5,14
+Tusculum,Donovan Nye,OH,59,104,44,272,3,12,29,54,1,21
+LIU,Vanja Petrasinovic,OH,64,62,18,145,15,6,31,26,7,44
+LIU,Kristof Kovessy,MB,13,14,5,28,0,1,3,6,3,14
+Fort Valley St.,Haris Syed,,11,0,1,6,39,1,5,8,0,2
+UMES,John Howard,OH,16,26,15,67,0,4,19,19,0,4
+UMES,Romel McCloud,OH,7,12,7,31,0,3,4,7,0,2
+UMES,Jaxon Clark,OPP,29,64,25,144,3,4,11,33,1,16
+Emmanuel (GA),Truman Tran,S,11,0,0,0,1,0,5,0,0,0
+Central St. (OH),Adam Sheppard,S,25,0,0,2,18,0,2,2,0,1
+Princeton,Bobby Bennett,OH,8,2,1,7,1,2,3,3,1,5
+Manhattan,Xander Horst,MB,11,9,2,20,0,0,3,0,1,8
+Stanford,David Wolff,OH,24,38,7,89,3,7,7,11,0,10
+CSUN,Malcolm King,MB,22,36,15,70,1,5,19,9,1,6
+CSUN,Benjamin Cohen,L,2,0,0,0,0,0,0,0,0,0
+Southern California,Andrew Chapin,S,46,7,2,15,179,4,26,29,0,8
+Jamestown,Chase Hawkinson,OPP,53,197,82,468,4,4,41,58,2,27
+Jamestown,Brady Leppien-Christensen,MB,37,27,5,61,2,3,10,4,1,19
+Jamestown,Kaden Jenkins,S,10,1,2,6,55,0,2,13,0,3
+Jamestown,Ladarius Williams,OH,45,91,64,266,7,9,29,63,1,6
+Jamestown,Amery Roberts,OH,31,43,20,118,8,7,20,33,1,2
+Jamestown,Lucas Soeldner,OH,50,80,51,250,6,9,27,56,3,7
+Jamestown,Ethan Carroll,MB,60,66,26,150,8,12,31,25,6,33
+Jamestown,Jackson Holmes,L,60,1,1,7,21,0,0,50,1,0
+Jamestown,Rowan Shaughnessy,S,55,17,8,41,366,8,31,63,5,20
+Jamestown,Cohen Johnson,MB,46,36,19,84,2,2,31,19,2,27
+Jamestown,Joshua Crowley,OH,41,59,34,175,8,6,20,45,0,10
+Roberts Wesleyan,Andrew Lam,DB,9,0,1,3,1,0,2,1,0,1
+George Mason,Michael Schofield,OH,22,9,1,14,0,3,9,3,1,1
+Roosevelt,Keawe Ayau,,9,16,11,39,2,1,5,16,4,3
+Roosevelt,Erik Gonzalez,,7,2,2,7,1,0,0,0,0,1
+Roosevelt,Christian Reddaway,,20,5,3,18,2,3,11,6,2,5
+FDU,Troy Markle,S,14,3,0,7,31,0,4,6,0,2
+Penn St.,Kyle Fagan,OH,10,2,7,12,1,0,3,3,0,0
+Dominican (NY),Dennis Ancheta,L,36,0,0,0,0,0,0,3,0,0
+Lewis,Kyle Chapman,OH,3,0,0,0,0,0,2,0,0,0
+McKendree,Ethan Jennings,OPP,3,0,0,0,0,0,2,0,0,0
+Central St. (OH),Amir Taylor,MB,52,74,30,154,3,11,43,17,6,20
+Charleston (WV),Rafael Chrcanovic,OH,10,6,4,15,2,3,8,5,0,2
+Charleston (WV),Alex Peterson,S,8,2,0,4,19,0,2,2,0,1
+Charleston (WV),Isaiah Lulf,MB,4,5,1,7,0,0,1,2,0,2
+Charleston (WV),Tymoteusz Zadeberny,OH,55,21,3,40,2,8,21,21,0,2
+Roberts Wesleyan,Calvin Lill,MB,3,0,0,1,0,0,1,0,0,1
+North Greenville,JT McGuire,OH,31,60,27,158,6,2,8,33,3,4
+North Greenville,Aiden Eslinger,MB,22,27,4,53,0,1,6,7,7,7
+North Greenville,Ben Aliaga,MB,8,10,5,21,1,3,5,17,0,7
+North Greenville,Ezekiel Priola,MB,12,13,5,26,1,5,14,5,2,10
+North Greenville,Ezekiel Register,S,12,5,2,12,78,3,9,7,0,3
+North Greenville,Jhavier Delgado,L,17,0,1,8,5,0,0,36,0,0
+Belmont Abbey,Luke Zelnis,OH,16,6,3,16,1,2,7,10,0,3
+Belmont Abbey,Maxwell Imig,MB,35,35,6,72,5,1,19,3,0,19
+UC Irvine,Aidan Cuppett,OH,14,0,0,1,3,0,0,9,0,0
+Newberry,Amir Hudgins,OH,9,8,3,21,0,2,1,4,0,1
+Newberry,Noah Pavao,,24,16,7,37,1,1,18,13,3,10
+Erskine,Billy Miller,MB,1,2,2,6,0,0,1,0,0,0
+Ball St.,Peter Zurawski,S,20,1,4,6,0,0,5,1,0,0
+Barry,William Phinizy,OH,18,40,21,103,9,6,17,32,1,6
+UMES,Jordan Brockman,S,47,1,0,4,9,1,1,32,0,0
+Dominican (NY),Andrew Rose,S,3,0,0,0,2,0,1,1,0,1
+Dominican (NY),Darius Brown,L,10,10,10,34,0,1,5,8,0,3
+Dominican (NY),Tobias Marandet,MB,5,2,2,8,0,0,2,2,0,1
+LIU,Dominik Budny,MB,21,5,2,13,4,2,6,2,2,16
+LIU,Agustin Espiga,OH,11,8,5,24,0,2,5,3,0,2
+LIU,Graham Pease,OH,37,10,5,42,3,4,7,22,1,2
+American Int'l,Toreign Foster,OH,28,23,12,64,2,2,17,16,5,10
+Harvard,Julian Hong,OH,5,0,0,0,0,0,2,3,0,0
+Sacred Heart,Jaron Popp,OH,75,90,29,194,3,11,50,33,8,41
+D'Youville,Alex Lin,L,27,0,0,0,1,0,0,6,0,0
+Pepperdine,Ethan Watson,MB,44,22,4,49,2,5,6,9,4,31
+Long Beach St.,Isaiah Preuitt,MB,16,2,5,8,0,1,3,2,0,6
+UC Irvine,Kobe Brown,MB,14,0,0,0,0,0,1,0,0,0
+D'Youville,Owen Solis,OH,24,6,5,24,1,1,6,13,2,2
+Roberts Wesleyan,Nate Worden,MB,3,0,0,0,0,0,0,1,0,0
+Roberts Wesleyan,Michael Cummings,OH,6,3,2,5,0,1,3,1,0,1
+Barry,Joao Piazza,S,51,17,4,41,520,9,16,105,6,9
+Kentucky St.,Isaiah Guthrie-Stringer,,41,1,3,8,4,3,10,35,0,0
+Kentucky St.,Ignance Ntagara,S,52,39,37,154,2,7,15,31,1,5
+Benedict,Denzel Pepper,MB,55,85,38,177,3,12,32,27,11,8
+Benedict,Matthew Dimapan,S,44,10,5,41,259,4,13,33,2,6
+Benedict,Mallik Foreman,OH,55,102,62,299,7,11,18,81,12,8
+Benedict,Kaden Hoyte,OH,34,11,4,49,198,2,4,40,3,9
+Benedict,Ajani Davis,L/DS,23,0,1,1,0,0,0,5,0,0
+Benedict,Cameron Long,L/DS,54,2,0,20,18,0,0,150,0,0
+Benedict,Roy Berry,OH,33,31,13,75,2,5,19,29,0,1
+Benedict,Camron Petillo,OH,54,113,62,298,6,9,37,72,4,3
+Benedict,Jared Brown,MB,50,103,59,262,8,13,14,53,10,6
+Benedict,Hakan Godoy,MB,55,103,33,192,4,4,18,31,26,20
+Belmont Abbey,TJ Neville,OPP,63,104,53,255,9,4,30,95,5,19
+Belmont Abbey,Aidan McMahon,S,7,0,0,0,0,1,2,0,0,0
+Catawba,Mason Archer,L,31,10,4,28,232,6,21,34,3,7
+Catawba,Jacob Brown,MB,21,25,9,44,0,1,16,6,2,11
+Catawba,Leo Trainum,OH,8,0,0,0,1,0,2,1,0,0
+Catawba,Miles Ginesi,L,15,0,0,0,2,0,3,7,0,0
+Menlo,Vojtech Simunek,MB,58,73,31,162,4,7,38,21,6,34
+Purdue Fort Wayne,Haven Wankerl,MB,16,13,10,33,1,3,20,5,0,8
+Purdue Fort Wayne,Jean Paul Gonzalez,OH,5,11,3,19,2,0,5,6,0,3
+UMES,Drew Johnson,OPP,2,4,2,14,0,1,0,0,0,0
+UMES,Gabriel McWhite,MB,4,6,2,18,1,0,2,3,1,3
+UMES,Jeremy Coleman,OH,5,4,1,10,0,0,3,4,0,2
+Pepperdine,Jensen Pascua,S,11,0,0,0,0,0,2,1,0,0
+Pepperdine,William Whidden,MB,22,9,4,17,0,2,6,3,0,10
+Southern California,Riley Haine,OH,15,2,0,5,1,0,2,3,1,0
+CUI,Wesley Newton,MB,9,8,3,18,0,0,1,2,2,0
+LIU,Blake Krapf,OH,25,34,22,95,1,3,9,21,3,4
+Catawba,John Pendergrass,MB,2,2,0,6,0,0,0,1,0,1
+Benedict,William Currence Jr,OH,8,8,3,16,0,0,2,2,0,0
+McKendree,Mason Heit,S,12,0,0,0,1,0,4,1,0,0
+Missouri S&T,Erik Giezycki,S,6,3,0,5,41,2,3,0,0,0
+Missouri S&T,Jack Cioni,OH,2,2,0,2,0,0,0,1,0,0
+Barton,Hunter Marcantonio,OH,6,15,8,32,2,4,3,6,0,0
+Erskine,Luis Montalvo,S,5,0,0,3,40,3,3,6,0,2
+Lees-McRae,Carlos Luna,OH,2,2,0,3,0,0,0,0,0,0
+Mount Olive,Patterson Heilman,MB,4,4,0,4,0,1,2,3,0,1
+Mount Olive,Francesco Vecchietti,OH,7,1,1,12,1,0,2,6,0,0
+Fort Valley St.,Khairi Mitchell,OH,34,22,4,43,0,1,13,17,0,1
+Quincy,Ariq Casas,L,49,1,0,6,7,0,0,65,0,0
+Emmanuel (GA),Bryan Povea,OH,33,23,9,73,0,4,13,11,3,20
+Jamestown,Treyton Kaul,L,54,1,0,2,10,0,1,51,0,0
+Maryville (MO),Jonah Matthew,OH,8,1,0,1,0,0,0,1,0,0
+Jessup,Brandon Quiambao,L,11,0,0,1,2,0,0,7,0,0
+Jessup,JT Conway,MB,8,3,4,12,0,0,3,1,1,0
+Mount Olive,Luke Fredekind,S,5,2,0,3,18,0,2,6,0,1
+Lincoln Memorial,Zadyn Labreche,OPP,31,74,26,204,5,8,15,40,0,18
+Belmont Abbey,Gabriel Nejad,S,10,2,0,2,49,0,6,13,0,0
+Belmont Abbey,Timothy OuYang,OH,4,1,2,3,1,1,1,1,0,0
+Sacred Heart,Aaron Johnson,MB,72,78,27,157,8,13,55,35,7,73
+BYU,Tennison Lighthall,OPP,26,26,5,46,0,6,17,5,0,2
+Jamestown,Jaxton Dawson,L,18,1,0,1,0,0,2,8,0,0
+Daemen,Harrison Vargo,MB,6,4,5,12,0,0,3,0,1,3
+Daemen,Jeremiah Laird,MB,7,14,3,24,1,4,8,2,4,6
+Daemen,Brody Montgomery,OH,8,9,2,12,0,1,5,0,0,1
+Daemen,Rocco Lucci,S,6,0,0,1,15,2,3,1,0,1
+Daemen,Bradyn Winters,S,9,1,0,3,55,0,7,12,0,0
+Merrimack,Charles Hoover,OPP,28,3,3,10,0,1,8,8,0,0
+UC San Diego,Ben Warren,MB,3,5,1,7,0,0,3,1,1,3
+UC Merced,Greyson Glorieux,,4,0,1,1,0,0,2,0,0,0
+Jessup,Riley Green,S,11,1,0,1,35,0,3,13,0,4
+Lindenwood,Aidan Akkawi,OH,14,22,12,54,3,1,15,17,0,1
+Barton,Miles Wojcik,MB,6,5,1,10,0,1,5,1,2,3
+Princeton,Austin Kerker,OH,3,0,0,0,0,0,0,0,0,0
+Erskine,Allen Faison,OPP,6,10,11,33,0,3,2,7,0,1
+D'Youville,Daniel Seymour,MB,20,8,11,34,3,2,12,9,1,11
+Sacred Heart,Connor Monroe,MB,5,2,4,7,1,2,2,0,1,0
+Quincy,Jaxon Potter-Barker,OH,4,4,2,8,0,0,3,3,0,1
+Quincy,Travis Mendoza,MB,28,13,5,24,2,4,12,4,1,10
+Quincy,Malachi Allen,OPP,12,32,14,71,1,9,6,7,1,9
+Dominican (NY),Phillip Kurisko,OPP,3,3,2,10,1,0,0,3,0,2
+Quincy,Jaquinn Miller,S,1,0,0,0,6,0,1,0,1,0
+Quincy,Diego Cuadros,L,1,0,0,0,0,0,0,0,0,0
+Quincy,Kaloyan Mirtchev,OPP,1,3,1,9,1,1,2,3,0,0
+LIU,Ben Grindel,OH,5,0,0,0,0,0,0,0,0,0
+CUI,Cole Wachter,MB,23,14,1,20,0,6,10,6,0,16
+Pepperdine,Daniel DeVine,OPP,12,0,0,0,0,1,0,0,0,0
+Charleston (WV),Chris Rojas,L,13,0,0,1,0,0,0,4,0,0
+Barton,Jordan Taylor,OH,5,4,3,18,2,3,3,7,0,0
+Catawba,Tyler Jones,S,4,0,0,0,0,0,2,0,0,0
+Ball St.,Nicholas Everett,OH,13,9,2,15,0,1,3,2,0,2
+Loyola Chicago,Owen Smith,L,17,0,0,0,1,0,0,0,0,0
+Emmanuel (GA),Caleb Mears,OH,4,4,2,8,1,0,0,1,0,3
+Belmont Abbey,Duncan McGehee,OPP,4,0,0,0,0,0,1,0,0,0
+Harvard,Benjamin Vaught,OH,1,0,0,0,0,0,0,0,0,0
+Jamestown,Trent Wagner,S,6,0,0,1,1,0,5,0,0,0
+Jamestown,Cristian Sotelo,S,23,12,0,26,97,3,6,15,0,4
+Jamestown,Kael Calder,OH,2,0,1,1,0,0,0,0,1,2
+Princeton,Kyle Gschwend,S,6,0,0,0,2,0,2,1,0,0
+UC Merced,Anthony Alaniz,MB,38,38,15,101,1,7,15,9,5,19
+Central St. (OH),Daryl McClain,OPP,12,23,11,53,0,1,10,15,1,1
+Central St. (OH),Jeremy Webster-Hawkins,MB,1,0,1,1,0,0,0,0,0,0
+Belmont Abbey,Nicholas Safray,L,4,0,0,0,0,0,1,0,0,0
+UC Merced,Joshua Woodhams,OPP,33,77,32,211,3,5,23,36,2,6
+American Int'l,Alexander Vincent,MB,22,11,5,35,0,1,9,9,1,7
+Barry,Julian Gonzalez,DB,9,0,0,0,1,0,0,9,0,0
+Edward Waters,Noel Rivera,OH,6,2,1,8,0,0,1,2,0,0
+Erskine,Kellen Prysmiki,OPP,13,30,14,72,1,6,16,9,1,5
+Princeton,William Judge,OH,1,0,0,0,0,0,0,0,0,0
+NJIT,Brody Stuttgen,S,1,0,0,0,4,0,0,1,0,0
+Missouri S&T,Jackson Campbell,OPP,4,10,2,22,1,0,2,3,0,2
+St. Thomas Aquinas,Rayden Powell,MB,10,6,2,14,0,2,7,5,0,6
+Southwest Baptist,Brice Knoll,S,9,1,0,1,18,0,2,5,0,1
+Lewis,Wyatt Jones,S,12,3,2,9,50,1,5,3,0,0
+Pepperdine,Vincent Coello,OH,13,2,0,4,0,1,2,1,0,1
+McKendree,Matthew Molnar,OH,2,3,0,4,0,0,0,0,0,0
+Emmanuel (GA),Jordan Kirk,,2,0,0,5,0,0,0,0,0,0
+St. Thomas Aquinas,Nicholas Santos,OH,8,9,2,17,2,0,4,11,0,0
+Erskine,Kaleb Hinson,OH,2,2,0,4,0,1,0,0,0,0
+Erskine,Tristan Gaddy,L,3,0,0,0,0,0,0,0,0,0
+Lees-McRae,Innocent Godwin,DB,1,0,0,0,0,0,0,0,0,0
+Missouri S&T,Ryan Sword,MB,1,2,1,3,0,0,0,1,0,2
+Manhattan,Vinny Busch,S,1,0,0,0,0,0,1,1,0,0
+North Greenville,Jacob Brown,OPP,5,6,5,20,2,3,3,10,1,0
+Barry,Ryan Uridel,MB,1,2,1,4,0,0,0,1,0,0
+Penn St.,Christian Couch,OPP,6,0,0,0,0,0,1,0,0,0
+Southwest Baptist,Wade Atkins,OH,4,0,0,0,0,0,2,0,0,0
+Mount Olive,Wyatt Jones,OH,1,0,1,1,7,0,1,2,0,0
+CUI,Joseph Sowers,L/DS,22,0,0,0,3,0,0,25,0,0
+Belmont Abbey,Connor Crabtree,OH,4,0,0,0,0,0,0,0,0,0
+Southern California,Jack Ebertin,OH,4,1,1,4,0,0,0,0,0,0
+UC Irvine,Nicolas Restrepo,MB,21,1,0,1,0,0,0,0,0,1
+Lees-McRae,Luke Fincham,OH,3,5,4,13,0,2,2,6,0,0
+Belmont Abbey,Zeke Jarzyniecki,OH,4,0,0,0,0,0,0,0,0,0
+Catawba,Conner Vigardt,OH,1,0,1,1,0,0,0,0,0,0
+Lewis,Luke Pekol,OPP,1,0,0,0,0,0,0,0,0,0
+Missouri S&T,Harris Robinson,S,1,0,0,0,0,0,0,0,1,0
+Harvard,Ben Vaught,OH,2,0,0,0,0,0,0,0,0,0
+Missouri S&T,Damien Watson,DB,1,0,0,0,0,0,1,0,0,0
+Missouri S&T,Adam Koniecko,MB,2,1,0,2,0,0,1,1,0,3
+Loyola Chicago,Cooper Evans,OH,8,0,0,0,0,0,1,0,0,0
+Edward Waters,Rojey Hutchinson,MB,1,0,0,0,0,0,0,0,0,0
+American Int'l,Jamari Stevens,OH,1,0,1,1,0,0,0,0,0,0
+American Int'l,Spencer Boucher,L/DS,3,0,0,0,0,0,3,2,0,0
+Lindenwood,Matthew Muehlnickel,OH,11,20,14,60,1,5,15,14,0,3
+P.R.-Rio Piedras,Anthony Agosto,,11,21,7,46,30,1,5,15,1,0
+P.R.-Rio Piedras,James Cintron,,5,1,5,7,0,1,2,0,2,0
+P.R.-Rio Piedras,Gabriel Martinez,,2,0,0,0,1,0,0,0,0,0
+P.R.-Rio Piedras,Edyl Rolon,,5,1,0,1,33,0,2,2,0,0
+P.R.-Rio Piedras,Sergio Velez,,3,0,0,0,5,0,0,0,0,0
+P.R.-Rio Piedras,Joseph Oquendo,,5,9,4,32,0,0,2,8,1,0
+P.R.-Rio Piedras,Ernesto Hernandez,,1,0,2,2,0,0,1,0,0,0
+P.R.-Rio Piedras,Julian Rivera,,14,11,7,30,0,0,6,7,0,1
+P.R.-Rio Piedras,Luke Ramire,,13,10,12,32,80,3,5,17,0,0
+P.R.-Rio Piedras,Diego Rodriguez,,5,1,0,1,1,0,0,3,0,0
+P.R.-Rio Piedras,Lord Cruzado,,5,4,2,11,0,1,2,0,3,0
+P.R.-Rio Piedras,Leandro Lopez,,11,36,10,74,3,0,8,21,0,1
+P.R.-Rio Piedras,Elian Rivera,,1,1,1,3,0,0,0,0,0,0
+FDU,Naveen Fernando,MB,2,0,0,0,0,0,0,0,0,0
+UCLA,Caleb Sapp,OPP,6,3,0,4,0,1,1,1,0,0
+Penn St.,Matija Grbic,OH,6,0,0,0,0,0,0,0,0,0
+Lincoln Memorial,Sam Higdon,L,3,0,0,0,0,0,0,0,0,0
+Mount Olive,Kerry Tao,S,2,0,2,3,16,0,1,2,0,0
+Edward Waters,Nathan Vitelli,S,1,0,0,0,0,0,0,0,0,0
+P.R.-Rio Piedras,Mauricio Morera,,8,0,0,4,0,0,1,1,0,0
+P.R.-Rio Piedras,Manuel Rivera,,8,0,0,0,0,0,0,2,0,0
+P.R.-Rio Piedras,Alejandro Fuentes,,10,29,9,65,0,2,4,31,0,1
+P.R.-Rio Piedras,Alejandro Berlanga,,2,0,0,2,0,0,1,0,0,0
+P.R.-Rio Piedras,Adrian Rivera,,10,37,15,89,1,0,8,14,2,1
+P.R.-Rio Piedras,Alejandro Vazquez,,9,0,0,1,5,0,0,19,0,0
+P.R.-Rio Piedras,Iann Torres,,8,7,2,17,1,0,1,2,1,1
+CUI,Stefan Bilc,OH,5,0,0,0,0,0,0,0,0,0
+Dominican (NY),Gavin Tate,OH,1,0,0,0,0,0,0,0,0,0
+Rockhurst,Harris Robinson,S,5,0,0,0,0,0,0,0,0,0
+Rockhurst,Bartosz Chmielewski,L,5,0,0,0,4,0,0,8,0,0
+Rockhurst,Spencer Duvall,S,5,0,0,0,0,0,0,0,0,0
+Rockhurst,Aris Maurukas,OH,5,0,0,0,0,1,1,0,0,0
+Rockhurst,Grant Edmonds,S,5,0,0,5,43,2,6,7,1,2
+Rockhurst,Jackson Campbell,O,5,0,0,0,0,0,0,0,0,0
+Rockhurst,Adam Koniecko,MB,5,0,0,0,0,0,0,0,0,0
+Rockhurst,Erik Giezycki,S,5,0,0,0,0,0,0,0,0,0
+Rockhurst,Tyler Johnwick,MB,5,5,0,12,2,0,2,0,0,3
+Rockhurst,Cole Hoehn,OH,5,0,0,0,0,0,0,0,0,0
+Rockhurst,Caleb Rohlwing,MB,5,5,1,10,0,0,2,2,0,4
+Rockhurst,Brendan Laury,L,5,0,0,0,0,0,0,0,0,0
+Rockhurst,Grogan Kraus,MB,5,0,0,0,0,0,0,0,0,0
+Rockhurst,Ryan Sword,MB,5,0,0,0,0,0,0,0,0,0
+Rockhurst,Damien Watson,DS,5,0,0,0,0,0,0,0,0,0
+Rockhurst,Zachary Carff,OH,5,0,0,0,0,0,1,1,0,0
+Rockhurst,Camden Seaver,OH,5,10,4,23,0,0,1,8,0,2
+Rockhurst,Jack Cioni,OH,5,0,0,0,0,0,0,0,0,0
+Rockhurst,Josh Duett,OH,5,0,0,0,0,0,0,0,0,0
+Rockhurst,Owen Price,L,5,0,0,0,0,0,0,0,0,0
+Rockhurst,Aaron Sallade,O,5,18,6,44,0,0,1,7,3,1
+Rockhurst,Nate Meyer,OH,5,12,8,34,1,0,4,12,0,3
+Missouri S&T,Wesley Yusk,MB,5,3,1,10,0,1,3,2,0,3
+Missouri S&T,Aron Deroy,MB,5,4,0,8,1,0,0,1,0,2
+Missouri S&T,Bailey Mccue,L,5,0,0,0,0,0,0,0,0,0
+Missouri S&T,Nate Barton,O,5,0,0,0,0,0,0,0,0,0
+Missouri S&T,Daniel Mekonen,MB,5,0,0,0,0,0,0,0,0,0
+Missouri S&T,Cooper Chamblee,OH,5,0,0,0,0,0,0,0,0,0
+Missouri S&T,Quentin Huhman,OH,5,0,0,0,0,0,0,0,0,0
+Missouri S&T,Jackson Daugherty,L,5,0,0,0,0,0,0,0,0,0
+Missouri S&T,Ryan Collins,L,5,0,0,0,3,0,0,12,0,0
+Missouri S&T,Tyler Bittel,MB,5,0,0,0,0,0,0,0,0,0
+Missouri S&T,Jack Mcmillen,MB,5,0,0,0,0,0,0,0,0,0
+Missouri S&T,Nathan Jacques,S,5,1,0,1,30,1,3,6,0,1
+Missouri S&T,Trent Massey,OH,5,0,0,0,0,0,0,2,0,0
+Missouri S&T,Will Sutphen,MB,5,17,7,38,1,0,6,7,1,1
+Missouri S&T,Tyler Zippay,S,5,1,0,4,19,0,1,1,0,1
+Missouri S&T,Brooks Elstun,MB,5,0,0,0,0,0,0,0,0,0
+Missouri S&T,Jason Franklin,OH,5,0,0,0,0,0,0,0,0,0
+Missouri S&T,Shay Spadaro,OH,5,19,9,42,2,4,4,7,0,2
+Missouri S&T,Enrique Soto,OH,5,0,0,0,0,0,0,0,0,0
+Missouri S&T,Lucas Tran,O,5,17,11,46,0,0,4,10,0,1
+Missouri S&T,Ben Salanski,MB,5,0,0,0,0,0,0,0,0,0
+Pepperdine,Dylan Gallagher,MB,8,0,0,0,0,0,0,0,0,0
+UC Irvine,Alec Apelian,MB,13,0,0,0,0,0,0,0,0,0
+UC Irvine,Tim Ennis,OH,13,0,0,0,0,0,0,0,0,0
+Penn St.,Peter Chriss,S,5,0,0,0,0,0,0,0,0,0
+Penn St.,Nate Egerstrom,MB,5,0,0,0,0,0,0,0,0,0
+Penn St.,Ryan Pecora,MB,5,0,0,0,0,0,0,0,0,0
+Penn St.,Blainey Jones,OH,5,0,0,0,0,0,0,0,0,0
+Loyola Chicago,Ben Winokur,MB,6,0,0,0,0,0,0,0,0,0
+Loyola Chicago,Ryan Roginski,MB,6,0,0,0,0,0,0,0,0,0
+Southern California,Nick Waldron,MB,3,0,0,0,0,0,0,0,0,0
+Southern California,Jakobi Lange,OH,3,0,0,0,0,0,0,0,0,0
+Belmont Abbey,Austin Kohler,MB,3,0,0,0,0,0,0,0,0,0
+Belmont Abbey,Parker Owens,OH,3,0,0,0,0,0,0,0,0,0
+Ball St.,Eyal Rawitz,MB,9,0,0,0,0,0,0,0,0,0
+UCLA,Matthew Thornton,L,5,0,0,0,0,0,0,0,0,0
+UCLA,Marek Turner,OH,5,0,0,0,0,0,0,0,0,0
+Long Beach St.,Georgi Binev,O,7,0,0,0,0,0,0,0,0,0
+Hawaii,Mitchell Croft,OH,12,0,0,0,0,0,0,0,0,0
+Hawaii,Roman Payne,MB,12,0,0,0,0,0,0,0,0,0

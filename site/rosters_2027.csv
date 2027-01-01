@@ -1,0 +1,473 @@
+team,number,player,pos,year,height,home,checked
+BYU,1,Kyle Zediker,S,So.,"6'5""","Naperville, Illinois",2027-01-01
+BYU,2,Cohen Carter,OH/OPP,Fr.,"6'6""","Gilbert, Arizona",2027-01-01
+BYU,3,Chase Valentine,MB,Fr.,"6'5""","Fruit Heights, Utah",2027-01-01
+BYU,4,Trevor Herget,OH,Fr.,"6'3""","Darien, Connecticut",2027-01-01
+BYU,5,Corbin Batista,OH/OPP,Fr.,"6'7""","St. George, Utah",2027-01-01
+BYU,6,Soren Jepsen,MB,Fr.,"6'10""","Holladay, Utah",2027-01-01
+BYU,7,AJ Cottle,MB,Fr.,"6'8""","Provo, Utah",2027-01-01
+BYU,9,Teilon-Jonathan Tufuga,OH/OPP,Jr.,"6'5""","Long Beach, California",2027-01-01
+BYU,10,Tennison Lighthall,OPP,Fr.,"6'6""","Pleasant View, Utah",2027-01-01
+BYU,11,Jakai Houston,OH,Fr.,"6'7""","Nashville, Tennessee",2027-01-01
+BYU,14,Ian Little,OPP,Jr.,"6'5""","Temecula, California",2027-01-01
+BYU,15,Bernardo Adam,L/OH,Jr.,"6'3""","Itajaí, Santa Catarina, Brazil",2027-01-01
+BYU,16,Connor Oldani,OH,So.,"6'5""","Phoenix, Arizona",2027-01-01
+BYU,20,Evan Olmstead,L,Fr.,"6'0""","Highland, Utah",2027-01-01
+BYU,21,Tyler James Johnson,S,Fr.,"6'3""","Weston, Florida",2027-01-01
+BYU,22,Max Philippe,MB,Fr.,"6'6""","Houston, Texas",2027-01-01
+BYU,24,Robin Lauriac,S,Fr.,"6'6""","Nancy, France",2027-01-01
+Ball St.,1,Tyler Windt,L/OH,2nd,"6'4""","Winter Park, Fla.",2027-01-01
+Ball St.,2,Jack Slight,S,1st,"6'2""","Storm Lake, Iowa",2027-01-01
+Ball St.,3,Nathan Knight,MB,1st,"6'9""","Chicago, Ill.",2027-01-01
+Ball St.,5,Bobby Clapp,L,3rd,"5'10""","Boynton Beach, Fla.",2027-01-01
+Ball St.,6,Nolan Jones,OH,1st,"6'7""","Raleigh, N.C.",2027-01-01
+Ball St.,9,Lucas Machado,S,4th,"6'6""","Canela, Brazil",2027-01-01
+Ball St.,11,Tristan Rowley,OH,2nd,"6'6""","Aurora, Colo.",2027-01-01
+Ball St.,12,Jacob Surette,MB,4th,"6'6""","Riverside, Calif.",2027-01-01
+Ball St.,13,Daniel Fabikovic,OH,4th,"6'9""","Breclav, Czech Republic",2027-01-01
+Ball St.,14,Jason Harris,OH,3rd,"6'6""","Philadelphia, Pa.",2027-01-01
+Ball St.,15,Marty Canavan,OPP,4th,"6'5""","Chicago, Ill.",2027-01-01
+Ball St.,16,Ryan Louis,OPP,3rd,"6'9""","Surprise, Ariz.",2027-01-01
+Ball St.,17,Kai Cousins,OH,3rd,"6'1""","Kanagawa, Japan",2027-01-01
+Ball St.,19,Braydon Savitski-Lynde,MB,4th,"6'7""","Roscoe, Ill.",2027-01-01
+Ball St.,20,Niels Torrellas,OH,1st,"6'5""","Barcelona, Cataluña",2027-01-01
+Ball St.,21,Will Patterson,MB,4th,"6'10""","Loveland, Ohio",2027-01-01
+Ball St.,23,Peter Zurawski,S,4th,"6'6""","Oak Park, Ill.",2027-01-01
+Belmont Abbey,1,Luke Zelnis,OH,Sr.,"6'0""","Lake St. Louis, Mo.",2027-01-01
+Belmont Abbey,2,Cooper Greer,OH,Fr.,"6'3""","Saint Johns, Fla.",2027-01-01
+Belmont Abbey,3,Alejandro Leon,L,Sr.,"6'0""","Miami, Fla.",2027-01-01
+Belmont Abbey,4,Caden Day,OH,Sr.,"6'6""","Gainesville, Fla.",2027-01-01
+Belmont Abbey,5,Maxwell Imig,MB,So.,"6'5""","Madison, Wis.",2027-01-01
+Belmont Abbey,6,Aidan McMahon,S,So.,"6'3""","Mission Viejo, Calif.",2027-01-01
+Belmont Abbey,7,Hudson Tillman,OH/OPP,Fr.,"6'0""","Charlotte, N.C.",2027-01-01
+Belmont Abbey,8,Aidan Acton,OH,Sr.,"6'2""","Yorba Linda, Calif.",2027-01-01
+Belmont Abbey,9,Logan Erickson,OPP,So.,"6'6""","Mission Viejo, Calif.",2027-01-01
+Belmont Abbey,10,Beckett Walsh,MB,Fr.,"6'7""","Raleigh, N.C.",2027-01-01
+Belmont Abbey,11,Connor Crabtree,OH,So.,"6'5""","Ponte Verda Beach, Fla.",2027-01-01
+Belmont Abbey,12,Leyton Ritchie,MB,Jr.,"6'7""","Sun Prairie, Wis.",2027-01-01
+Belmont Abbey,13,TJ Neville,OPP,Jr.,"6'4""","Summerville, S.C.",2027-01-01
+Belmont Abbey,14,Parker Owens,OH,So.,"6'3""","Hanahan, S.C.",2027-01-01
+Belmont Abbey,15,Jude Rotondo,OH,Jr.,"6'5""","Perkasie, Pa.",2027-01-01
+Belmont Abbey,17,Joseph Morris,S,Sr.,"6'6""","Bethesda, Md.",2027-01-01
+Belmont Abbey,18,Isaac McKinney,MB,Fr.,"6'6""","Louisville, Ky.",2027-01-01
+Belmont Abbey,19,Duncan McGehee,OPP/DS,Sr.,"6'0""","Waxhaw, N.C.",2027-01-01
+Belmont Abbey,20,Gabriel Nejad,S,So.,"6'0""","North Miami Beach, Fla.",2027-01-01
+Belmont Abbey,22,Carson Pearce,L,Sr.,"5'10""","Waxhaw, N.C.",2027-01-01
+Belmont Abbey,23,Michael Ratajesak,S/L,So.,"5'8""","Troutman, N.C.",2027-01-01
+Belmont Abbey,24,Timothy OuYang,OH,So.,"6'3""","North Potomac, Md.",2027-01-01
+Belmont Abbey,25,Zeke Jarzyniecki,OH/DS,Sr.,"5'11""","Indianapolis, Ind.",2027-01-01
+Belmont Abbey,26,Joseph Rinaldi,L,So.,"5'10""","Hopkins, Minn.",2027-01-01
+Belmont Abbey,28,Colin Townes,MB,Fr.,"6'7""","Charlotte, N.C.",2027-01-01
+CSUN,1,Stilian Delibosov,MB,R-So.,"6'6""","Razlog, Bulgaria",2027-01-01
+CSUN,2,Malakai Tuakoi,S,Fr.,"6'5""","Los Angeles, CA",2027-01-01
+CSUN,3,Jelani Conteh,OPP,Fr.,"6'7""","London, England",2027-01-01
+CSUN,5,Joao Avila,OH,Jr.,"6'1""","Rio de Janeiro, Brazil",2027-01-01
+CSUN,6,Hank Kaufman,OH,Jr.,"6'5""","Santa Clarita, CA",2027-01-01
+CSUN,7,Logan Spencer,S,So.,"6'0""","Colorado Springs, CO",2027-01-01
+CSUN,8,Chris Karnezis,L,Sr.,"6'1""","Park Ridge, IL",2027-01-01
+CSUN,10,Owen Douphner,S,Jr.,"6'7""","Stevenson Ranch, CA",2027-01-01
+CSUN,11,Malcolm King,MB,Sr.,"6'5""","Long Beach, CA",2027-01-01
+CSUN,12,Boaz Serson,OH,Jr.,"6'4""","Kfar Saba, Israel",2027-01-01
+CSUN,13,Santiago Mendoza,OH,Sr.,"6'4""","Asuncion, Paraguay",2027-01-01
+CSUN,14,Kenyon Wickliffe,MB,Fr.,"6'4""","Las Vegas, NV",2027-01-01
+CSUN,15,Nir Eitan,MB,Sr.,"6'6""","Tel-Mond, Israel",2027-01-01
+CSUN,17,Bugra Bayrak,OH,Fr.,"6'5""","Canakkale, Turkey",2027-01-01
+CSUN,18,Jalen Phillips,OPP,Sr.,"6'5""","Anaheim, CA",2027-01-01
+CSUN,20,Joao Favarim,MB,Jr.,"6'7""","Curitiba, Brazil",2027-01-01
+CSUN,21,Noah Douphner,OH,So.,"6'7""","Stevenson Ranch, CA",2027-01-01
+CSUN,23,Grayson Albers,MB,So.,"6'8""","Sacramento, CA",2027-01-01
+Daemen,1,Jack Granville,OH/DS,Fr.,"6'0""","West Seneca, N.Y.",2027-01-01
+Daemen,2,Alex Ondo,S,Fr.,"6'3""","Worthington, Ohio",2027-01-01
+Daemen,3,Lucas Pynn,DS,So.,"6'1""","Lockport, N.Y.",2027-01-01
+Daemen,4,Lucas Rondone,OH,Fr.,"6'4""","San Francisco, Calif.",2027-01-01
+Daemen,5,Peter Leicht,OH,R-Jr.,"6'4""","Brockport, N.Y.",2027-01-01
+Daemen,7,Eddie Kwarciak,OH,R-Jr.,"6'2""","Grand Island, N.Y.",2027-01-01
+Daemen,8,Rocco Lucci,S,So.,"6'3""","Clarence, N.Y.",2027-01-01
+Daemen,9,Bradyn Winters,S,Sr.,"6'5""","Coraopolis, Pa.",2027-01-01
+Daemen,11,Harrison Vargo,MB/RS,So.,"6'7""","Allentown, Pa.",2027-01-01
+Daemen,12,Augustine Freeman,OH,Fr.,"6'5""","Albany, N.Y.",2027-01-01
+Daemen,13,Jonas Drum,OH,R-So.,"6'2""","Hamburg, N.Y.",2027-01-01
+Daemen,14,Jeremiah Laird,MB/RS,So.,"6'7""","Canandaigua, N.Y.",2027-01-01
+Daemen,15,Aiden Wilson,DS,Fr.,"5'7""","Eagan, Minn.",2027-01-01
+Daemen,16,Brody Montgomery,RS,R-So.,"6'6""","Arvada, Colo.",2027-01-01
+Daemen,17,Patrick Mullen,RS,R-Jr.,"6'4""","Farmingdale, N.J.",2027-01-01
+Daemen,20,Kyle Zumstein,MB,Fr.,"6'6""","Plainfield, Ill.",2027-01-01
+Daemen,21,Aidan White,OH,R-So.,"6'6""","Fairport, N.Y.",2027-01-01
+Hawaii,1,Louis Sakanoko,OH/OPP,Sr.,"6'5""","Paris, France",2027-01-01
+Hawaii,2,Kanalu Akana,S,Fr.,"6'0""","Honolulu, O‘ahu",2027-01-01
+Hawaii,3,‘Elau Hoopai-Waikoloa,OH,Fr.,"6'4""","Hana, Maui",2027-01-01
+Hawaii,4,Kainoa Wade,OPP,Jr.,"6'10""","Kailua, O‘ahu",2027-01-01
+Hawaii,6,Matthew Wheels,L/DS,R-So.,"5'10""","Huntington Beach, Calif.",2027-01-01
+Hawaii,7,Adrien Roure,OH,Jr.,"6'5""","Lyon, France",2027-01-01
+Hawaii,8,Magnus Hettervik,S,So.,"6'7""","Stavanger, Norway",2027-01-01
+Hawaii,9,Justin Todd,OH,R-Jr.,"6'9""","Houston, Texas",2027-01-01
+Hawaii,11,"Tobias ""Tobi"" Willimek",OH,Fr.,"6'9""","Vienna, Austria",2027-01-01
+Hawaii,12,Riley Haine,OH,Gr.,"6'5""","Honolulu, O‘ahu",2027-01-01
+Hawaii,13,Tread Rosenthal,S,Sr.,"6'11""","Austin, Texas",2027-01-01
+Hawaii,15,Kai Taylor,OH/L,R-Sr.,"6'2""","Costa Mesa, Calif.",2027-01-01
+Hawaii,16,Ofeck Hazan,MB,Jr.,"6'6""","Zikhron-Ya'akov, Israel",2027-01-01
+Hawaii,19,Alex Parks,MB,R-Sr.,"6'7""","Honolulu, O‘ahu",2027-01-01
+Hawaii,20,Trevell Jordan,MB,Jr.,"6'10""","Mesa, Ariz.",2027-01-01
+Hawaii,22,Quintin Greenidge,L,Sr.,"5'8""","Cambridge, Ontario, Canada",2027-01-01
+Hawaii,33,Roman Payne,MB,Fr.,"7'0""","Carlsbad, Calif.",2027-01-01
+Lewis,1,Frederick Krueger-Beer,MB,R-Jr.,"6'9""","Milwaukee, Wis.",2027-01-01
+Lewis,2,Cameron Hoying,S/OH,R-Jr.,"6'9""","Columbus, Ohio",2027-01-01
+Lewis,3,Ben Boron,OH/OPP,So.,"6'6""","Grayslake, Ill.",2027-01-01
+Lewis,4,Eran Halachmi,L,Fr.,"6'1""","Magal, Israel",2027-01-01
+Lewis,6,Zach Pekol,MB,R-Jr.,"6'9""","Joliet, Ill.",2027-01-01
+Lewis,7,Gauthier Brozak,OH,So.,"6'5""","Liege, Belgium",2027-01-01
+Lewis,8,Luke Pekol,OPP,R-Jr.,"6'9""","Joliet, Ill.",2027-01-01
+Lewis,9,Josh Weyerhaeuser,MB,R-Sr.,"6'7""","Gurnee, Ill.",2027-01-01
+Lewis,10,Shawn Baggs Jr.,MB,R-Sr.,"6'8""","Gilbert, Ariz.",2027-01-01
+Lewis,11,Kyle Chapman,OH/OPP,So.,"6'5""","Sugar Land, Texas",2027-01-01
+Lewis,12,Aidan Syswerda,OH,Fr.,"6'6""","Wheaton, Ill.",2027-01-01
+Lewis,13,Tyler Walenga,OH,R-Jr.,"6'2""","Frankfort, Ill.",2027-01-01
+Lewis,14,Diego Estrada,S,Sr.,"6'4""","Ponce, Puerto Rico",2027-01-01
+Lewis,15,Logan Chen,S,Jr.,"6'7""","Lake Mary, Fla.",2027-01-01
+Lewis,16,Cole Sweitzer,OH,R-Sr.,"6'4""","Middleton, Wis.",2027-01-01
+Lewis,19,Ian Schuller,OPP/OH,Gr.,"6'5""","Downers Grove, Ill.",2027-01-01
+Lewis,20,Wyatt Jones,S,So.,"6'8""","Lake Zurich, Ill.",2027-01-01
+Lewis,22,Preston Fixemer,MB,R-Fr.,"7'2""","Omaha, Neb.",2027-01-01
+Lewis,23,Deyan Todorov,OH,Sr.,"6'5""","Sofia, Bulgaria",2027-01-01
+Lewis,24,Tyler Vasquez,L,Jr.,"5'9""","Bolingbrook, Ill.",2027-01-01
+Lewis,27,Carter Johnson,UT,Jr.,,"Plainfield, Ill.",2027-01-01
+Lewis,,Brody Lee-Caracci,OH,Fr.,"6'5""","La Grange, Ill.",2027-01-01
+Lewis,,Tomasz Lobas,OH/OPP,Fr.,"6'6""","Burr Ridge, Ill.",2027-01-01
+Lewis,,Papaa Ofori,MB,Fr.,"6'6""","Joliet, Ill.",2027-01-01
+Lewis,,Lorenzo Rivera,OH,R-So.,"6'5""","Carolina, Puerto Rico",2027-01-01
+Lewis,,Tate Sorensen,MB,Fr.,"6'9""","Arden Hills, Minn.",2027-01-01
+Lewis,,Elijah Zambrencia,OH,Fr.,"6'5""","O'Fallon, Ill.",2027-01-01
+Lewis,,David Zwahlen,L,Fr.,"6'2""","Henderson, Nev.",2027-01-01
+Lindenwood,1,Jamari Griffin,OH,So.,"6'2""","Baltimore, MD.",2027-01-01
+Lindenwood,2,Brendan Schoeberl,L,Sr.,"6'2""","Oak Lawn, Ill.",2027-01-01
+Lindenwood,3,Cash Essert,OH,Fr.,"6'8""","Redondo Beach, CA",2027-01-01
+Lindenwood,4,Jorris Mueller,S,Fr.,"6'1""","Hofheim am Taunus, Germany",2027-01-01
+Lindenwood,5,Matt Muehlnickel,OH,So.,"6'3""","Frankfurt, IL.",2027-01-01
+Lindenwood,6,Caden Whiteside,OH,Jr.,"6'4""","Powell, Ohio",2027-01-01
+Lindenwood,7,Gabriel Vieira,OH/OPP,Sr.,"6'9""","Belo Horizonte, Brazil",2027-01-01
+Lindenwood,8,Nick Dvorak,MB,Jr.,"6'8""","Fresno, CA.",2027-01-01
+Lindenwood,9,Brett Novak,S,So.,"6'6""","Lancaster, CA",2027-01-01
+Lindenwood,10,Luke Kraft,OPP,Sr.,"6'5""","Kirkwood, MO.",2027-01-01
+Lindenwood,11,Aidan Akkawi,OH,So.,"6'4""","Downers Grove, IL",2027-01-01
+Lindenwood,12,Lincoln Geist,L,Jr.,"6'0""","Westmont, Ill.",2027-01-01
+Lindenwood,14,Luke Koster,S,Sr.,"6'5""","Geneva, Ill.",2027-01-01
+Lindenwood,15,Jake Schreiner,OH,Jr.,"6'4""","Winfield, Ill.",2027-01-01
+Lindenwood,18,Ty Baumgarth,MB,Sr.,"6'8""","Chandler, Ariz.",2027-01-01
+Lindenwood,23,Aidan Curcuru,MB,Sr.,"6'6""","Oakville, Mo.",2027-01-01
+Lindenwood,24,Amir Grant,MB,Jr.,"6'5""","Los Angeles, Calif.",2027-01-01
+Lindenwood,25,Owen Walsh,MB,Sr.,"6'5""","Cincinnati, Ohio",2027-01-01
+Long Beach St.,1,Jackson Cryst,MB,So.,"6'10""","Long Beach, Calif.",2027-01-01
+Long Beach St.,2,Myles Jordan,OH,So.,"6'5""","Houston, Texas",2027-01-01
+Long Beach St.,4,Logan Gray,OH,Fr.,"6'7""","Chandler, Ariz.",2027-01-01
+Long Beach St.,5,Isaiah Preuitt,MB,Jr.,"6'7""","Happy Valley, Ore.",2027-01-01
+Long Beach St.,6,Finn Kearney,OPP,Jr.,"6'5""","Phoenix, Ariz.",2027-01-01
+Long Beach St.,8,Jette Estes,OH,So.,"6'3""","Los Alamitos, Calif.",2027-01-01
+Long Beach St.,9,Joosep Kurik,OH,Fr.,"6'8""","Tallinn, Estonia",2027-01-01
+Long Beach St.,11,Kellen Larson,L,Jr.,"5'10""","Irvine, Calif.",2027-01-01
+Long Beach St.,12,Alex Kandev,OH,Jr.,"6'7""","Sofia, Bulgaria",2027-01-01
+Long Beach St.,13,Lucas Helle,S,Fr.,"6'4""","Spartanburg, S.C.",2027-01-01
+Long Beach St.,16,Micah Sybesma,MB,Gr.,"6'7""","Bellflower, Calif.",2027-01-01
+Long Beach St.,17,Keagin Christenson,S,Jr.,"5'10""","Phoenix, Ariz.",2027-01-01
+Long Beach St.,21,Braedon Marquardt,MB,Jr.,"6'5""","Anaheim Hills, Calif.",2027-01-01
+Long Beach St.,23,Owen Weekes,OH,Jr.,"6'8""","Winnipeg, Manitoba",2027-01-01
+Long Beach St.,24,Victor Loiola,OH,Jr.,"6'4""","Manhattan Beach, Calif.",2027-01-01
+Long Beach St.,26,Jake Pazanti,S,So.,"6'3""","Huntington Beach, Calif.",2027-01-01
+Long Beach St.,31,Daniil Hershtynovich,OPP,Sr.,"6'9""","Toronto, Ontario",2027-01-01
+Long Beach St.,34,Nate Baddeley,OH,Jr.,"6'5""","Seal Beach, Calif.",2027-01-01
+Long Beach St.,41,Ben Bayer,L,Fr.,"6'1""","Menomonee Falls, Wis.",2027-01-01
+Loyola Chicago,2,Ben Winokur,MB,Jr.,"6'5""","Huntington Beach, Calif.",2027-01-01
+Loyola Chicago,3,Matthew Kelly,L,Fr.,"6'3""","Manhattan Beach, Calif.",2027-01-01
+Loyola Chicago,6,Sergej Jokanovic,S,Gr.,"6'1""","Cannes, France",2027-01-01
+Loyola Chicago,7,Jake Read,OH,Sr.,"6'4""","Newport Beach, Calif.",2027-01-01
+Loyola Chicago,8,Aleksandar Sosa,OPP,Sr.,"6'8""","Zrenjanin, Serbia",2027-01-01
+Loyola Chicago,9,Stanislaw Chacinski,OH,Jr.,"6'7""","Warsaw, Poland",2027-01-01
+Loyola Chicago,10,Luka Lojic,OPP,Fr.,"6'6""","Bar, Montenegro",2027-01-01
+Loyola Chicago,12,Caden Van Buren,OH,Fr.,"6'3""","Cross Plains, Wis.",2027-01-01
+Loyola Chicago,13,Thomas Vesty,S,Fr.,"6'4""","Christchurch, New Zealand",2027-01-01
+Loyola Chicago,15,Wil Hatch,MB,Sr.,"6'9""","Mill Valley, Calif.",2027-01-01
+Loyola Chicago,16,Alex Smits Van Oyen,S/OPP,Sr.,"6'6""","Las Vegas, Nev.",2027-01-01
+Loyola Chicago,17,Nicola Konstantinov,OH,Fr.,"6'7""","Sofia, Bulgaria",2027-01-01
+Loyola Chicago,19,Owen Smith,L,Jr.,"5'10""","San Jose, Calif.",2027-01-01
+Loyola Chicago,22,Lukas Anderson,OPP,Sr.,"6'4""","Manhattan Beach, Calif.",2027-01-01
+Loyola Chicago,24,Ayden DesLauriers,OH,So.,"6'3""","East Port, N.Y.",2027-01-01
+Loyola Chicago,27,Aidan Klein,MB,Sr.,"6'9""","Evanston, Ill.",2027-01-01
+Loyola Chicago,29,Tyler Howard,OH,Sr.,"6'4""","Anaheim Hills, Calif.",2027-01-01
+Loyola Chicago,31,Gavin O'Brien,MB,Sr.,"6'8""","Naperville, Ill.",2027-01-01
+Maryville (MO),1,Peter Soczewka,OH,Sr.,"6'3""","London, England",2027-01-01
+Maryville (MO),2,Bryson Berry,OH,So.,"6'2""","Machesney Park, Ill.",2027-01-01
+Maryville (MO),3,Aidan Whitemountain,L,Jr.,"6'3""","Webster Groves, Mo.",2027-01-01
+Maryville (MO),5,Makai Scott,OH,Sr.,"6'0""","Granbury, Texas",2027-01-01
+Maryville (MO),7,Nathan Mungcal,L/DS,Fr.,"5'8""","Tinley Park, Ill.",2027-01-01
+Maryville (MO),8,Jake Usher,S,R-Jr.,"6'3""","Allen, Texas",2027-01-01
+Maryville (MO),9,Georgios Kouvaras,OH,So.,"6'4""","Athens, Greece",2027-01-01
+Maryville (MO),10,Eli Robinson,S,Fr.,"6'1""","Kansas City, Mo.",2027-01-01
+Maryville (MO),12,Mark Ensalaco,OPP,Sr.,"6'5""","Clovis, Calif.",2027-01-01
+Maryville (MO),14,Aaron Moloparambil,L,Fr.,"5'11""","Flemington, N.J.",2027-01-01
+Maryville (MO),15,Arezzio Rietti,MB,Sr.,"6'7""","San Pedro Sula, Honduras",2027-01-01
+Maryville (MO),16,AJ Robateau,MB,R-Sr.,"6'7""","Oak Park, Ill.",2027-01-01
+Maryville (MO),19,Tristan Benbow,MB,Jr.,"6'4""","Bolingbrook, Ill.",2027-01-01
+Maryville (MO),21,Ezra Maupin,MB,R-So.,"6'4""","St. Louis, Mo.",2027-01-01
+Maryville (MO),22,Nathan Stone,L,So.,"5'10""","Bolingbrook, Ill.",2027-01-01
+Maryville (MO),23,Ethan Tran,OPP,So.,"6'2""","Wildwood, Mo.",2027-01-01
+Maryville (MO),24,Alex Engels,L/DS,Jr.,"6'2""","San Diego, Calif.",2027-01-01
+Maryville (MO),42,Tyler Sobieralski,OH,Jr.,"6'3""","Indianapolis, Ind.",2027-01-01
+Maryville (MO),57,Luke Martinez,MB,So.,"6'6""","Glendale, Mo.",2027-01-01
+Missouri S&T,1,Jack Cioni,OH,Jr.,"6'4""","Palatine, IL",2027-01-01
+Missouri S&T,2,Brady Schlitchter,L,Fr.,"5'8""","La Grange, IL",2027-01-01
+Missouri S&T,4,Tyler Johnwick,MB,Sr.,"6'8""","Lombard, IL",2027-01-01
+Missouri S&T,5,Cole Hoehn,OH,So.,"6'2""","Chesterfield, MO",2027-01-01
+Missouri S&T,6,Colin Donaldson,MB,Fr.,"6'5""","Edwardsville, IL",2027-01-01
+Missouri S&T,7,Jason Campbell,OH,Fr.,"5'11""","St. Charles, MO",2027-01-01
+Missouri S&T,8,Jackson Campbell,OPP,Jr.,"6'3""","St. Charles, MO",2027-01-01
+Missouri S&T,9,Adam Koniecko,MB,Sr.,"6'5""","Bartlett, IL",2027-01-01
+Missouri S&T,10,Jaydon Capers,OH,Fr.,"6'4""","Fort Wayne, IN",2027-01-01
+Missouri S&T,12,Henry Small,OPP,Fr.,"6'2""","St. Louis, MO",2027-01-01
+Missouri S&T,13,Caleb Lewis,MB,Fr.,"6'5""","Raymore, MO",2027-01-01
+Missouri S&T,15,Josh Duett,OH,5th,"6'2""","Grain Valley, Mo.",2027-01-01
+Missouri S&T,17,Aris Maurukas,OH,So.,"6'0""","Lisle, IL",2027-01-01
+Missouri S&T,18,Damien Watson,DS,Jr.,"5'11""","Belleville, IL",2027-01-01
+Missouri S&T,20,Spencer Duvall,S,So.,"6'3""","Chesterfield, MO",2027-01-01
+Missouri S&T,21,Grant Edmonds,S,Sr.,"6'2""","Huntington Beach, CA",2027-01-01
+Missouri S&T,22,Brendan Laury,L,So.,"6'0""","Fenton, MO",2027-01-01
+Missouri S&T,24,Harris Robinson,S,So.,"6'0""","Washington, MO",2027-01-01
+Missouri S&T,25,Bartosz Chmielewski,L,Sr.,"6'1""","Aurora, IL",2027-01-01
+Mount Olive,0,Luke Fredekind,S,So.,"6'4""","Liberty Lake, WA",2027-01-01
+Mount Olive,1,Lucca Sant'Anna,L,So.,"5'11""","Miami, Fla.",2027-01-01
+Mount Olive,2,Wyatt Jones,S,Jr.,"6'0""","Beavercreek, Ohio",2027-01-01
+Mount Olive,3,Christos Savvidis,OH,Sr.,"6'3""","Limassol, Cyprus",2027-01-01
+Mount Olive,4,Maksim Kazanov,MB,Sr.,"6'6""","Moscow, Russia",2027-01-01
+Mount Olive,5,Jordan Brockman,L,Jr.,"5'9""","Cincinnati, OH",2027-01-01
+Mount Olive,7,Brooks Ignosci,OH,So.,"6'3""","San Clemente, CA",2027-01-01
+Mount Olive,8,Andre Mills,OPP,Sr.,"6'4""","Fort Lauderdale, FL",2027-01-01
+Mount Olive,9,Patterson Heilman,MB,So.,"6'7""","Atlanta, GA",2027-01-01
+Mount Olive,11,Jake Bedoya,MB,So.,"6'5""","Miami, Fla.",2027-01-01
+Mount Olive,13,Nikilas Blumenstock,MB/OPP,So.,"6'3""","Dayton,OH",2027-01-01
+Mount Olive,16,Lucas Olszewski,OH,Jr.,"6'5""","Chicago, Ill.",2027-01-01
+Mount Olive,17,James Gonzales,S,Fr.,"5'10""","Virginia Beach, VA",2027-01-01
+Mount Olive,21,Saxon Fuller,OPP,So.,"6'5""","Edgewood, MD",2027-01-01
+Mount Olive,27,James Caleo,OH,Fr.,"6'0""","Orlando, FL",2027-01-01
+Mount Olive,29,Jack Weeden,L,Fr.,"5'11""","Brisbane, Australia",2027-01-01
+NJIT,1,Harrison Girard,OH,Jr.,"6'4""","Greenwich, CT",2027-01-01
+NJIT,2,Andre Aleixo,OH,So.,"6'4""","Brasília, Brazil",2027-01-01
+NJIT,3,Bruno Figueiredo,S,Jr.,"6'3""","Rio de Janeiro, Brazil",2027-01-01
+NJIT,4,Adam Uryniuk,S,So.,"6'4""","Weehawken, NJ",2027-01-01
+NJIT,5,Daniel Latkowski,MB,So.,"6'5""","Avenel, NJ",2027-01-01
+NJIT,7,Leo Fontaine,OH,Fr.,"6'4""","Elizabeth, NJ",2027-01-01
+NJIT,8,Parker Moorhead,OH,R-Jr.,"6'5""","Glen Ellyn, IL",2027-01-01
+NJIT,9,Diego Lopez,OH,Sr.,"6'1""","San Juan, Puerto Rico",2027-01-01
+NJIT,11,Ian Nguyen,OH,Sr.,"6'3""","Irvine, CA",2027-01-01
+NJIT,12,Alex Heins,MB,So.,"6'6""","Hermosa Beach, CA",2027-01-01
+NJIT,13,Philip Hanna,MB,Fr.,"6'5""","Winter Park, FL",2027-01-01
+NJIT,14,Gustavo Chrcanovic,OH,So.,"6'3""","Belo Horizonte, Brazil",2027-01-01
+NJIT,15,Ron Tidhar,L,Sr.,"6'0""","Ramat Gan, Israel",2027-01-01
+NJIT,16,Brody Stuttgen,S,R-So.,"6'5""","Middleton, WI",2027-01-01
+NJIT,17,Arkaidiy Rivkin,RS/OPP,Fr.,"6'7""","Syosset, NY",2027-01-01
+NJIT,19,Wiktor Nowak,OPP,Jr.,"6'10""","Siedlce, Poland",2027-01-01
+Ohio St.,1,Tomasz Wisniakowski,L,So.,"6'0""","Pensacola, Florida",2027-01-01
+Ohio St.,2,Christian Teresi,S,So.,"6'4""",Chicago,2027-01-01
+Ohio St.,3,Owen Pickering,OH,Sr.,"6'1""","Ottawa, Ontario",2027-01-01
+Ohio St.,4,Drew Hudson,L,Jr.,"6'2""","Bowling Green, Kentucky",2027-01-01
+Ohio St.,5,Daniel Henwood Rodriguez,S,Jr.,"6'3""","Guaynabo, Puerto Rico",2027-01-01
+Ohio St.,6,Piotr Filip,OH,Fr.,"6'7""","Warsaw, Poland",2027-01-01
+Ohio St.,8,Carter Weight,MB,So.,"6'8""","State College, Pennsylvania",2027-01-01
+Ohio St.,10,Eliel Salva-Torres,MB,Sr.,"6'4""","Arecibo, Puerto Rico",2027-01-01
+Ohio St.,12,Ian Nolte,OH,Jr.,"6'5""","Long Beach, California",2027-01-01
+Ohio St.,13,Brady Jones,MB,So.,"6'5""","Loveland, Ohio",2027-01-01
+Ohio St.,14,Joe Taggart,OH,Fr.,"6'8""","Cincinnati, Ohio",2027-01-01
+Ohio St.,15,Zach Maples,OPP,Fr.,"6'7""","Fair Oaks, California",2027-01-01
+Ohio St.,16,Doolin Stober,MB,Fr.,"6'8""","Gibsonia, Pennsylvania",2027-01-01
+Ohio St.,17,Tyler Tharpe,OPP,Sr.,"6'8""",Chicago,2027-01-01
+Ohio St.,20,Jack Ragon,OH,Fr.,"6'7""","Cleveland, Ohio",2027-01-01
+Ohio St.,21,Aaron Grimm,MB,Sr.,"6'7""","Louisville, Kentucky",2027-01-01
+Ohio St.,26,Nate Flayter,S,Sr.,"6'4""","Hales Corners, Wisconsin",2027-01-01
+Penn St.,1,Thomas Demps IV,OH,Fr.,"6'5""","Raleigh, N.C.",2027-01-01
+Penn St.,2,Bennett Wilson,OH,Jr.,"6'4""","Clifton Park, N.Y.",2027-01-01
+Penn St.,3,Carter Dittman,OH,Sr.,"6'4""","Fairport, N.Y.",2027-01-01
+Penn St.,4,Kyle Fagan,OH,So.,"6'3""","Stony Brook, N.Y.",2027-01-01
+Penn St.,5,Tristan Hassell,OPP,So.,"6'6""","Toronto, Ont.",2027-01-01
+Penn St.,6,Peter Chriss,S,R-Fr.,"6'6""","Menlo Park, Calif.",2027-01-01
+Penn St.,7,Drake Foley,OH/L,Fr.,"6'6""","Newport Beach, Calif.",2027-01-01
+Penn St.,8,Jaidyn Bethel,OH,R-So.,"6'5""",,2027-01-01
+Penn St.,9,Gaige Gabriel,MB,Jr.,"6'8""","Birdsboro, Pa.",2027-01-01
+Penn St.,10,Michael Schwob,S,Sr.,"6'6""","Annapolis, Md.",2027-01-01
+Penn St.,11,Matija Grbić,OH,R-Fr.,"6'4""","Zabalj, Serbia",2027-01-01
+Penn St.,12,Sean Harvey,OH,Sr.,"6'7""","Bartlett, Ill.",2027-01-01
+Penn St.,13,Kyle Charles,S,Jr.,"6'7""","Lititz, Pa.",2027-01-01
+Penn St.,14,Zach Stowe,MB,R-Jr.,"6'7""","Nicholasville, Ky.",2027-01-01
+Penn St.,15,Matthew Luoma,OH/OPP,R-Sr.,"6'7""","Phoenix, Ariz.",2027-01-01
+Penn St.,16,Luc Soerensen,MB,Fr.,"6'7""","Meadville, Pa.",2027-01-01
+Penn St.,18,Trevor Whittemore,OH,Fr.,"6'4""","Cumming, Ga.",2027-01-01
+Penn St.,19,Christian Couch,OPP,R-So.,"6'7""","Forest Hill, Md.",2027-01-01
+Penn St.,20,Isiah Powell,MB,Fr.,"6'8""","Silver Spring, Md.",2027-01-01
+Penn St.,21,Nate Egerstrom,MB,R-Jr.,"6'8""","Calabasas, Calif.",2027-01-01
+Pepperdine,1,Jayden Bargiel,MB,Jr.,"6'10""","O'Fallon, Ill.",2027-01-01
+Pepperdine,2,Zach Chapin,L,Jr.,"6'1""","Manhattan Beach, Calif.",2027-01-01
+Pepperdine,3,Tobias Prichystal,MB,Fr.,"6'10""","Bašt, Czech Republic",2027-01-01
+Pepperdine,4,Noe Matthey,MB,So.,"6'7""","Weinfelden, Switzerland",2027-01-01
+Pepperdine,5,Andrej Polomac,S,Sr.,"6'6""","Gornji Milanovac, Serbia",2027-01-01
+Pepperdine,6,JP Wardy,OH,Fr.,"6'4""","Manhattan Beach, Calif.",2027-01-01
+Pepperdine,7,Killian Donovan,OH,Jr.,"6'4""","Sydney, Australia",2027-01-01
+Pepperdine,8,Jensen Pascua,S,R-So.,"6'3""","Castle Rock, Colo.",2027-01-01
+Pepperdine,9,Grant Lamoureux,OH,R-So.,"6'10""","Clemmons, N.C.",2027-01-01
+Pepperdine,10,Cole Hartke,OH/OPP,Jr.,"6'11""","Barrington, Ill.",2027-01-01
+Pepperdine,11,Ryan Graves,S,Sr.,"6'4""","Irvine, Calif.",2027-01-01
+Pepperdine,17,Aidan Tune,OH,5th,"6'1""","Honolulu, Hawai'i",2027-01-01
+Pepperdine,18,Vincent Coello,OH/OPP,Jr.,"6'7""","New Berlin, Wis.",2027-01-01
+Pepperdine,22,Jose Gomez,OH,Jr.,"6'4""","Trinidad, Cuba",2027-01-01
+Pepperdine,23,William Whidden,MB,Jr.,"6'7""","San Clemente, Calif.",2027-01-01
+Pepperdine,24,Matt Mazur,OPP,R-Jr.,"6'9""","Lancaster, N.Y.",2027-01-01
+Pepperdine,25,Tyler Alden,OH,Jr.,"6'4""","Santa Cruz, Calif.",2027-01-01
+Pepperdine,40,Ford Harman,OH/L,Jr.,"6'0""","Santa Barbara, Calif.",2027-01-01
+Pepperdine,44,Vuk Kulpinac,OH,Fr.,"6'7""","Novi Sad, Serbia",2027-01-01
+Purdue Fort Wayne,1,Carlo Huisden,OH,So.,"6'2""","Westfield, Ind.",2027-01-01
+Purdue Fort Wayne,2,Ryan Uridel,MB,R-So.,"6'5""","Stow, Ohio",2027-01-01
+Purdue Fort Wayne,3,Andrew Mayer,L,Sr.,"6'3""","Indianapolis, Ind.",2027-01-01
+Purdue Fort Wayne,4,Hunter Hopkins,S,Jr.,"6'5""","Blackburn, Victoria, Australia",2027-01-01
+Purdue Fort Wayne,5,Casey Lyons,MB,Sr.,"6'7""","Mililani, Hawaii",2027-01-01
+Purdue Fort Wayne,6,Raul Papaleo Jr.,L,Sr.,"6'0""","Caguas, Puerto Rico",2027-01-01
+Purdue Fort Wayne,7,Vince Spadoni,OH,So.,"6'6""","Winfield, Ill.",2027-01-01
+Purdue Fort Wayne,8,Mateo Foronda,S,Fr.,"6'4""","Weston, Fla.",2027-01-01
+Purdue Fort Wayne,11,Jean Paul Gonzalez,OH,So.,"6'5""","San Juan, Puerto Rico",2027-01-01
+Purdue Fort Wayne,13,Owen Banner,OH/OPP,Jr.,"6'5""","Huntington Beach, Calif.",2027-01-01
+Purdue Fort Wayne,14,Kaden Fosdick,OPP,Sr.,"6'6""","Middleton, Wis.",2027-01-01
+Purdue Fort Wayne,15,JP Candrian,OH,Jr.,"6'7""","Winter Garden, Fla.",2027-01-01
+Purdue Fort Wayne,16,Logan Muir,OPP,Sr.,"6'6""","Mountain View, Calif.",2027-01-01
+Purdue Fort Wayne,17,Drew Blonski,S,So.,"6'5""","Franklin, Wis.",2027-01-01
+Purdue Fort Wayne,18,Ethan Skalski,OH/OPP,So.,"6'6""","West Seneca, N.Y.",2027-01-01
+Purdue Fort Wayne,19,Brody McAfee,OPP/MB,Sr.,"6'6""","Westfield, Ind.",2027-01-01
+Purdue Fort Wayne,20,Nolan Cocat,MB,Fr.,"6'10""","Roselle, Ill.",2027-01-01
+Purdue Fort Wayne,22,Mitch Croft,OH/OPP/MB,Jr.,"6'9""","Melbourne, Australia",2027-01-01
+Roberts Wesleyan,1,Connor Latta,OH,So.,"6'7""","Minooka, IL",2027-01-01
+Roberts Wesleyan,5,Aidan Erickson,S,Fr.,"6'4""","Latham, NY",2027-01-01
+Roberts Wesleyan,7,Kaidan Krchniak,OH,Sr.,"6'2""","Lockport, NY",2027-01-01
+Roberts Wesleyan,8,Brody Schneider,OPP,Fr.,"6'4""","Missoula, MT",2027-01-01
+Roberts Wesleyan,13,Gavin Terp,MB,So.,"6'5""","Webster, NY",2027-01-01
+Roberts Wesleyan,15,Jayce Moore,OH,So.,"6'2""","Wilmington, NC",2027-01-01
+Roberts Wesleyan,16,Patrick Bodecker,OH/OPP,Jr.,"6'4""","East Aurora, NY",2027-01-01
+Roberts Wesleyan,17,Victor Monaco,L,Jr.,"5'10""","Port St. Lucie, FL",2027-01-01
+Roberts Wesleyan,18,Griffin Monrad,OPP,Sr.,"6'3""","Webster, NY",2027-01-01
+Roberts Wesleyan,20,Landon Brouwer,S,Jr.,"6'3""","Shorewood, IL",2027-01-01
+Roberts Wesleyan,21,Paul Fillion,OH/MB,Sr.,"6'3""","Greece, NY",2027-01-01
+Roberts Wesleyan,22,Liam O'Keefe,OPP/L,Jr.,"6'0""","West Seneca, NY",2027-01-01
+Roberts Wesleyan,24,Ryan DeJohn,OH,Jr.,"5'11""","Irondequoit, NY",2027-01-01
+Roberts Wesleyan,26,Jordan Hoover,MB,So.,"6'6""","Pittsburgh, PA",2027-01-01
+Roberts Wesleyan,31,Andrew Lam,L/DS,So.,"6'0""","Potomac, MD",2027-01-01
+Roberts Wesleyan,44,Nate Worden,DS,Jr.,"6'2""","Webster, NY",2027-01-01
+Sacred Heart,1,Gian Paolo Pido,L,Sr.,"5'9""","Fontana, Calif.",2027-01-01
+Sacred Heart,2,Jack Chow,OH,Sr.,"6'3""","Syosset, N.Y.",2027-01-01
+Sacred Heart,3,Aleksa Mandic,OH,Sr.,"6'5""","Brcko, Republic of Srpska",2027-01-01
+Sacred Heart,4,Jaron Popp,OH,Sr.,"6'6""","South Setauket, N.Y.",2027-01-01
+Sacred Heart,5,Ephraim Abhulime,MB,Jr.,"6'7""","Providence, RI",2027-01-01
+Sacred Heart,6,Quinton Toney,OH,So.,"6'2""","San Antonio, TX",2027-01-01
+Sacred Heart,7,Bono Arruda,S,Fr.,"6'2""",,2027-01-01
+Sacred Heart,8,Harryzen Soares,L,Jr.,"6'0""","Ewa Beach, Hawaii",2027-01-01
+Sacred Heart,9,Connor Monroe,MB,Jr.,"6'8""","Bloomfield Hills, Mich.",2027-01-01
+Sacred Heart,10,Canaan Neary,OPP,Jr.,"6'0""","Melville, N.Y.",2027-01-01
+Sacred Heart,11,Brennan Hoelperl,S,So.,"6'2""","Hilton, NY",2027-01-01
+Sacred Heart,12,Enzo Capistrano,MB,Fr.,"6'4""","Annapolis, MD",2027-01-01
+Sacred Heart,13,Joshua Krzikalla,OH,So.,"6'6""","Eisfeld, Germany",2027-01-01
+Sacred Heart,14,Sava Miocinovic,OH,Fr.,"6'3""","Honolulu, HI",2027-01-01
+Sacred Heart,15,Zach Flynn,OPP,Jr.,"6'5""","Campbell, Calif.",2027-01-01
+Sacred Heart,17,Julian Romine,MB/OPP,Fr.,"6'5""","Honolulu, HI",2027-01-01
+Sacred Heart,18,Jonathan Snider,OH,So.,"6'6""","Orland Park, Illinois",2027-01-01
+Sacred Heart,20,Jonathan Talbot-Jones,MB,So.,"6'5""","Calgary, Alberta",2027-01-01
+Sacred Heart,22,Ivo Dubs,OPP,So.,"6'11""","Brno, Czech Republic",2027-01-01
+Sacred Heart,23,Jack Krausz,OH,Jr.,"6'6""","St. Louis, Mo.",2027-01-01
+Sacred Heart,28,Zach Wulff,MB,So.,"6'7""","San Anselmo, CA",2027-01-01
+Southern California,1,Blake Fahlbusch,OH,1st,"6'8""","Manhattan Beach, Calif.",2027-01-01
+Southern California,2,Nick Waldron,MB,So.,"6'8""","Santa Clarita, Calif.",2027-01-01
+Southern California,5,Brad Pan,L,Sr.,"5'10""","Cupertino, Calif.",2027-01-01
+Southern California,6,Noah Meabon,OPP,1st,"6'5""","Fairport, N.Y.",2027-01-01
+Southern California,7,Kale Cochran,OH,So.,"6'7""","Roseville, Calif.",2027-01-01
+Southern California,8,Parker Tomkinson,MB,Jr.,"7'0""","Carlsbad, Calif.",2027-01-01
+Southern California,9,Caleb Blanchette,S,Sr.,"6'5""","Brentwood, Tenn.",2027-01-01
+Southern California,10,Johnny Dykstra,L,Jr.,"6'2""","Manhattan Beach, Calif.",2027-01-01
+Southern California,11,Sterling Foley,OH,Jr.,"6'6""","Newport Beach, Calif.",2027-01-01
+Southern California,13,Christian Connell,OH,Jr.,"6'5""","San Diego, Calif.",2027-01-01
+Southern California,14,Greyson Covay,S,1st,"6'7""","Oswego, N.Y.",2027-01-01
+Southern California,15,Andrew Chapin,S,So.,"6'4""","Manhattan Beach, Calif.",2027-01-01
+Southern California,16,Wesley Smith,MB,R-Jr.,"6'11""","Encinitas, Calif.",2027-01-01
+Southern California,20,Kahale Clini,OH,Sr.,"6'3""","Honolulu, Hawai'i",2027-01-01
+Southern California,21,Cian Tenney,OH,1st,"6'6""","Washington, D.C.",2027-01-01
+Southern California,22,Cooper Keane,OPP,So.,"6'7""","Manhattan Beach, Calif.",2027-01-01
+Southern California,23,Thiago Zamprogno,MB,Sr.,"6'7""","Vitória, Brazil",2027-01-01
+Southern California,24,Jack Ebertin,OH,Sr.,"6'6""","Mountain View, Calif.",2027-01-01
+Stanford,1,Evan Porter,L,Jr.,"6'0""","Honolulu, Hawaii",2027-01-01
+Stanford,2,Carson Kneisl,OH,Sr.,"6'6""","Arvada, Colo.",2027-01-01
+Stanford,3,Jack Loper,OH,So.,"6'6""","San Clemente, Calif.",2027-01-01
+Stanford,4,Jacob Little-Phillips,S,So.,"6'2""","Winter Park, Fla.",2027-01-01
+Stanford,7,Peter Debiec,MB,Fr.,"6'9""","Cary, N.C.",2027-01-01
+Stanford,8,Aleksey Mikhailenko,OH,Fr.,"6'8""","Mequon, Wis.",2027-01-01
+Stanford,9,Erik Ask,OH,So.,"6'9""","Västerås, Sweden",2027-01-01
+Stanford,10,Lincoln Myers,MB,Fr.,"6'8""","Madison, Wis.",2027-01-01
+Stanford,11,Ryan Gant,S,Jr.,"6'5""","Newport Beach, Calif.",2027-01-01
+Stanford,12,Reed Wainwright,MB,Jr.,"6'7""","Newport Beach, Calif.",2027-01-01
+Stanford,13,Gray Mandelbaum,MB,Sr.,"6'8""","Los Angeles, Calif.",2027-01-01
+Stanford,14,Declan Flanagan,OH,Fr.,"6'8""","Rancho Santa Fe, Calif.",2027-01-01
+Stanford,15,David Wolff,OH,Jr.,"6'8""","Wilmette, Ill.",2027-01-01
+Stanford,16,Luke Morrison,OPP,So.,"6'4""","Irvine, Calif.",2027-01-01
+Stanford,18,Kaumana Carreira,MB,Jr.,"6'8""","Mission Viejo, Calif.",2027-01-01
+Stanford,22,Luke McFall,MB,,"6'9""","Pleasanton, Calif.",2027-01-01
+Stanford,24,Kai Schmitt,L,Jr.,"6'1""","San Clemente, Calif.",2027-01-01
+Stanford,28,Nate Clinton,OH,Sr.,"6'4""","Pleasanton, Calif.",2027-01-01
+UC Irvine,1,Shane Aitken,L,4th,"6'0""","San Clemente, Calif.",2027-01-01
+UC Irvine,2,Micah Tumas,S/OPP,3rd,"6'7""","Lake Worth, Fla.",2027-01-01
+UC Irvine,3,Kobe Brown,MB,4th,"6'10""","Petaluma, Calif.",2027-01-01
+UC Irvine,4,Andon Kiriakou,OH,4th,"6'2""","Toronto, Ontario, Canada",2027-01-01
+UC Irvine,5,Conrad Spidsø,OPP,2nd,"6'7""","Oslo, Norway",2027-01-01
+UC Irvine,6,Tim Ennis,OH,3rd,"6'4""","Scotch Plains, N.J.",2027-01-01
+UC Irvine,7,Micah Goss,MB,3rd,"6'6""","Santa Barbara, Calif.",2027-01-01
+UC Irvine,8,Lukas Winn,MB,3rd,"6'7""","Castro Valley, Calif.",2027-01-01
+UC Irvine,9,Dylan Taylor,S/OPP,1st,"6'5""","Redding, Calif.",2027-01-01
+UC Irvine,10,Nicolas Restrepo,MB,4th,"6'10""","Camarillo, Calif.",2027-01-01
+UC Irvine,11,Aidan Rigg,S/OPP,4th,"6'6""","Honolulu, Hawaii",2027-01-01
+UC Irvine,12,Trevor Clark,MB,4th,"6'10""","Lake Elsinore, Calif.",2027-01-01
+UC Irvine,13,Georgi Binev,OH,5th,"6'3""","Varna, Bulgaria",2027-01-01
+UC Irvine,15,Cameron Kosty,S/OPP,3rd,"6'6""","Hayward, Calif.",2027-01-01
+UC Irvine,16,Aidan Cuppett,OH,3rd,"6'3""","Los Altos, Calif.",2027-01-01
+UC Irvine,17,Filippos Chrysostomou,OH,2nd,"6'7""","Larnaca, Cyprus",2027-01-01
+UC Irvine,18,Collin Applegate,OPP,3rd,"6'9""","Murrieta, Calif.",2027-01-01
+UC Irvine,22,Jackson Kern,L,1st,"6'1""","Libertyville, Ill.",2027-01-01
+UC Irvine,23,Andreas Brinck,OH,2nd,"6'7""","Copenhagen, Denmark",2027-01-01
+UC Santa Barbara,1,Riggs Guy,OH,Jr.,"6'3""","Newport Beach, Calif.",2027-01-01
+UC Santa Barbara,2,Marcelo Molina-Aced,OH,So.,"6'5""","Hayward, Calif.",2027-01-01
+UC Santa Barbara,3,Josh Aruya,MB,Sr.,"6'9""","Mission Viejo, Calif.",2027-01-01
+UC Santa Barbara,4,Emmett Martin,OH,R-So.,"6'4""","Mar Vista, Calif.",2027-01-01
+UC Santa Barbara,5,George Bruening,OH,R-Jr.,"6'10""","Newport Beach, Calif.",2027-01-01
+UC Santa Barbara,6,Jason Walmer,S/L,R-Jr.,"5'9""","Manhattan Beach, Calif.",2027-01-01
+UC Santa Barbara,7,William Lawler,S,Sr.,"6'2""","Huntington Beach, Calif.",2027-01-01
+UC Santa Barbara,8,Julien Pally,OH,So.,"6'3""","Santa Cruz, Calif.",2027-01-01
+UC Santa Barbara,9,Beckett Harvey,MB,Fr.,"6'5""","San Juan Capistrano, Calif.",2027-01-01
+UC Santa Barbara,10,Ryan Pilkvist,MB,So.,"6'7""","El Segundo, Calif.",2027-01-01
+UC Santa Barbara,11,Ethan Saint,OH,Jr.,"6'3""","Laguna Niguel, Calif.",2027-01-01
+UC Santa Barbara,12,Will Niethammer,L,Fr.,"5'11""","Honolulu, Hawai'i",2027-01-01
+UC Santa Barbara,13,Mikey Denver,MB,R-So.,"6'6""","Santa Barbara, Calif.",2027-01-01
+UC Santa Barbara,15,Cole Schobel,S,Sr.,"6'1""","Costa Mesa, Calif.",2027-01-01
+UC Santa Barbara,17,William Dryden,OPP,So.,"6'7""","Los Gatos, Calif.",2027-01-01
+UC Santa Barbara,18,Raglan Kear,OH,R-So.,"6'7""","Santa Barbara, Calif.",2027-01-01
+UC Santa Barbara,20,Hudson Scavona,S,Fr.,"6'4""","Jenks, Okla.",2027-01-01
+UC Santa Barbara,21,Ashton Saint,OH/L,R-Jr.,"6'3""","Laguna Niguel, Calif.",2027-01-01
+UC Santa Barbara,22,Devon Fernandez,OH,Fr.,"6'4""","Mount Olive, N.J.",2027-01-01
+UC Santa Barbara,23,Wyatt Davis,MB,Fr.,"6'7""","Manhattan Beach, Calif.",2027-01-01
+UC Santa Barbara,24,Ben Brown,OH,Fr.,"6'5""","Corona del Mar, Calif.",2027-01-01
+UC Santa Barbara,25,Dylan Pilkvist,MB,So.,"6'7""","El Segundo, Calif.",2027-01-01
+UCLA,2,Jaidin Russell,OPP,Sr.,"6'5""",,2027-01-01
+UCLA,3,Luca Curci,OH,Sr.,"6'3""",,2027-01-01
+UCLA,4,Brogan Glenn,L,So.,"6'0""",,2027-01-01
+UCLA,5,Caleb Sapp,OPP,Jr.,"6'8""",,2027-01-01
+UCLA,6,Spencer Graves,MB,Sr.,"6'5""",,2027-01-01
+UCLA,7,Josh Ewert,OH,5th,"6'4""",,2027-01-01
+UCLA,8,Micah Wong Diallo,MB,Sr.,"6'9""",,2027-01-01
+UCLA,9,Trent Taliaferro,S,Jr.,"6'5""",,2027-01-01
+UCLA,11,Elan Taylor,OH,Fr.,"6'5""",,2027-01-01
+UCLA,12,Sean Kelly,OH,Jr.,"6'7""",,2027-01-01
+UCLA,13,Matthew Thornton,L,Sr.,"6'1""",,2027-01-01
+UCLA,14,Thatcher Fahlbusch,OH,So.,"6'6""",,2027-01-01
+UCLA,16,Ethan Watson,MB,5th,"6'8""",,2027-01-01
+UCLA,17,Gavin Chambers,MB,Jr.,"6'9""",,2027-01-01
+UCLA,19,David Decker,OPP,5th,"6'9""",,2027-01-01
+UCLA,20,Grayson Bradford,MB/OPP,So.,"6'10""",,2027-01-01
+UCLA,23,Rafael Urbina,S,So.,"6'4""",,2027-01-01
+UCLA,24,Marek Turner,OH,So.,"6'3""",,2027-01-01
+UCLA,25,Cole Barkett,OH,Fr.,"6'5""",,2027-01-01
+UCLA,28,Christopher Connelly,L,5th,"5'9""",,2027-01-01

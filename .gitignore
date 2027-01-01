@@ -1,2 +1,5 @@
 __pycache__/
 *.pyc
+site/dist/
+_site/
+site/avca_poll.csv
