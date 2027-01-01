@@ -61,6 +61,19 @@ Add a row to `data/manual_games.csv` using the NCAA's short team names (see `dat
 Put 1 under `neutral` for a neutral site. The feed does not mark neutral sites, so the listed home team gets the
 home boost unless you add a row. Fill in the two set scores later only if the feed never gets the result.
 
+## Exhibitions
+The feed does not say which matches are exhibitions, so they are listed by hand in `data/exhibitions.csv`, with the NCAA's
+short team names and the date the feed uses:
+
+    2027-01-05,Lewis,St. Xavier,where you saw it
+
+To find them, look for "Exhibition" or "(Exh.)" on a school's schedule page. The order of the two teams does not matter.
+From the next run on, that match gets no pick and doesn't count in the record, the ratings or the player stats. That also works
+for a match already played. Only that exact date is skipped, so the same two teams can play for real the day after.
+
+If it is listed too late and the pick is already posted, the pick stays in `data/picks.csv` but is never counted.
+To undo it, delete the row. `exhibition_notes` in `last_run.json` warns about a row that looks like a misspelled name.
+
 ## Every four weeks, on a Monday: the spreadsheet post
 Starting on `sheet_first` in `config.json` and every 28 days after, the bot also saves `rankings_*.jpg` in that day's
 posts folder: every rated team with points, spots moved since the last one, record and season stats. Records use the

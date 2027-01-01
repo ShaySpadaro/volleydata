@@ -168,7 +168,8 @@ def make():
                 step()
             except Exception as e:                      # picks still go out without player data
                 print(f"player data problem, carrying on: {e!r}")
-    y = [p for p in picks if p["date"] == yday.isoformat() and p["hit"] is not None]
+    counted = data.official(picks)                      # a locked pick stays in the file, but an exhibition is never counted
+    y = [p for p in counted if p["date"] == yday.isoformat() and p["hit"] is not None]
     log = D / "last_run.json"
     last = json.loads(log.read_text()) if log.exists() else {}
     have = {x["gid"] for x in read_csv(D / "leaders.csv")}
@@ -215,10 +216,15 @@ def make():
             print(f"players to watch: {', '.join(p['player'] for p in got_players) or 'not enough regulars with a match'}")
         except Exception as e:
             print(f"players to watch problem, carrying on: {e!r}")
+    exhibition_notes = []
     if any(p["date"] == today.isoformat() for p in picks):
         print("today's picks are already locked")
     else:
-        new = make_picks(today, data.games_on(today), m, now.isoformat(timespec="minutes"), now.timestamp())
+        every = data.all_games_on(today)
+        exhibition_notes = data.exhibition_notes(today, every)
+        for n in exhibition_notes:
+            print(f"exhibitions: {n}")
+        new = make_picks(today, data.official(every), m, now.isoformat(timespec="minutes"), now.timestamp())
         if new:
             picks_post(today.isoformat(), new, ROOT / "posts" / today.isoformat())
             picks += new
@@ -232,7 +238,8 @@ def make():
     log.write_text(json.dumps(dict(
         ran_at=now.isoformat(timespec="minutes"), date=today.isoformat(), results=got,
         picks_today=sum(p["date"] == today.isoformat() for p in picks), new_teams=unseen, out_for_season=out_notes,
-        yesterday_without_result=[f"{p['away']} at {p['home']}" for p in picks
+        exhibition_notes=exhibition_notes,
+        yesterday_without_result=[f"{p['away']} at {p['home']}" for p in counted
                                   if p["date"] == yday.isoformat() and p["hit"] is None]), indent=1))
 
 
