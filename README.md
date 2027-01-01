@@ -31,6 +31,10 @@ picks worse, so it is left out.
 `data/roster_pages.csv` lists each team's roster page. The run log says which ones could not be read. Fix the link,
 or leave it: for those teams the bot learns the roster from their first two box scores.
 
+Nicknames (Nate for Nathan) and joined names (Salva-Torres, O'Brien) are matched too. For a transfer, a nickname only counts
+when exactly one player from last season fits and his old team does not still list him. The log shows those as "listed as".
+A short or long form it doesn't know can be added to `NICKNAMES` in `picks/players.py`.
+
 ### Out for the season
 Add a row to `data/out_for_season.csv` for a player who will miss the whole season, with the NCAA's short team name:
 
