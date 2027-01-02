@@ -1,5 +1,6 @@
 title: How the algorithm picks a match
 date: 2027-01-01
+time: 4:40 PM ET
 summary: One number per team, updated every morning. Here is what moves it, and what it can't see.
 
 Every D1 and D2 men's team has one number: its rating, shown as PTS on the rankings. Hawaii starts 2027 on top at 1,868. The gap between two teams' ratings is all it takes to get a win chance.
