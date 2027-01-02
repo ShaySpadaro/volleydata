@@ -36,7 +36,6 @@ jobs:
       - name: Check the build
         run: |
           test -s _site/index.html && test -s _site/data.js && test -s _site/teams.js && test -s _site/logos.js
-          if grep -q '"avca":[0-9]' _site/data.js; then echo "AVCA ranks are in the public build"; exit 1; fi
       - uses: actions/configure-pages@v6
       - uses: actions/upload-pages-artifact@v5
         with:

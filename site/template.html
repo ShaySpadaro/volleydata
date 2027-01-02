@@ -266,7 +266,7 @@ $('rk').tHead.addEventListener('click',e=>{const k=e.target.closest('button')?.d
 for(const i of['q','cf','dv'])$(i).addEventListener('input',rank);
 if(F)$('rt').textContent='Team rankings';
 $('key').innerHTML=[['PTS','team rating'],F?['PRE. PROJ.','projected record before the season']:['PROJ.','projected record'],['SOS','schedule strength, higher is harder'],
- F?['&uarr;&darr;','places moved since preseason']:['Returning','share of last year\'s stats back'],V.poll?['AVCA','coaches poll rank']:0,['-','not found online'],['*','partial schedule']]
+ F?['&uarr;&darr;','places moved since preseason']:['Returning','share of last year\'s stats back'],V.poll?['AVCA',`Coaches Poll, ${new Date(V.poll+'T12:00').toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'})}`]:0,['-','not found online'],['*','partial schedule']]
  .filter(Boolean).map(([k,v])=>`<span><b>${k}</b> ${v}</span>`).join('');
 rank();
 

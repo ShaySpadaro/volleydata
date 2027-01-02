@@ -1,8 +1,7 @@
 """Builds the VolleyData website from the files the daily bot already saves.
 
     python site/build.py [OUT]            default OUT is site/dist
-    python site/build.py --public [OUT]   the version for volleydata.app: no AVCA ranks until AVCA allows it, plus what
-                                          Google and link previews need
+    python site/build.py --public [OUT]   the version for volleydata.app, with what Google and link previews need
 
 It only reads data/. It never changes the bot's files. To add a blog post, put a .md file in site/posts/
 (copy the first three lines of an existing one) and build again."""
@@ -12,6 +11,7 @@ from pathlib import Path
 from PIL import Image
 
 HERE = Path(__file__).resolve().parent
+SHOW_AVCA = True       # AVCA coaches poll ranks on volleydata.app. Set to False to take them all off (say, if the AVCA objects)
 sys.path.insert(0, str(HERE.parent))
 from picks import cards, colors, data, logos, model, players, sheet          # noqa: E402
 from picks.data import D, read_csv                           # noqa: E402
@@ -443,7 +443,7 @@ def build(out, live_site=False):
     out.mkdir(parents=True)
     results = official(data.all_results())
     live, rank = rankings(results)
-    poll, coaches = (None, {}) if live_site else avca()      # AVCA's terms: personal use only
+    poll, coaches = avca() if SHOW_AVCA or not live_site else (None, {})
     for r in rank:
         r["avca"] = coaches.get(r["team"])
     made, known = picks(), logos.slugs()
