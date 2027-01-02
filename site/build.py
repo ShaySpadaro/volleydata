@@ -4,7 +4,7 @@
     python site/build.py --public [OUT]   the version for volleydata.app, with what Google and link previews need
 
 It only reads data/. It never changes the bot's files. To add a blog post, put a .md file in site/posts/
-(copy the first three lines of an existing one) and build again."""
+(copy the first lines of an existing one; "time" is when it went live, in US Eastern) and build again."""
 import base64, html, io, json, re, shutil, sys
 from datetime import date, timedelta
 from pathlib import Path
@@ -495,14 +495,15 @@ def build(out, live_site=False):
         shutil.copytree(HERE / folder, out / folder)
     arts = posts()
     nice = lambda d: f"{date.fromisoformat(d):%B} {date.fromisoformat(d).day}, {d[:4]}"
+    stamp = lambda p: nice(p["date"]) + (f' <span>{html.escape(p["time"])}</span>' if p.get("time") else "")     # when it went up
     # every entry in full, newest first. Past the first SHOWN, a button opens more.
-    cards_ = "".join(f'<article class="article entry"{" hidden" if i >= SHOWN else ""}><time>{nice(p["date"])}</time><div>'
+    cards_ = "".join(f'<article class="article entry"{" hidden" if i >= SHOWN else ""}><time>{stamp(p)}</time><div>'
                      f'<h2 class="h"><a href="#{p["id"]}">{html.escape(p["title"])}</a></h2>{p["body"]}</div></article>'
                      for i, p in enumerate(arts))
     if len(arts) > SHOWN:
         cards_ += '<button class="more" id="more">Show older entries</button>'
     pages = "".join(f'<section class="view wrap article" data-view="{p["id"]}" data-title="{html.escape(p["title"])}" hidden>'
-                    f'<a class="back" href="#blog">All posts</a><h1>{html.escape(p["title"])}</h1><time>{nice(p["date"])}</time>'
+                    f'<a class="back" href="#blog">All posts</a><h1>{html.escape(p["title"])}</h1><time>{stamp(p)}</time>'
                     f'{p["body"]}</section>' for p in arts)
     page = (HERE / "template.html").read_text(encoding="utf-8").replace("<!--POSTS-->", cards_).replace("<!--ARTICLES-->", pages)
     if live_site:
