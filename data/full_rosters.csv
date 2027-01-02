@@ -536,17 +536,17 @@ season,team,number,player,pos,year,height,checked
 2027,Menlo,22,Francesco Tedeschi,OPP,So.,"6'4""",2027-01-01
 2027,Menlo,23,Robert McAdams,MB,Fr.,"6'6""",2027-01-01
 2027,Menlo,24,Aaron Nelson,MB,Fr.,"6'5""",2027-01-01
-2027,Mercy,1,Daxton Grunst,OH,So.,"6'4""",2027-01-01
-2027,Mercy,3,Treysen Cornillez,L/DS,Fr.,"5'10""",2027-01-01
-2027,Mercy,7,Mason Miller,OH,Fr.,"6'5""",2027-01-01
-2027,Mercy,8,Brett Muscatella,OH,So.,"6'1""",2027-01-01
-2027,Mercy,9,Brayden Kilgore,L/DS,Fr.,"5'10""",2027-01-01
-2027,Mercy,10,Sebastian Nieves,S,Fr.,"6'1""",2027-01-01
-2027,Mercy,11,Jonathan Stovring,MB,Sr.,"6'9""",2027-01-01
-2027,Mercy,13,Tristan Brassington,S,So.,"6'2""",2027-01-01
-2027,Mercy,14,Fernando Rodriguez,MB,So.,"6'5""",2027-01-01
-2027,Mercy,15,Kajetan Bieniek,OH,Jr.,"6'7""",2027-01-01
-2027,Mercy,18,Mathis Doladille,MB,So.,"6'7""",2027-01-01
+2027,Mercy,1,Daxton Grunst,OH,So.,"6'4""",2027-01-02
+2027,Mercy,3,Treysen Cornillez,L/DS,Fr.,"5'10""",2027-01-02
+2027,Mercy,7,Mason Miller,OH,Fr.,"6'5""",2027-01-02
+2027,Mercy,8,Brett Muscatella,OH,So.,"6'1""",2027-01-02
+2027,Mercy,9,Brayden Kilgore,L/DS,Fr.,"5'10""",2027-01-02
+2027,Mercy,10,Sebastian Nieves,S,Fr.,"6'1""",2027-01-02
+2027,Mercy,11,Jonathan Stovring,MB,Sr.,"6'9""",2027-01-02
+2027,Mercy,13,Tristan Brassington,S,So.,"6'2""",2027-01-02
+2027,Mercy,14,Fernando Rodriguez,MB,So.,"6'5""",2027-01-02
+2027,Mercy,15,Kajetan Bieniek,OH,Jr.,"6'7""",2027-01-02
+2027,Mercy,18,Mathis Doladille,MB,So.,"6'7""",2027-01-02
 2027,Merrimack,1,Kai Kroth,OH,Fr.,"6'3""",2027-01-01
 2027,Merrimack,2,Liam Quinn,OPP,So.,"6'3""",2027-01-01
 2027,Merrimack,3,Piikoa Kamoku,L,Fr.,"5'9""",2027-01-01
@@ -650,23 +650,23 @@ season,team,number,player,pos,year,height,checked
 2027,Ohio St.,20,Jack Ragon,OH,Fr.,"6'7""",2027-01-01
 2027,Ohio St.,21,Aaron Grimm,MB,Sr.,"6'7""",2027-01-01
 2027,Ohio St.,26,Nate Flayter,S,Sr.,"6'4""",2027-01-01
-2027,Pacific,1,Ben Bray,OH,So.,"6'3""",2027-01-01
-2027,Pacific,4,Gabriel Armen-Nichter,L,Jr.,"5'9""",2027-01-01
-2027,Pacific,5,Kala Clark,L,Fr.,"5'10""",2027-01-01
-2027,Pacific,6,Dallas Birkenbeuel,OH,Jr.,"6'5""",2027-01-01
-2027,Pacific,7,George Stevens,OH,So.,"6'3""",2027-01-01
-2027,Pacific,8,Ashtonn Florentin,OPP,So.,"6'4""",2027-01-01
-2027,Pacific,9,Matthew Ekberg,MB,Gr.,"6'9""",2027-01-01
-2027,Pacific,11,Santiago Smirnoff,S,Fr.,"6'2""",2027-01-01
-2027,Pacific,12,Hunter Hanneman,OH,Fr.,"6'2""",2027-01-01
-2027,Pacific,13,Eyal Rawitz,MB,5th,"6'5""",2027-01-01
-2027,Pacific,14,Niall Finnegan,MB,5th,"6'6""",2027-01-01
-2027,Pacific,15,Petar Stevanovic,OH,Fr.,"6'2""",2027-01-01
-2027,Pacific,16,Viktor Batizic,OPP,Fr.,"6'6""",2027-01-01
-2027,Pacific,18,Beckett Shewey,MB,Fr.,"6'8""",2027-01-01
-2027,Pacific,19,Nesta Vaitai,S,Fr.,"6'0""",2027-01-01
-2027,Pacific,24,Jasper Nadelson,MB,Jr.,"6'8""",2027-01-01
-2027,Pacific,38,Pavle Pavic,S,Fr.,"6'5""",2027-01-01
+2027,Pacific,1,Ben Bray,OH,So.,"6'3""",2027-01-02
+2027,Pacific,4,Gabriel Armen-Nichter,L,Jr.,"5'9""",2027-01-02
+2027,Pacific,5,Kala Clark,L,Fr.,"5'10""",2027-01-02
+2027,Pacific,6,Dallas Birkenbeuel,OH,Jr.,"6'5""",2027-01-02
+2027,Pacific,7,George Stevens,OH,So.,"6'3""",2027-01-02
+2027,Pacific,8,Ashtonn Florentin,OPP,So.,"6'4""",2027-01-02
+2027,Pacific,9,Matthew Ekberg,MB,Gr.,"6'9""",2027-01-02
+2027,Pacific,11,Santiago Smirnoff,S,Fr.,"6'2""",2027-01-02
+2027,Pacific,12,Hunter Hanneman,OH,Fr.,"6'2""",2027-01-02
+2027,Pacific,13,Eyal Rawitz,MB,5th,"6'5""",2027-01-02
+2027,Pacific,14,Niall Finnegan,MB,5th,"6'6""",2027-01-02
+2027,Pacific,15,Petar Stevanovic,OH,Fr.,"6'2""",2027-01-02
+2027,Pacific,16,Viktor Batizic,OPP,Fr.,"6'6""",2027-01-02
+2027,Pacific,18,Beckett Shewey,MB,Fr.,"6'8""",2027-01-02
+2027,Pacific,19,Nesta Vaitai,S,Fr.,"6'0""",2027-01-02
+2027,Pacific,24,Jasper Nadelson,MB,Jr.,"6'8""",2027-01-02
+2027,Pacific,38,Pavle Pavic,S,Fr.,"6'5""",2027-01-02
 2027,Penn St.,1,Thomas Demps IV,OH,Fr.,"6'5""",2027-01-01
 2027,Penn St.,2,Bennett Wilson,OH,Jr.,"6'4""",2027-01-01
 2027,Penn St.,3,Carter Dittman,OH,Sr.,"6'4""",2027-01-01
