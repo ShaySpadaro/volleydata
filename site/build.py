@@ -44,16 +44,18 @@ def inline(t):
 
 
 def markdown(text):
-    """Paragraphs, ## headings, - lists, **bold**, [links](url) and ![what it shows](chart.svg \"photo credit\")."""
+    """Paragraphs, ## headings, - lists, **bold**, [links](url), ![what it shows](chart.svg)
+    and "~ " for a faint grey line, like photo credits at the end."""
     out = []
     for b in re.split(r"\n\s*\n", text.strip()):
         if b.startswith("## "):
             out.append(f"<h2>{inline(b[3:])}</h2>")
         elif b.startswith("- "):
             out.append("<ul>" + "".join(f"<li>{inline(x)}</li>" for x in re.split(r"\n- ", b[2:])) + "</ul>")
-        elif m := re.fullmatch(r"!\[(.+?)\]\(([\w-]+\.svg)(?: \"(.+?)\")?\)", b):       # a chart from site/charts
-            out.append(f'<figure aria-label="{html.escape(m[1])}">{(HERE / "charts" / m[2]).read_text(encoding="utf-8").strip()}'
-                       + (f"<figcaption>{inline(m[3])}</figcaption>" if m[3] else "") + "</figure>")
+        elif m := re.fullmatch(r"!\[(.+?)\]\(([\w-]+\.svg)\)", b):       # a chart from site/charts
+            out.append(f'<figure aria-label="{html.escape(m[1])}">{(HERE / "charts" / m[2]).read_text(encoding="utf-8").strip()}</figure>')
+        elif b.startswith("~ "):
+            out.append(f'<p class="faint">{inline(b[2:])}</p>')
         else:
             out.append(f"<p>{inline(b)}</p>")
     return "".join(out)

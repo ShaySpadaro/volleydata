@@ -4,7 +4,7 @@
 
 PHOTOS is the folder with the photos. Columns: player, team, school (as shown), kills, hitting, label (right, left, up or down), photo,
 face_x, face_y, face_w (where the face is, as a share of the photo). Put it in an entry with
-![What the chart shows](opposites-2026.svg "Photo credit") on a line of its own."""
+![What the chart shows](opposites-2026.svg) on a line of its own."""
 import base64, csv, html, io, sys
 from pathlib import Path
 from PIL import Image, ImageDraw
