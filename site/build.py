@@ -415,8 +415,24 @@ def rosters(teams):
     return out
 
 
+# Visitor counts, at datavolley.goatcounter.com. The tabs are #names on one page, so each #name is counted as its own page.
+# The campaign tag of a link (?ref=instagram&campaign=bio) leaves the address once it is counted, so a copied link doesn't carry it.
+COUNT = """<script>
+window.goatcounter={no_onload:true};
+{const hit=()=>{const g=window.goatcounter,h=location.hash;if(!g.count)return;
+ g.count({path:'/'+(h==='#blog'?'':h)});
+ if(location.search)history.replaceState(null,'',location.pathname+h)};
+const first=()=>{if(document.visibilityState==='visible')hit();else document.addEventListener('visibilitychange',hit,{once:true})};
+addEventListener('hashchange',hit);
+const s=document.createElement('script');s.async=true;s.dataset.goatcounter='https://datavolley.goatcounter.com/count';s.src='https://gc.zgo.at/count.js';s.onload=first;
+if(location.hostname==='volleydata.app')document.head.append(s)}
+</script>
+"""
+
+
 def public(out, page):
     """The extra parts only the real website needs."""
+    page = page.replace("</body>", COUNT + "</body>", 1)
     about = re.search(r'name="description" content="([^"]+)"', page)[1]
     page = re.sub(r'<meta name="claude:search"[^>]*>\n', "", page).replace('<link rel="icon"', f'''<link rel="canonical" href="{URL}/">
 <meta property="og:type" content="website">
